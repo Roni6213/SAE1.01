@@ -14,6 +14,8 @@
 using namespace std;
 
 /**
+ * @date 14/12/26
+ * @author Roni CELIK, Matias DEFER, Abderrahman ID-YASSI
  * @brief demandez un pseudo et enregistre le score + l'affiche
  * @param nbCoups : Le score du joueur
  * @param niveau : Le nom du niveau joué
