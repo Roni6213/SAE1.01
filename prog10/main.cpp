@@ -4,7 +4,7 @@
 #include <unistd.h>
 using namespace std;
 
-// ---------- Types et constantes (exo 2 et 3) ----------
+// Types et constantes (exo 2 et 3)
 typedef vector <char> ligne;      // une ligne de la grille
 typedef vector <ligne> matrice2D; // la grille
 struct position {
@@ -17,7 +17,7 @@ const char kSymboleArrivee = 'O';
 const char kVide           = ' ';
 const char kMur            = '#'; // exo 3
 
-// ---------- Exo 1 : couleurs et effacement ----------
+// Exo 1 : couleurs et effacement
 const unsigned kReset   (0);
 const unsigned kNoir    (30);
 const unsigned kRouge   (31);
@@ -35,7 +35,7 @@ void couleur (const unsigned & coul) {
     cout << "\033[" << coul << "m";
 }
 
-// ---------- Exo 4 : lecture d'une touche sans Entrée ----------
+//  Exo 4 : lecture d'une touche sans Entrée
 char getch () {
     char buf = 0;
     struct termios old_tio, new_tio;
@@ -51,8 +51,7 @@ char getch () {
     return buf;
 }
 
-// ---------- Exo 2 : initialisation de la grille ----------
-// Le joueur est en haut à droite, le drapeau en bas à gauche.
+// Exo 2 : initialisation de la grille
 // mat[ligne][colonne], donc mat[ordonnee][abscisse].
 void initMat (matrice2D & mat, unsigned nbligne, unsigned nbColumn,
               position & positionJoueur, position & posDrapeau) {
@@ -70,9 +69,7 @@ void initMat (matrice2D & mat, unsigned nbligne, unsigned nbColumn,
     mat[posDrapeau.ordonnee][posDrapeau.abscisse] = kSymboleArrivee;
 }
 
-// ---------- Exo 3 : ajout de murs ----------
-// Version simple pour tester : un mur vertical une colonne sur deux,
-// avec un trou en haut puis en bas, en alternance.
+// Exo 3 : ajout de murs .
 // À remplacer par la fonction de génération fournie sur amubox.
 void initLabyrinthe (matrice2D & mat, unsigned nbligne, unsigned nbColumn,
                      position & posJoueur, position & posDrapeau) {
@@ -91,9 +88,7 @@ void initLabyrinthe (matrice2D & mat, unsigned nbligne, unsigned nbColumn,
     }
 }
 
-// ---------- Exo 2 + 3 : affichage ----------
-// Les bordures utilisent la taille d'une ligne (mat[0].size()),
-// pas le nombre de lignes : sinon bug sur une grille rectangulaire.
+// Exo 2 + 3 : affichage .
 void afficheMatrice2D (const matrice2D & mat) {
     if (mat.size() == 0) {
         return;
@@ -129,9 +124,7 @@ void afficheMatrice2D (const matrice2D & mat) {
     cout << endl;
 }
 
-// ---------- Exo 2 + 3 : déplacement ----------
-// a = gauche, z = haut, e = droite, s = bas (majuscules acceptées).
-// Pas de sortie de grille, pas de traversée de mur.
+//  Exo 2 + 3 : déplacement
 // nbCoup n'augmente que si le déplacement a vraiment eu lieu.
 void bougeJeton (matrice2D & mat, char deplacement, position & pos, ushort & nbCoup) {
     position nouvelle = pos;
@@ -164,7 +157,7 @@ void bougeJeton (matrice2D & mat, char deplacement, position & pos, ushort & nbC
     }
 }
 
-// ---------- Exo 2.4 + 4 : boucle principale ----------
+// Exo 2.4 + 4 : boucle principale
 void ppal () {
     matrice2D mat;
     position posJoueur, posDrapeau;
@@ -178,10 +171,6 @@ void ppal () {
         afficheMatrice2D(mat);
 
         char touche = getch();
-        // Version exo 2 (avant getch) :
-        //   char touche;
-        //   cin.get(touche);
-        //   cin.ignore(1);
 
         bougeJeton(mat, touche, posJoueur, nbCoup);
     }
