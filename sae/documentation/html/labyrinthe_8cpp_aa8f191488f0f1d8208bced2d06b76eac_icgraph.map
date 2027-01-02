@@ -1,0 +1,11 @@
+<map id="drapeauEquitable" name="drapeauEquitable">
+<area shape="rect" id="Node000001" title=" " alt="" coords="559,5,695,31"/>
+<area shape="rect" id="Node000002" href="$labyrinthe_8cpp.html#a23cf0ab2a67f308a017047c5da3566e6" title="Genere un labyrinthe aleatoire avec gardes, bonus et teleporteurs." alt="" coords="369,5,511,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="545,21,511,21,511,15,545,15"/>
+<area shape="rect" id="Node000003" href="$menu_8cpp.html#a993eb6808f1aad2a23a8da25276e2aef" title=" " alt="" coords="207,5,321,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="356,21,322,21,322,15,356,15"/>
+<area shape="rect" id="Node000004" href="$menu_8cpp.html#aeb20a78f27f5e86fee264aab32ceaa15" title="Boucle principale : affiche le menu et lance l&#39;action choisie." alt="" coords="108,5,159,31"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="193,21,159,21,159,15,193,15"/>
+<area shape="rect" id="Node000005" href="$main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title="Initialise le hasard et la console, puis lance le menu." alt="" coords="5,5,60,31"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="94,21,60,21,60,15,94,15"/>
+</map>

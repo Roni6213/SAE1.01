@@ -1,0 +1,8 @@
+<map id="creuser" name="creuser">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,31,76,56"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="19,32,15,22,17,13,26,6,41,4,58,7,66,16,62,19,55,12,41,9,28,11,21,16,20,22,24,29"/>
+<area shape="rect" id="Node000002" href="$labyrinthe_8cpp.html#a869aab2d2b73528abe6dd4e9b53c0c32" title="Teste si une case peut etre creusee (interieur de la grille et encore un mur)" alt="" coords="125,5,207,31"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="76,34,111,26,112,32,77,39"/>
+<area shape="rect" id="Node000003" href="$labyrinthe_8cpp.html#ad0164c6aa8a06e94637cdc9f6166e933" title=" " alt="" coords="124,55,208,80"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="77,47,111,54,110,59,76,53"/>
+</map>

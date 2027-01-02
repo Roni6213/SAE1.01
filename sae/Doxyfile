@@ -1,0 +1,14 @@
+# Ecrit par : Matias Abderrahman Roni
+PROJECT_NAME           = "Capture The Flag"
+OUTPUT_LANGUAGE        = French
+OUTPUT_DIRECTORY       = documentation
+INPUT                  = .
+FILE_PATTERNS          = *.h *.cpp
+RECURSIVE              = NO
+EXTRACT_ALL            = YES
+EXTRACT_STATIC         = YES
+GENERATE_LATEX         = NO
+HAVE_DOT               = YES
+CALL_GRAPH             = YES
+CALLER_GRAPH           = YES
+MAX_DOT_GRAPH_DEPTH    = 4

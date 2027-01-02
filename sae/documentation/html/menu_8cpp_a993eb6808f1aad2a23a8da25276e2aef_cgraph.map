@@ -1,0 +1,119 @@
+<map id="jouerAleatoire" name="jouerAleatoire">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,255,120,280"/>
+<area shape="rect" id="Node000002" href="$menu_8cpp.html#a31878128fc0f58772f9691665fa4e49c" title=" " alt="" coords="361,129,490,155"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="76,252,115,220,167,189,212,172,259,160,346,145,347,151,260,165,213,178,169,194,118,224,79,256"/>
+<area shape="rect" id="Node000015" href="$labyrinthe_8cpp.html#a23cf0ab2a67f308a017047c5da3566e6" title="Genere un labyrinthe aleatoire avec gardes, bonus et teleporteurs." alt="" coords="168,480,309,505"/>
+<area shape="poly" id="edge16_Node000001_Node000015" title=" " alt="" coords="76,278,221,467,217,470,72,282"/>
+<area shape="rect" id="Node000025" href="$partie_8cpp.html#aadb333617ca8e7d952f58e9e5ae1ccdc" title="Joue une carte jusqu&#39;a la victoire ou l&#39;abandon, a tour de role." alt="" coords="193,928,285,953"/>
+<area shape="poly" id="edge28_Node000001_Node000025" title=" " alt="" coords="70,280,233,914,228,915,65,281"/>
+<area shape="rect" id="Node000052" href="$menu_8cpp.html#a7b947e624ff5e2c82ed0405d4f2e8b87" title=" " alt="" coords="184,204,293,229"/>
+<area shape="poly" id="edge63_Node000001_Node000052" title=" " alt="" coords="107,252,179,231,181,236,108,257"/>
+<area shape="rect" id="Node000053" href="$menu_8cpp.html#a6d0943a47ccba84f86762105f0bbc1e4" title=" " alt="" coords="378,204,473,229"/>
+<area shape="poly" id="edge67_Node000001_Node000053" title=" " alt="" coords="120,260,309,238,364,228,365,233,310,243,121,265"/>
+<area shape="rect" id="Node000003" href="$affichage_8cpp.html#a22652578a517e77aa4a632d02788137b" title="Affiche le classement." alt="" coords="560,305,669,331"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="448,153,495,189,551,244,596,293,592,297,547,248,492,193,444,157"/>
+<area shape="rect" id="Node000007" href="$scores_8cpp.html#a8a3f69f7d6deecd20b12011ecded24cd" title="Ajoute un score, trie par nombre de coups croissant et garde les kNbMaxScores meilleurs." alt="" coords="563,5,667,31"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="436,127,479,85,508,61,540,40,552,34,555,38,543,44,512,65,483,89,440,131"/>
+<area shape="rect" id="Node000009" href="$scores_8cpp.html#a0490ac0797b841ff30a29f9259702cb1" title="Charge les scores depuis un fichier YAML." alt="" coords="557,104,672,129"/>
+<area shape="poly" id="edge8_Node000002_Node000009" title=" " alt="" coords="490,131,543,124,544,129,491,136"/>
+<area shape="rect" id="Node000013" href="$menu_8cpp.html#a651f733b5fe64b9eb4c87efe5d35bc81" title=" " alt="" coords="565,153,664,179"/>
+<area shape="poly" id="edge13_Node000002_Node000013" title=" " alt="" coords="491,148,552,155,552,161,490,153"/>
+<area shape="rect" id="Node000014" href="$scores_8cpp.html#a489e73da3a02d8d4fa0a08ddf805bbc3" title="Écrit le classement dans un fichier YAML." alt="" coords="541,55,688,80"/>
+<area shape="poly" id="edge15_Node000002_Node000014" title=" " alt="" coords="453,127,540,89,559,82,561,87,542,94,455,132"/>
+<area shape="rect" id="Node000004" href="$affichage_8cpp.html#ae241cf89d39423f89bb8e65688e4c031" title="Change la couleur d&#39;ecriture." alt="" coords="760,280,831,305"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="669,308,746,297,747,302,670,313"/>
+<area shape="rect" id="Node000005" href="$constantes_8h.html#a1b010b9694f3acc35b02b0a667d99094" title=" " alt="" coords="762,355,829,380"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="663,328,749,352,748,357,661,333"/>
+<area shape="rect" id="Node000006" href="$constantes_8h.html#a63a18a31ab7815ab0d4eb5c133e5d1a5" title=" " alt="" coords="761,455,829,480"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="665,328,690,341,733,385,778,442,774,445,729,389,686,345,662,333"/>
+<area shape="rect" id="Node000008" href="$scores_8cpp.html#a3cd6f6ff58348b440f7ec2f8325c972b" title=" " alt="" coords="741,31,849,56"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="667,23,728,31,727,37,667,28"/>
+<area shape="poly" id="edge12_Node000009_Node000008" title=" " alt="" coords="653,102,687,89,754,59,756,64,689,94,655,106"/>
+<area shape="rect" id="Node000010" href="$yaml_8cpp.html#a9a62bf4c581b360eec0c62a70a8d5f53" title="Teste si un texte est un nombre entier positif." alt="" coords="748,204,843,229"/>
+<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="666,127,689,138,705,151,714,163,724,175,738,188,750,195,747,200,734,192,720,179,710,166,701,155,687,143,664,132"/>
+<area shape="rect" id="Node000011" href="$yaml_8cpp.html#a132f399b87b483094510c1e0f988836d" title="Enleve les espaces au debut et a la fin d&#39;un texte." alt="" coords="757,153,834,179"/>
+<area shape="poly" id="edge10_Node000009_Node000011" title=" " alt="" coords="663,127,744,149,743,155,661,132"/>
+<area shape="rect" id="Node000012" href="$yaml_8cpp.html#aaa992fe972e94656e986a49ab4beb341" title="[IA] Enleve la marque UTF&#45;8 (BOM) au debut d&#39;une ligne" alt="" coords="736,104,855,129"/>
+<area shape="poly" id="edge11_Node000009_Node000012" title=" " alt="" coords="672,114,722,114,722,119,672,119"/>
+<area shape="poly" id="edge14_Node000013_Node000011" title=" " alt="" coords="664,163,743,163,743,169,664,169"/>
+<area shape="rect" id="Node000016" href="$labyrinthe_8cpp.html#ab00ba3ab5963dffefb6c4a60cc6167b0" title=" " alt="" coords="360,752,491,777"/>
+<area shape="poly" id="edge17_Node000015_Node000016" title=" " alt="" coords="245,505,256,549,277,612,311,679,333,711,359,739,364,743,361,747,356,743,329,714,307,682,272,614,251,551,240,506"/>
+<area shape="rect" id="Node000019" href="$labyrinthe_8cpp.html#a8f8d3f7a88313a1d996deaa4df863cf8" title=" " alt="" coords="372,455,479,480"/>
+<area shape="poly" id="edge20_Node000015_Node000019" title=" " alt="" coords="309,480,358,474,358,479,310,486"/>
+<area shape="rect" id="Node000020" href="$labyrinthe_8cpp.html#a10e21cd2a6504beb31c251b1f5df1726" title=" " alt="" coords="390,404,461,429"/>
+<area shape="poly" id="edge21_Node000015_Node000020" title=" " alt="" coords="269,477,356,441,378,432,380,437,358,446,271,482"/>
+<area shape="rect" id="Node000023" href="$labyrinthe_8cpp.html#aa8f191488f0f1d8208bced2d06b76eac" title=" " alt="" coords="357,703,493,728"/>
+<area shape="poly" id="edge25_Node000015_Node000023" title=" " alt="" coords="247,504,260,541,283,590,316,643,336,668,359,689,365,694,362,698,356,693,333,671,312,646,279,593,255,543,242,506"/>
+<area shape="rect" id="Node000024" href="$labyrinthe_8cpp.html#a9b69f5c4bbf0d31599ac6ce989540826" title=" " alt="" coords="358,504,493,529"/>
+<area shape="poly" id="edge27_Node000015_Node000024" title=" " alt="" coords="310,499,345,504,344,509,309,504"/>
+<area shape="rect" id="Node000017" href="$chemin_8cpp.html#af368f01ed581fe305c4167ba02e0cd50" title="Calcule la distance a pied de chaque case (parcours en largeur)" alt="" coords="546,752,683,777"/>
+<area shape="poly" id="edge18_Node000016_Node000017" title=" " alt="" coords="491,762,532,762,532,767,491,767"/>
+<area shape="rect" id="Node000018" href="$chemin_8cpp.html#ae9e0c0cc387c9c2e2037b56a45ec0435" title="Teste si une case est dans la grille et n&#39;est ni un mur ni une porte." alt="" coords="758,979,833,1004"/>
+<area shape="poly" id="edge19_Node000017_Node000018" title=" " alt="" coords="628,776,778,966,774,970,624,779"/>
+<area shape="poly" id="edge22_Node000020_Node000020" title=" " alt="" coords="394,405,388,396,391,386,404,380,425,377,451,381,462,390,458,394,449,386,425,383,406,385,395,389,393,395,399,402"/>
+<area shape="rect" id="Node000021" href="$labyrinthe_8cpp.html#a869aab2d2b73528abe6dd4e9b53c0c32" title="Teste si une case peut etre creusee (interieur de la grille et encore un mur)" alt="" coords="573,355,656,380"/>
+<area shape="poly" id="edge23_Node000020_Node000021" title=" " alt="" coords="460,405,559,379,561,384,462,410"/>
+<area shape="rect" id="Node000022" href="$labyrinthe_8cpp.html#ad0164c6aa8a06e94637cdc9f6166e933" title=" " alt="" coords="573,404,657,429"/>
+<area shape="poly" id="edge24_Node000020_Node000022" title=" " alt="" coords="461,414,559,414,559,419,461,419"/>
+<area shape="poly" id="edge26_Node000023_Node000017" title=" " alt="" coords="475,725,552,746,551,751,474,731"/>
+<area shape="rect" id="Node000026" href="$affichage_8cpp.html#a8e77c0b960136ca85c198f178d0e9d38" title="Affiche le bilan d&#39;une partie gagnee." alt="" coords="362,1004,489,1029"/>
+<area shape="poly" id="edge29_Node000025_Node000026" title=" " alt="" coords="272,951,381,996,379,1001,270,956"/>
+<area shape="rect" id="Node000027" href="$affichage_8cpp.html#a77590881c160e52a46e7fc838793e58f" title="Affiche le tour, le jour ou la nuit, les compteurs et les touches." alt="" coords="375,903,476,928"/>
+<area shape="poly" id="edge30_Node000025_Node000027" title=" " alt="" coords="285,932,360,921,361,927,285,937"/>
+<area shape="rect" id="Node000028" href="$jeu_8cpp.html#ad73d48f98a92e2a0459c8fc82031e8d0" title="Dit s&#39;il fait nuit." alt="" coords="580,929,649,955"/>
+<area shape="poly" id="edge41_Node000025_Node000028" title=" " alt="" coords="285,938,566,939,566,944,285,943"/>
+<area shape="rect" id="Node000029" href="$affichage_8cpp.html#a9d7e8af417b6d543da691e9c0e2f6f9f" title="Efface le terminal." alt="" coords="376,1053,475,1079"/>
+<area shape="poly" id="edge32_Node000025_Node000029" title=" " alt="" coords="254,952,298,994,327,1018,359,1040,370,1046,368,1050,356,1044,324,1023,294,998,250,956"/>
+<area shape="rect" id="Node000030" href="$partie_8cpp.html#a1182cc34634ddc26f3f49e657376097a" title=" " alt="" coords="377,1152,473,1177"/>
+<area shape="poly" id="edge33_Node000025_Node000030" title=" " alt="" coords="247,953,260,989,283,1039,316,1092,336,1117,359,1139,367,1144,363,1148,356,1143,332,1121,312,1095,279,1041,255,991,242,954"/>
+<area shape="rect" id="Node000031" href="$chemin_8cpp.html#ad6e46ae7ed6d80b3472ec2365e99ebf8" title="Deplace chaque garde : vers un joueur qu&#39;il voit, sinon au hasard." alt="" coords="363,1103,487,1128"/>
+<area shape="poly" id="edge34_Node000025_Node000031" title=" " alt="" coords="249,952,290,1017,322,1056,359,1089,367,1094,364,1099,356,1093,318,1059,286,1020,244,955"/>
+<area shape="rect" id="Node000033" href="$jeu_8cpp.html#a92d651087e88823543c2ea8644c48d3e" title="Teste si deux positions sont identiques." alt="" coords="737,803,853,828"/>
+<area shape="poly" id="edge45_Node000025_Node000033" title=" " alt="" coords="264,926,307,907,357,889,455,864,555,844,723,820,724,825,556,849,456,869,358,894,309,912,267,930"/>
+<area shape="rect" id="Node000036" href="$jeu_8cpp.html#af3facad10e05defa48d45b46eb9ebe7e" title="Lit une touche sans attendre la touche Entree." alt="" coords="396,1201,455,1227"/>
+<area shape="poly" id="edge42_Node000025_Node000036" title=" " alt="" coords="245,953,256,997,277,1060,311,1129,333,1160,359,1188,384,1202,381,1207,356,1192,329,1164,306,1131,272,1062,251,999,240,954"/>
+<area shape="rect" id="Node000039" href="$jeu_8cpp.html#a1765401f4aec72dca3d2d51dab0c1ad6" title="Deplace un joueur d&#39;une case et applique l&#39;effet de la case." alt="" coords="377,653,473,679"/>
+<area shape="poly" id="edge46_Node000025_Node000039" title=" " alt="" coords="240,927,251,883,273,819,307,750,329,718,356,689,364,683,367,687,359,693,333,721,311,753,278,821,256,884,245,928"/>
+<area shape="rect" id="Node000042" href="$affichage_8cpp.html#a17c4b9ffc324f9512c57f587803604c8" title="Affiche la grille, les joueurs et les gardes." alt="" coords="363,555,487,580"/>
+<area shape="poly" id="edge50_Node000025_Node000042" title=" " alt="" coords="241,927,278,806,312,723,355,641,376,612,398,588,402,592,380,616,360,643,317,725,283,808,246,929"/>
+<area shape="rect" id="Node000051" href="$jeu_8cpp.html#aee96725284f8ab6cfa0ed737c4af3bcf" title="Applique la penalite si un garde est sur le joueur." alt="" coords="366,801,485,827"/>
+<area shape="poly" id="edge61_Node000025_Node000051" title=" " alt="" coords="252,926,297,887,356,844,380,831,382,835,359,848,300,891,255,930"/>
+<area shape="poly" id="edge31_Node000027_Node000028" title=" " alt="" coords="477,920,567,933,566,938,476,925"/>
+<area shape="rect" id="Node000032" href="$chemin_8cpp.html#a4e0cb104f616603391bf53a488a73abe" title=" " alt="" coords="561,979,669,1004"/>
+<area shape="poly" id="edge35_Node000031_Node000032" title=" " alt="" coords="470,1100,492,1089,507,1078,516,1066,540,1040,580,1010,583,1014,543,1044,520,1070,510,1081,495,1094,472,1105"/>
+<area shape="rect" id="Node000034" href="$chemin_8cpp.html#aefe35f0ba2402f226ee5d9b9bae6be84" title=" " alt="" coords="578,1053,651,1079"/>
+<area shape="poly" id="edge38_Node000031_Node000034" title=" " alt="" coords="474,1100,564,1076,565,1081,475,1105"/>
+<area shape="rect" id="Node000035" href="$chemin_8cpp.html#a74cc0fec2fb15f0e981569fa403a3231" title="Teste si un garde voit un joueur : meme ligne ou colonne, assez pres, sans obstacle." alt="" coords="571,1103,659,1128"/>
+<area shape="poly" id="edge39_Node000031_Node000035" title=" " alt="" coords="488,1113,557,1113,557,1118,488,1118"/>
+<area shape="poly" id="edge36_Node000032_Node000018" title=" " alt="" coords="669,989,744,989,744,994,669,994"/>
+<area shape="poly" id="edge37_Node000032_Node000033" title=" " alt="" coords="667,976,686,965,718,936,744,902,781,839,785,842,749,905,722,940,690,969,669,981"/>
+<area shape="poly" id="edge40_Node000035_Node000018" title=" " alt="" coords="658,1102,687,1089,735,1052,773,1013,776,1017,739,1056,689,1094,660,1107"/>
+<area shape="rect" id="Node000037" href="$jeu_8cpp.html#a209d31bbbc1a88ed7783d0357b7e588b" title=" " alt="" coords="549,1201,680,1227"/>
+<area shape="poly" id="edge43_Node000036_Node000037" title=" " alt="" coords="455,1211,536,1211,536,1217,455,1217"/>
+<area shape="rect" id="Node000038" href="$jeu_8cpp.html#a7a2a05e3501ba6c6d36703c743233b2c" title=" " alt="" coords="742,1201,849,1227"/>
+<area shape="poly" id="edge44_Node000037_Node000038" title=" " alt="" coords="680,1211,728,1211,728,1217,680,1217"/>
+<area shape="rect" id="Node000040" href="$jeu_8cpp.html#ab2a1ae00b817afc9546e2d9047e645c5" title=" " alt="" coords="563,703,667,728"/>
+<area shape="poly" id="edge47_Node000039_Node000040" title=" " alt="" coords="474,676,553,697,551,702,473,681"/>
+<area shape="rect" id="Node000041" href="$jeu_8cpp.html#add4c592c0ab4e05fd2facf0874ce2fa9" title=" " alt="" coords="543,653,686,679"/>
+<area shape="poly" id="edge48_Node000039_Node000041" title=" " alt="" coords="474,663,530,663,530,669,474,669"/>
+<area shape="poly" id="edge49_Node000041_Node000033" title=" " alt="" coords="665,676,689,689,718,712,743,739,781,790,777,793,739,743,714,716,687,694,662,681"/>
+<area shape="poly" id="edge51_Node000042_Node000004" title=" " alt="" coords="476,552,491,540,510,509,517,477,515,445,509,413,505,382,505,350,515,320,540,292,563,277,589,267,616,261,645,259,699,264,747,274,746,279,699,269,644,264,617,266,590,272,566,281,543,296,520,323,510,351,510,381,515,412,520,444,522,477,515,511,495,544,479,557"/>
+<area shape="poly" id="edge58_Node000042_Node000006" title=" " alt="" coords="467,552,492,540,506,528,514,515,524,503,540,492,593,473,649,463,702,460,747,461,747,466,702,465,650,468,595,478,543,496,528,507,519,518,510,531,495,544,470,557"/>
+<area shape="rect" id="Node000043" href="$affichage_8cpp.html#acc8f84c6be698cbdfed3765fdd0a0e6f" title=" " alt="" coords="542,505,687,531"/>
+<area shape="poly" id="edge52_Node000042_Node000043" title=" " alt="" coords="474,552,551,532,552,537,475,557"/>
+<area shape="rect" id="Node000049" href="$affichage_8cpp.html#a168328f09182eb90748d993547bd8afb" title=" " alt="" coords="571,604,658,629"/>
+<area shape="poly" id="edge57_Node000042_Node000049" title=" " alt="" coords="475,577,559,600,558,605,474,583"/>
+<area shape="rect" id="Node000050" href="$affichage_8cpp.html#a6b44b1b4f0f9bd944afd7c68da627508" title=" " alt="" coords="553,555,676,580"/>
+<area shape="poly" id="edge59_Node000042_Node000050" title=" " alt="" coords="488,565,539,565,539,570,488,570"/>
+<area shape="poly" id="edge55_Node000043_Node000005" title=" " alt="" coords="629,503,767,387,770,391,633,507"/>
+<area shape="poly" id="edge56_Node000043_Node000006" title=" " alt="" coords="660,503,747,478,749,483,662,508"/>
+<area shape="rect" id="Node000044" href="$constantes_8h.html#a587a099b5228e39c74a525cb4ac5d786" title=" " alt="" coords="765,505,825,531"/>
+<area shape="poly" id="edge53_Node000043_Node000044" title=" " alt="" coords="687,515,751,515,751,521,687,521"/>
+<area shape="rect" id="Node000045" href="$constantes_8h.html#aed31d4db92c112edda1291acad69dd00" title=" " alt="" coords="764,555,827,580"/>
+<area shape="poly" id="edge54_Node000043_Node000045" title=" " alt="" coords="663,528,752,553,750,558,661,533"/>
+<area shape="poly" id="edge60_Node000050_Node000033" title=" " alt="" coords="670,578,690,591,711,613,730,638,759,693,779,746,791,788,786,790,774,747,754,695,725,641,707,617,686,595,667,582"/>
+<area shape="poly" id="edge62_Node000051_Node000033" title=" " alt="" coords="485,812,724,812,724,818,485,817"/>
+<area shape="poly" id="edge64_Node000052_Node000053" title=" " alt="" coords="294,214,364,214,364,219,294,219"/>
+<area shape="poly" id="edge65_Node000053_Node000010" title=" " alt="" coords="473,214,734,214,734,219,473,219"/>
+<area shape="poly" id="edge66_Node000053_Node000013" title=" " alt="" coords="472,202,553,180,554,185,474,207"/>
+</map>

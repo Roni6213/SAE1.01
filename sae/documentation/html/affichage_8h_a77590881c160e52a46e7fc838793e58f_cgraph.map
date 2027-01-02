@@ -1,0 +1,5 @@
+<map id="afficherHUD" name="afficherHUD">
+<area shape="rect" id="Node000001" title="Affiche le tour, le jour ou la nuit, les compteurs et les touches." alt="" coords="5,5,107,31"/>
+<area shape="rect" id="Node000002" href="$jeu_8cpp.html#ad73d48f98a92e2a0459c8fc82031e8d0" title="Dit s&#39;il fait nuit." alt="" coords="155,5,224,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="107,15,141,15,141,21,107,21"/>
+</map>

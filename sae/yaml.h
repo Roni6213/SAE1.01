@@ -30,4 +30,10 @@ bool estNombre (const string & texte);
  */
 void supprimerRetourChariot (string & texte);
 
+/**
+ * @brief [IA] Enleve la marque UTF-8 (BOM) au debut d'une ligne
+ * @param texte : la ligne a modifier
+ */
+void supprimerBOM (string & texte);
+
 #endif // YAML_H

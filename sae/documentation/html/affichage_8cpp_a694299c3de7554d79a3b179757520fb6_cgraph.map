@@ -1,0 +1,7 @@
+<map id="afficherRegles" name="afficherRegles">
+<area shape="rect" id="Node000001" title="Affiche le fichier des regles." alt="" coords="5,31,120,56"/>
+<area shape="rect" id="Node000002" href="$yaml_8cpp.html#aaa992fe972e94656e986a49ab4beb341" title="[IA] Enleve la marque UTF&#45;8 (BOM) au debut d&#39;une ligne" alt="" coords="198,5,317,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="120,33,184,25,185,30,120,39"/>
+<area shape="rect" id="Node000003" href="$yaml_8cpp.html#aed07c97d6c875cb4ae57167486e9c552" title="Enleve le retour chariot final d&#39;une ligne (fichiers crees sous Windows)" alt="" coords="168,55,347,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="120,48,155,52,154,57,120,53"/>
+</map>

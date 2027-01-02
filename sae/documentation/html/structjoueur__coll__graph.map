@@ -1,0 +1,5 @@
+<map id="joueur" name="joueur">
+<area shape="rect" id="Node000001" title="L&#39;etat d&#39;un joueur pendant une partie." alt="" coords="11,108,74,133"/>
+<area shape="rect" id="Node000002" href="$structposition.html" title="Une coordonnee dans la grille." alt="" coords="5,5,80,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="45,45,45,108,40,108,40,45"/>
+</map>

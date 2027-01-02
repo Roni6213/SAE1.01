@@ -1,0 +1,111 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="fr">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Capture The Flag:  Fichier source de chemin.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Capture The Flag
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Généré par Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Recherche');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function() { init_codefold(0); });
+/* @license-end */
+</script>
+</div><!-- top -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Chargement...</div>
+<div class="SRStatus" id="Searching">Recherche...</div>
+<div class="SRStatus" id="NoMatches">Aucune correspondance</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">chemin.h</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="chemin_8h.html">Aller à la documentation de ce fichier.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span> </div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#ifndef CHEMIN_H</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#define CHEMIN_H</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span> </div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="preprocessor">#include &lt;vector&gt;</span></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="preprocessor">#include &quot;<a class="code" href="type_8h.html">type.h</a>&quot;</span></div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="keyword">using namespace </span>std;</div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span> </div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span><span class="keywordtype">bool</span> <a class="code hl_function" href="chemin_8h.html#ae9e0c0cc387c9c2e2037b56a45ec0435">estLibre</a> (<span class="keyword">const</span> <a class="code hl_typedef" href="type_8h.html#ae204457ea87f70dff02fa99855b711ed">matrice2D</a> &amp; grille, <span class="keywordtype">int</span> lig, <span class="keywordtype">int</span> col);</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span> </div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>vector&lt;vector&lt;int&gt;&gt; <a class="code hl_function" href="chemin_8h.html#af368f01ed581fe305c4167ba02e0cd50">calculerDistances</a> (<span class="keyword">const</span> <a class="code hl_typedef" href="type_8h.html#ae204457ea87f70dff02fa99855b711ed">matrice2D</a> &amp; grille, <span class="keyword">const</span> <a class="code hl_struct" href="structposition.html">position</a> &amp; origine);</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span> </div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span><span class="keywordtype">bool</span> <a class="code hl_function" href="chemin_8h.html#a74cc0fec2fb15f0e981569fa403a3231">voitJoueur</a> (<span class="keyword">const</span> <a class="code hl_typedef" href="type_8h.html#ae204457ea87f70dff02fa99855b711ed">matrice2D</a> &amp; grille, <span class="keyword">const</span> <a class="code hl_struct" href="structposition.html">position</a> &amp; garde, <span class="keyword">const</span> <a class="code hl_struct" href="structposition.html">position</a> &amp; cible);</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span> </div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span><span class="keywordtype">void</span> <a class="code hl_function" href="chemin_8h.html#ad6e46ae7ed6d80b3472ec2365e99ebf8">deplacerGardes</a> (<a class="code hl_struct" href="structcarte.html">carte</a> &amp; laCarte, <span class="keyword">const</span> vector&lt;joueur&gt; &amp; joueurs);</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span> </div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span><span class="preprocessor">#endif </span><span class="comment">// CHEMIN_H</span></div>
+<div class="ttc" id="achemin_8h_html_a74cc0fec2fb15f0e981569fa403a3231"><div class="ttname"><a href="chemin_8h.html#a74cc0fec2fb15f0e981569fa403a3231">voitJoueur</a></div><div class="ttdeci">bool voitJoueur(const matrice2D &amp;grille, const position &amp;garde, const position &amp;cible)</div><div class="ttdoc">Teste si un garde voit un joueur : meme ligne ou colonne, assez pres, sans obstacle.</div><div class="ttdef"><b>Definition</b> chemin.cpp:38</div></div>
+<div class="ttc" id="achemin_8h_html_ad6e46ae7ed6d80b3472ec2365e99ebf8"><div class="ttname"><a href="chemin_8h.html#ad6e46ae7ed6d80b3472ec2365e99ebf8">deplacerGardes</a></div><div class="ttdeci">void deplacerGardes(carte &amp;laCarte, const vector&lt; joueur &gt; &amp;joueurs)</div><div class="ttdoc">Deplace chaque garde : vers un joueur qu'il voit, sinon au hasard.</div><div class="ttdef"><b>Definition</b> chemin.cpp:87</div></div>
+<div class="ttc" id="achemin_8h_html_ae9e0c0cc387c9c2e2037b56a45ec0435"><div class="ttname"><a href="chemin_8h.html#ae9e0c0cc387c9c2e2037b56a45ec0435">estLibre</a></div><div class="ttdeci">bool estLibre(const matrice2D &amp;grille, int lig, int col)</div><div class="ttdoc">Teste si une case est dans la grille et n'est ni un mur ni une porte.</div><div class="ttdef"><b>Definition</b> chemin.cpp:12</div></div>
+<div class="ttc" id="achemin_8h_html_af368f01ed581fe305c4167ba02e0cd50"><div class="ttname"><a href="chemin_8h.html#af368f01ed581fe305c4167ba02e0cd50">calculerDistances</a></div><div class="ttdeci">vector&lt; vector&lt; int &gt; &gt; calculerDistances(const matrice2D &amp;grille, const position &amp;origine)</div><div class="ttdoc">Calcule la distance a pied de chaque case (parcours en largeur)</div><div class="ttdef"><b>Definition</b> chemin.cpp:18</div></div>
+<div class="ttc" id="astructcarte_html"><div class="ttname"><a href="structcarte.html">carte</a></div><div class="ttdoc">Une carte : la grille et les positions de depart.</div><div class="ttdef"><b>Definition</b> type.h:45</div></div>
+<div class="ttc" id="astructposition_html"><div class="ttname"><a href="structposition.html">position</a></div><div class="ttdoc">Une coordonnee dans la grille.</div><div class="ttdef"><b>Definition</b> type.h:20</div></div>
+<div class="ttc" id="atype_8h_html"><div class="ttname"><a href="type_8h.html">type.h</a></div><div class="ttdoc">Types et structures de donnees du jeu.</div></div>
+<div class="ttc" id="atype_8h_html_ae204457ea87f70dff02fa99855b711ed"><div class="ttname"><a href="type_8h.html#ae204457ea87f70dff02fa99855b711ed">matrice2D</a></div><div class="ttdeci">vector&lt; ligne &gt; matrice2D</div><div class="ttdoc">la grille</div><div class="ttdef"><b>Definition</b> type.h:17</div></div>
+</div><!-- fragment --></div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Généré par&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+</small></address>
+</body>
+</html>

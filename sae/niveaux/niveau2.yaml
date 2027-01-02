@@ -1,0 +1,19 @@
+# SOURCE : niveau cree par une IA (Claude, Anthropic)
+nbLignes: 9
+nbColonnes: 15
+joueur:
+  ordonnee: 1
+  abscisse: 1
+drapeau:
+  ordonnee: 7
+  abscisse: 13
+grille: |
+  ###############
+  # #   #       #
+  # # #B# ##### #
+  # # #   #   # #
+  # ##### # # # #
+  #     # # #   #
+  ##### ### ### #
+  #K      D #   #
+  ###############

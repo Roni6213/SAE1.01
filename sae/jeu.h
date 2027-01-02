@@ -1,9 +1,9 @@
 /**
  * @file jeu.h
- * @brief Règles et mécaniques du jeu
+ * @brief Clavier, configuration et regles de deplacement
  *
  * SOURCE : code de l'equipe, modifie par une IA (Claude, Anthropic).
- * Modifications : noms, getch, commentaires de memePosition.
+ * [IA] Version finale : fichier largement reecrit par l'IA.
  */
 #ifndef JEU_H
 #define JEU_H
@@ -13,35 +13,26 @@
 #include "type.h"
 using namespace std;
 
+/** @brief Prepare la console (couleurs VT100 sous Windows) */
+void preparerConsole ();
+
 /**
- * @brief Lit une touche au clavier sans attendre la touche Entrée
- * @return kFinSaisie si l'entree est fermee ou apres Ctrl+C [IA], sinon la touche appuyée
+ * @brief Lit une touche sans attendre la touche Entree
+ * @return kFinSaisie apres Ctrl+C ou fin de saisie, kEspace pour une fleche, sinon la touche
  */
 char getch ();
 
 /**
- * @brief Crée une grille vide avec le joueur en haut à droite et le drapeau en bas à gauche
- * @param mat : la grille à remplir
+ * @brief Cree une grille vide avec le joueur en haut a droite et le drapeau en bas a gauche
+ * @param mat : la grille a remplir
  * @param nbLignes : nombre de lignes
  * @param nbColonnes : nombre de colonnes
- * @param posJoueur : position de départ du joueur (sortie)
+ * @param posJoueur : position du joueur (sortie)
  * @param posDrapeau : position du drapeau (sortie)
- * @param params : les symboles à utiliser
+ * @param params : les symboles a utiliser
  */
 void initMat (matrice2D & mat, unsigned nbLignes, unsigned nbColonnes,
-             position & posJoueur, position & posDrapeau,
-             const parametres & params);
-
-/**
- * @brief Déplace le joueur d'une case si c'est possible
- * @param mat : la grille
- * @param deplacement : la touche appuyée (minuscule ou majuscule)
- * @param pos : la position du joueur (mise à jour)
- * @param nbCoup : le compteur de coups (augmenté seulement si le déplacement a eu lieu)
- * @param params : les touches et les symboles à utiliser
- */
-void moveToken (matrice2D & mat, char deplacement, position & pos,
-               ushort & nbCoup, const parametres & params);
+              position & posJoueur, position & posDrapeau, const parametres & params);
 
 /**
  * @brief Teste si deux positions sont identiques
@@ -52,20 +43,46 @@ void moveToken (matrice2D & mat, char deplacement, position & pos,
 bool memePosition (const position & a, const position & b);
 
 /**
+ * @brief Dit s'il fait nuit
+ * @param nbTours : nombre de tours joues
+ * @return true une periode de kDureeCycle tours sur deux
+ */
+bool estNuit (unsigned nbTours);
+
+/**
+ * @brief Deplace un joueur d'une case et applique l'effet de la case
+ * @param laCarte : la carte (les objets ramasses disparaissent)
+ * @param leJoueur : le joueur a deplacer
+ * @param deplacement : la touche appuyee
+ * @param touches : les touches de ce joueur
+ * @param nuit : true s'il fait nuit (teleporteurs coupes)
+ * @return true si le deplacement a eu lieu
+ */
+bool moveToken (carte & laCarte, joueur & leJoueur, char deplacement,
+                const commandes & touches, bool nuit);
+
+/**
+ * @brief Applique la penalite si un garde est sur le joueur
+ * @param leJoueur : le joueur (renvoye au depart si touche)
+ * @param gardes : les positions des gardes
+ * @return true si le joueur a ete touche
+ */
+bool verifierContact (joueur & leJoueur, const vector<position> & gardes);
+
+/**
  * @brief Lit un fichier de configuration YAML (une paire cle: valeur par ligne)
- * @param nomFichier : le fichier à lire
- * @param configDefaut : les valeurs par défaut (renvoyées si le fichier n'existe pas)
+ * @param nomFichier : le fichier a lire
+ * @param configDefaut : les valeurs par defaut
  * @return la configuration lue
  */
 map<string, char> chargerConfigYAML (const string & nomFichier,
-                                    const map<string, char> & configDefaut);
+                                     const map<string, char> & configDefaut);
 
 /**
- * @brief Remplit les paramètres à partir du fichier de configuration
- * @param params : les paramètres à remplir
+ * @brief Remplit les parametres a partir du fichier de configuration
+ * @param params : les parametres a remplir
  * @param nomFichierConfig : le fichier de configuration
  */
 void initParams (parametres & params, const string & nomFichierConfig);
 
 #endif // JEU_H
-

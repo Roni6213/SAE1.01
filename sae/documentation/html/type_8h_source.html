@@ -1,0 +1,205 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="fr">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Capture The Flag:  Fichier source de type.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Capture The Flag
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Généré par Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Recherche');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function() { init_codefold(0); });
+/* @license-end */
+</script>
+</div><!-- top -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Chargement...</div>
+<div class="SRStatus" id="Searching">Recherche...</div>
+<div class="SRStatus" id="NoMatches">Aucune correspondance</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">type.h</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="type_8h.html">Aller à la documentation de ce fichier.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span> </div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#ifndef TYPE_H</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#define TYPE_H</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span> </div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="preprocessor">#include &lt;string&gt;</span></div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="preprocessor">#include &lt;vector&gt;</span></div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="preprocessor">#include &quot;<a class="code" href="constantes_8h.html">constantes.h</a>&quot;</span></div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="keyword">using namespace </span>std;</div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span> </div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno"><a class="line" href="type_8h.html#a802a32abb1788c2ccbe1cb88a3d56ea0">   16</a></span><span class="keyword">typedef</span> vector &lt;char&gt; <a class="code hl_typedef" href="type_8h.html#a802a32abb1788c2ccbe1cb88a3d56ea0">ligne</a>;      </div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno"><a class="line" href="type_8h.html#ae204457ea87f70dff02fa99855b711ed">   17</a></span><span class="keyword">typedef</span> vector &lt;ligne&gt; <a class="code hl_typedef" href="type_8h.html#ae204457ea87f70dff02fa99855b711ed">matrice2D</a>; </div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span> </div>
+<div class="foldopen" id="foldopen00020" data-start="{" data-end="};">
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno"><a class="line" href="structposition.html">   20</a></span><span class="keyword">struct </span><a class="code hl_struct" href="structposition.html">position</a> {</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno"><a class="line" href="structposition.html#a1f92da009705c5623aad22d45247e399">   21</a></span>    <span class="keywordtype">unsigned</span> <a class="code hl_variable" href="structposition.html#a1f92da009705c5623aad22d45247e399">abscisse</a>; </div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno"><a class="line" href="structposition.html#adbe4bc177ce744dabc09cd7af1648e57">   22</a></span>    <span class="keywordtype">unsigned</span> <a class="code hl_variable" href="structposition.html#adbe4bc177ce744dabc09cd7af1648e57">ordonnee</a>; </div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>};</div>
+</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span> </div>
+<div class="foldopen" id="foldopen00026" data-start="{" data-end="};">
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno"><a class="line" href="structcommandes.html">   26</a></span><span class="keyword">struct </span><a class="code hl_struct" href="structcommandes.html">commandes</a> {</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno"><a class="line" href="structcommandes.html#a6dd7b752194f919d38e895345def06e3">   27</a></span>    <span class="keywordtype">char</span> <a class="code hl_variable" href="structcommandes.html#a6dd7b752194f919d38e895345def06e3">haut</a>;   </div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno"><a class="line" href="structcommandes.html#aecf9927c605f0b45e284047e463565b5">   28</a></span>    <span class="keywordtype">char</span> <a class="code hl_variable" href="structcommandes.html#aecf9927c605f0b45e284047e463565b5">bas</a>;    </div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno"><a class="line" href="structcommandes.html#a7802d4bf097e36718db183cfb542bf2b">   29</a></span>    <span class="keywordtype">char</span> <a class="code hl_variable" href="structcommandes.html#a7802d4bf097e36718db183cfb542bf2b">gauche</a>; </div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno"><a class="line" href="structcommandes.html#a472907a5b1ed2406bf7cbf00061879ca">   30</a></span>    <span class="keywordtype">char</span> <a class="code hl_variable" href="structcommandes.html#a472907a5b1ed2406bf7cbf00061879ca">droite</a>; </div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>};</div>
+</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span> </div>
+<div class="foldopen" id="foldopen00034" data-start="{" data-end="};">
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno"><a class="line" href="structparametres.html">   34</a></span><span class="keyword">struct </span><a class="code hl_struct" href="structparametres.html">parametres</a> {</div>
+<div class="foldopen" id="foldopen00035" data-start="{" data-end="};">
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno"><a class="line" href="structparametres.html#a5e892c37f8d7f3f86c0e79c2e90ff40e">   35</a></span>    <a class="code hl_struct" href="structcommandes.html">commandes</a> <a class="code hl_variable" href="structparametres.html#a5e892c37f8d7f3f86c0e79c2e90ff40e">touchesJoueur1</a> = {<a class="code hl_variable" href="constantes_8h.html#af5b616a550d7124f41b38c59e0d6155d">kToucheHautDefaut</a>, <a class="code hl_variable" href="constantes_8h.html#a22896ba186fe03d48cd81789a7249daa">kToucheBasDefaut</a>,</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>                                <a class="code hl_variable" href="constantes_8h.html#a9d373549f69d0b1be924fd2af3635ef4">kToucheGaucheDefaut</a>, <a class="code hl_variable" href="constantes_8h.html#a9c8a4a6573bcc3b6eda169bfa7bbe71e">kToucheDroiteDefaut</a>};</div>
+</div>
+<div class="foldopen" id="foldopen00037" data-start="{" data-end="};">
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno"><a class="line" href="structparametres.html#ab090dbf3e05ae2efdf91cb62f9a001d3">   37</a></span>    <a class="code hl_struct" href="structcommandes.html">commandes</a> <a class="code hl_variable" href="structparametres.html#ab090dbf3e05ae2efdf91cb62f9a001d3">touchesJoueur2</a> = {<a class="code hl_variable" href="constantes_8h.html#aedfb39d33bf9006d55b7f8426de29961">kToucheHaut2Defaut</a>, <a class="code hl_variable" href="constantes_8h.html#aea385526785b1959f782baf0c53e622c">kToucheBas2Defaut</a>,</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>                                <a class="code hl_variable" href="constantes_8h.html#a334ae1078ee286d29331d4bf8c003722">kToucheGauche2Defaut</a>, <a class="code hl_variable" href="constantes_8h.html#aec6c55b8f865ee827d1c6e4c897cfabc">kToucheDroite2Defaut</a>};</div>
+</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno"><a class="line" href="structparametres.html#afa31b4bf3259ef7aa0e16d44c9e585b8">   39</a></span>    <span class="keywordtype">char</span> <a class="code hl_variable" href="structparametres.html#afa31b4bf3259ef7aa0e16d44c9e585b8">symboleJoueur</a>  = <a class="code hl_variable" href="constantes_8h.html#ac133304ff32b149420b818645aa3af57">kSymboleJoueur1</a>; </div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno"><a class="line" href="structparametres.html#a2f95a6dae2920e2c97e3338af11d9d68">   40</a></span>    <span class="keywordtype">char</span> <a class="code hl_variable" href="structparametres.html#a2f95a6dae2920e2c97e3338af11d9d68">symboleDrapeau</a> = <a class="code hl_variable" href="constantes_8h.html#a83a3143d955711b192a0bb5464e357db">kSymboleArrivee</a>; </div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno"><a class="line" href="structparametres.html#a1f0214a96de1bb9db845c6b8e6bd5c38">   41</a></span>    <span class="keywordtype">unsigned</span> <a class="code hl_variable" href="structparametres.html#a1f0214a96de1bb9db845c6b8e6bd5c38">couleurMur</a> = <a class="code hl_function" href="constantes_8h.html#a63a18a31ab7815ab0d4eb5c133e5d1a5">KReset</a>;          </div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>};</div>
+</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span> </div>
+<div class="foldopen" id="foldopen00045" data-start="{" data-end="};">
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno"><a class="line" href="structcarte.html">   45</a></span><span class="keyword">struct </span><a class="code hl_struct" href="structcarte.html">carte</a> {</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno"><a class="line" href="structcarte.html#abb2332571259509c6d76d475c9166e92">   46</a></span>    <a class="code hl_typedef" href="type_8h.html#ae204457ea87f70dff02fa99855b711ed">matrice2D</a> <a class="code hl_variable" href="structcarte.html#abb2332571259509c6d76d475c9166e92">grille</a>;        </div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno"><a class="line" href="structcarte.html#adcda342aed5745293e6d5a5b658d144f">   47</a></span>    <a class="code hl_struct" href="structposition.html">position</a> <a class="code hl_variable" href="structcarte.html#adcda342aed5745293e6d5a5b658d144f">depart1</a>;        </div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno"><a class="line" href="structcarte.html#ac2203a4d2b2e7d07c78dda5be89b55fd">   48</a></span>    <a class="code hl_struct" href="structposition.html">position</a> <a class="code hl_variable" href="structcarte.html#ac2203a4d2b2e7d07c78dda5be89b55fd">depart2</a>;        </div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno"><a class="line" href="structcarte.html#ab983b6980a8d8fb19372bd9c9116f231">   49</a></span>    <a class="code hl_struct" href="structposition.html">position</a> <a class="code hl_variable" href="structcarte.html#ab983b6980a8d8fb19372bd9c9116f231">drapeau</a>;        </div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno"><a class="line" href="structcarte.html#a4ae69d1dc61da3fd343f2066bdb5f4ed">   50</a></span>    vector&lt;position&gt; <a class="code hl_variable" href="structcarte.html#a4ae69d1dc61da3fd343f2066bdb5f4ed">gardes</a>; </div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>};</div>
+</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span> </div>
+<div class="foldopen" id="foldopen00054" data-start="{" data-end="};">
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno"><a class="line" href="structjoueur.html">   54</a></span><span class="keyword">struct </span><a class="code hl_struct" href="structjoueur.html">joueur</a> {</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno"><a class="line" href="structjoueur.html#a2b4eb640986190cabb10c64aa3b07baa">   55</a></span>    <a class="code hl_struct" href="structposition.html">position</a> <a class="code hl_variable" href="structjoueur.html#a2b4eb640986190cabb10c64aa3b07baa">pos</a>;            </div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno"><a class="line" href="structjoueur.html#a9ab930a9b3f8669f8926977387ef6db6">   56</a></span>    <a class="code hl_struct" href="structposition.html">position</a> <a class="code hl_variable" href="structjoueur.html#a9ab930a9b3f8669f8926977387ef6db6">depart</a>;         </div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno"><a class="line" href="structjoueur.html#a025ddade12c1c062a2876e63cf3bd4bd">   57</a></span>    <span class="keywordtype">unsigned</span> <a class="code hl_variable" href="structjoueur.html#a025ddade12c1c062a2876e63cf3bd4bd">nbCoups</a> = 0;    </div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno"><a class="line" href="structjoueur.html#aac20fe0677addd0f7a0a58372321b6bd">   58</a></span>    <span class="keywordtype">unsigned</span> <a class="code hl_variable" href="structjoueur.html#aac20fe0677addd0f7a0a58372321b6bd">nbCles</a> = 0;     </div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno"><a class="line" href="structjoueur.html#ad8603425cfaf2817e17c63d02dd48bbc">   59</a></span>    <span class="keywordtype">unsigned</span> <a class="code hl_variable" href="structjoueur.html#ad8603425cfaf2817e17c63d02dd48bbc">nbContacts</a> = 0; </div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno"><a class="line" href="structjoueur.html#a4a7a43218c16d247aab212779e747c49">   60</a></span>    <span class="keywordtype">unsigned</span> <a class="code hl_variable" href="structjoueur.html#a4a7a43218c16d247aab212779e747c49">nbBonus</a> = 0;    </div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>};</div>
+</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span> </div>
+<div class="foldopen" id="foldopen00064" data-start="{" data-end="};">
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno"><a class="line" href="structscore.html">   64</a></span><span class="keyword">struct </span><a class="code hl_struct" href="structscore.html">score</a> {</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno"><a class="line" href="structscore.html#a8ec6297915e8d7c2b0d7f00c76d1dd63">   65</a></span>    <span class="keywordtype">string</span> <a class="code hl_variable" href="structscore.html#a8ec6297915e8d7c2b0d7f00c76d1dd63">pseudo</a>;    </div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno"><a class="line" href="structscore.html#af467760f3e2483f80f93e66e1150632a">   66</a></span>    <span class="keywordtype">unsigned</span> <a class="code hl_variable" href="structscore.html#af467760f3e2483f80f93e66e1150632a">nbCoups</a>; </div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno"><a class="line" href="structscore.html#ac7462a8217bf7106db04ccb6f04f3cde">   67</a></span>    <span class="keywordtype">string</span> <a class="code hl_variable" href="structscore.html#ac7462a8217bf7106db04ccb6f04f3cde">niveau</a>;    </div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>};</div>
+</div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span> </div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span><span class="preprocessor">#endif </span><span class="comment">// TYPE_H</span></div>
+<div class="ttc" id="aconstantes_8h_html"><div class="ttname"><a href="constantes_8h.html">constantes.h</a></div><div class="ttdoc">Toutes les constantes du jeu Capture The Flag.</div></div>
+<div class="ttc" id="aconstantes_8h_html_a22896ba186fe03d48cd81789a7249daa"><div class="ttname"><a href="constantes_8h.html#a22896ba186fe03d48cd81789a7249daa">kToucheBasDefaut</a></div><div class="ttdeci">const char kToucheBasDefaut</div><div class="ttdef"><b>Definition</b> constantes.h:49</div></div>
+<div class="ttc" id="aconstantes_8h_html_a334ae1078ee286d29331d4bf8c003722"><div class="ttname"><a href="constantes_8h.html#a334ae1078ee286d29331d4bf8c003722">kToucheGauche2Defaut</a></div><div class="ttdeci">const char kToucheGauche2Defaut</div><div class="ttdef"><b>Definition</b> constantes.h:54</div></div>
+<div class="ttc" id="aconstantes_8h_html_a63a18a31ab7815ab0d4eb5c133e5d1a5"><div class="ttname"><a href="constantes_8h.html#a63a18a31ab7815ab0d4eb5c133e5d1a5">KReset</a></div><div class="ttdeci">const unsigned KReset(0)</div></div>
+<div class="ttc" id="aconstantes_8h_html_a83a3143d955711b192a0bb5464e357db"><div class="ttname"><a href="constantes_8h.html#a83a3143d955711b192a0bb5464e357db">kSymboleArrivee</a></div><div class="ttdeci">const char kSymboleArrivee</div><div class="ttdef"><b>Definition</b> constantes.h:36</div></div>
+<div class="ttc" id="aconstantes_8h_html_a9c8a4a6573bcc3b6eda169bfa7bbe71e"><div class="ttname"><a href="constantes_8h.html#a9c8a4a6573bcc3b6eda169bfa7bbe71e">kToucheDroiteDefaut</a></div><div class="ttdeci">const char kToucheDroiteDefaut</div><div class="ttdef"><b>Definition</b> constantes.h:51</div></div>
+<div class="ttc" id="aconstantes_8h_html_a9d373549f69d0b1be924fd2af3635ef4"><div class="ttname"><a href="constantes_8h.html#a9d373549f69d0b1be924fd2af3635ef4">kToucheGaucheDefaut</a></div><div class="ttdeci">const char kToucheGaucheDefaut</div><div class="ttdef"><b>Definition</b> constantes.h:50</div></div>
+<div class="ttc" id="aconstantes_8h_html_ac133304ff32b149420b818645aa3af57"><div class="ttname"><a href="constantes_8h.html#ac133304ff32b149420b818645aa3af57">kSymboleJoueur1</a></div><div class="ttdeci">const char kSymboleJoueur1</div><div class="ttdef"><b>Definition</b> constantes.h:34</div></div>
+<div class="ttc" id="aconstantes_8h_html_aea385526785b1959f782baf0c53e622c"><div class="ttname"><a href="constantes_8h.html#aea385526785b1959f782baf0c53e622c">kToucheBas2Defaut</a></div><div class="ttdeci">const char kToucheBas2Defaut</div><div class="ttdef"><b>Definition</b> constantes.h:53</div></div>
+<div class="ttc" id="aconstantes_8h_html_aec6c55b8f865ee827d1c6e4c897cfabc"><div class="ttname"><a href="constantes_8h.html#aec6c55b8f865ee827d1c6e4c897cfabc">kToucheDroite2Defaut</a></div><div class="ttdeci">const char kToucheDroite2Defaut</div><div class="ttdef"><b>Definition</b> constantes.h:55</div></div>
+<div class="ttc" id="aconstantes_8h_html_aedfb39d33bf9006d55b7f8426de29961"><div class="ttname"><a href="constantes_8h.html#aedfb39d33bf9006d55b7f8426de29961">kToucheHaut2Defaut</a></div><div class="ttdeci">const char kToucheHaut2Defaut</div><div class="ttdef"><b>Definition</b> constantes.h:52</div></div>
+<div class="ttc" id="aconstantes_8h_html_af5b616a550d7124f41b38c59e0d6155d"><div class="ttname"><a href="constantes_8h.html#af5b616a550d7124f41b38c59e0d6155d">kToucheHautDefaut</a></div><div class="ttdeci">const char kToucheHautDefaut</div><div class="ttdef"><b>Definition</b> constantes.h:48</div></div>
+<div class="ttc" id="astructcarte_html"><div class="ttname"><a href="structcarte.html">carte</a></div><div class="ttdoc">Une carte : la grille et les positions de depart.</div><div class="ttdef"><b>Definition</b> type.h:45</div></div>
+<div class="ttc" id="astructcarte_html_a4ae69d1dc61da3fd343f2066bdb5f4ed"><div class="ttname"><a href="structcarte.html#a4ae69d1dc61da3fd343f2066bdb5f4ed">carte::gardes</a></div><div class="ttdeci">vector&lt; position &gt; gardes</div><div class="ttdoc">positions des gardes</div><div class="ttdef"><b>Definition</b> type.h:50</div></div>
+<div class="ttc" id="astructcarte_html_ab983b6980a8d8fb19372bd9c9116f231"><div class="ttname"><a href="structcarte.html#ab983b6980a8d8fb19372bd9c9116f231">carte::drapeau</a></div><div class="ttdeci">position drapeau</div><div class="ttdoc">case a atteindre</div><div class="ttdef"><b>Definition</b> type.h:49</div></div>
+<div class="ttc" id="astructcarte_html_abb2332571259509c6d76d475c9166e92"><div class="ttname"><a href="structcarte.html#abb2332571259509c6d76d475c9166e92">carte::grille</a></div><div class="ttdeci">matrice2D grille</div><div class="ttdoc">murs, vides et objets</div><div class="ttdef"><b>Definition</b> type.h:46</div></div>
+<div class="ttc" id="astructcarte_html_ac2203a4d2b2e7d07c78dda5be89b55fd"><div class="ttname"><a href="structcarte.html#ac2203a4d2b2e7d07c78dda5be89b55fd">carte::depart2</a></div><div class="ttdeci">position depart2</div><div class="ttdoc">depart du joueur 2</div><div class="ttdef"><b>Definition</b> type.h:48</div></div>
+<div class="ttc" id="astructcarte_html_adcda342aed5745293e6d5a5b658d144f"><div class="ttname"><a href="structcarte.html#adcda342aed5745293e6d5a5b658d144f">carte::depart1</a></div><div class="ttdeci">position depart1</div><div class="ttdoc">depart du joueur 1</div><div class="ttdef"><b>Definition</b> type.h:47</div></div>
+<div class="ttc" id="astructcommandes_html"><div class="ttname"><a href="structcommandes.html">commandes</a></div><div class="ttdoc">Les quatre touches d'un joueur.</div><div class="ttdef"><b>Definition</b> type.h:26</div></div>
+<div class="ttc" id="astructcommandes_html_a472907a5b1ed2406bf7cbf00061879ca"><div class="ttname"><a href="structcommandes.html#a472907a5b1ed2406bf7cbf00061879ca">commandes::droite</a></div><div class="ttdeci">char droite</div><div class="ttdoc">touche pour aller a droite</div><div class="ttdef"><b>Definition</b> type.h:30</div></div>
+<div class="ttc" id="astructcommandes_html_a6dd7b752194f919d38e895345def06e3"><div class="ttname"><a href="structcommandes.html#a6dd7b752194f919d38e895345def06e3">commandes::haut</a></div><div class="ttdeci">char haut</div><div class="ttdoc">touche pour monter</div><div class="ttdef"><b>Definition</b> type.h:27</div></div>
+<div class="ttc" id="astructcommandes_html_a7802d4bf097e36718db183cfb542bf2b"><div class="ttname"><a href="structcommandes.html#a7802d4bf097e36718db183cfb542bf2b">commandes::gauche</a></div><div class="ttdeci">char gauche</div><div class="ttdoc">touche pour aller a gauche</div><div class="ttdef"><b>Definition</b> type.h:29</div></div>
+<div class="ttc" id="astructcommandes_html_aecf9927c605f0b45e284047e463565b5"><div class="ttname"><a href="structcommandes.html#aecf9927c605f0b45e284047e463565b5">commandes::bas</a></div><div class="ttdeci">char bas</div><div class="ttdoc">touche pour descendre</div><div class="ttdef"><b>Definition</b> type.h:28</div></div>
+<div class="ttc" id="astructjoueur_html"><div class="ttname"><a href="structjoueur.html">joueur</a></div><div class="ttdoc">L'etat d'un joueur pendant une partie.</div><div class="ttdef"><b>Definition</b> type.h:54</div></div>
+<div class="ttc" id="astructjoueur_html_a025ddade12c1c062a2876e63cf3bd4bd"><div class="ttname"><a href="structjoueur.html#a025ddade12c1c062a2876e63cf3bd4bd">joueur::nbCoups</a></div><div class="ttdeci">unsigned nbCoups</div><div class="ttdoc">compteur de coups</div><div class="ttdef"><b>Definition</b> type.h:57</div></div>
+<div class="ttc" id="astructjoueur_html_a2b4eb640986190cabb10c64aa3b07baa"><div class="ttname"><a href="structjoueur.html#a2b4eb640986190cabb10c64aa3b07baa">joueur::pos</a></div><div class="ttdeci">position pos</div><div class="ttdoc">position actuelle</div><div class="ttdef"><b>Definition</b> type.h:55</div></div>
+<div class="ttc" id="astructjoueur_html_a4a7a43218c16d247aab212779e747c49"><div class="ttname"><a href="structjoueur.html#a4a7a43218c16d247aab212779e747c49">joueur::nbBonus</a></div><div class="ttdeci">unsigned nbBonus</div><div class="ttdoc">bonus ramasses</div><div class="ttdef"><b>Definition</b> type.h:60</div></div>
+<div class="ttc" id="astructjoueur_html_a9ab930a9b3f8669f8926977387ef6db6"><div class="ttname"><a href="structjoueur.html#a9ab930a9b3f8669f8926977387ef6db6">joueur::depart</a></div><div class="ttdeci">position depart</div><div class="ttdoc">retour ici apres un contact</div><div class="ttdef"><b>Definition</b> type.h:56</div></div>
+<div class="ttc" id="astructjoueur_html_aac20fe0677addd0f7a0a58372321b6bd"><div class="ttname"><a href="structjoueur.html#aac20fe0677addd0f7a0a58372321b6bd">joueur::nbCles</a></div><div class="ttdeci">unsigned nbCles</div><div class="ttdoc">cles en poche</div><div class="ttdef"><b>Definition</b> type.h:58</div></div>
+<div class="ttc" id="astructjoueur_html_ad8603425cfaf2817e17c63d02dd48bbc"><div class="ttname"><a href="structjoueur.html#ad8603425cfaf2817e17c63d02dd48bbc">joueur::nbContacts</a></div><div class="ttdeci">unsigned nbContacts</div><div class="ttdoc">fois touche par un garde</div><div class="ttdef"><b>Definition</b> type.h:59</div></div>
+<div class="ttc" id="astructparametres_html"><div class="ttname"><a href="structparametres.html">parametres</a></div><div class="ttdoc">Les parametres de configuration du jeu.</div><div class="ttdef"><b>Definition</b> type.h:34</div></div>
+<div class="ttc" id="astructparametres_html_a1f0214a96de1bb9db845c6b8e6bd5c38"><div class="ttname"><a href="structparametres.html#a1f0214a96de1bb9db845c6b8e6bd5c38">parametres::couleurMur</a></div><div class="ttdeci">unsigned couleurMur</div><div class="ttdoc">couleur des murs</div><div class="ttdef"><b>Definition</b> type.h:41</div></div>
+<div class="ttc" id="astructparametres_html_a2f95a6dae2920e2c97e3338af11d9d68"><div class="ttname"><a href="structparametres.html#a2f95a6dae2920e2c97e3338af11d9d68">parametres::symboleDrapeau</a></div><div class="ttdeci">char symboleDrapeau</div><div class="ttdoc">drapeau</div><div class="ttdef"><b>Definition</b> type.h:40</div></div>
+<div class="ttc" id="astructparametres_html_a5e892c37f8d7f3f86c0e79c2e90ff40e"><div class="ttname"><a href="structparametres.html#a5e892c37f8d7f3f86c0e79c2e90ff40e">parametres::touchesJoueur1</a></div><div class="ttdeci">commandes touchesJoueur1</div><div class="ttdef"><b>Definition</b> type.h:35</div></div>
+<div class="ttc" id="astructparametres_html_ab090dbf3e05ae2efdf91cb62f9a001d3"><div class="ttname"><a href="structparametres.html#ab090dbf3e05ae2efdf91cb62f9a001d3">parametres::touchesJoueur2</a></div><div class="ttdeci">commandes touchesJoueur2</div><div class="ttdef"><b>Definition</b> type.h:37</div></div>
+<div class="ttc" id="astructparametres_html_afa31b4bf3259ef7aa0e16d44c9e585b8"><div class="ttname"><a href="structparametres.html#afa31b4bf3259ef7aa0e16d44c9e585b8">parametres::symboleJoueur</a></div><div class="ttdeci">char symboleJoueur</div><div class="ttdoc">joueur 1</div><div class="ttdef"><b>Definition</b> type.h:39</div></div>
+<div class="ttc" id="astructposition_html"><div class="ttname"><a href="structposition.html">position</a></div><div class="ttdoc">Une coordonnee dans la grille.</div><div class="ttdef"><b>Definition</b> type.h:20</div></div>
+<div class="ttc" id="astructposition_html_a1f92da009705c5623aad22d45247e399"><div class="ttname"><a href="structposition.html#a1f92da009705c5623aad22d45247e399">position::abscisse</a></div><div class="ttdeci">unsigned abscisse</div><div class="ttdoc">numero de colonne</div><div class="ttdef"><b>Definition</b> type.h:21</div></div>
+<div class="ttc" id="astructposition_html_adbe4bc177ce744dabc09cd7af1648e57"><div class="ttname"><a href="structposition.html#adbe4bc177ce744dabc09cd7af1648e57">position::ordonnee</a></div><div class="ttdeci">unsigned ordonnee</div><div class="ttdoc">numero de ligne</div><div class="ttdef"><b>Definition</b> type.h:22</div></div>
+<div class="ttc" id="astructscore_html"><div class="ttname"><a href="structscore.html">score</a></div><div class="ttdoc">Une entree du classement.</div><div class="ttdef"><b>Definition</b> type.h:64</div></div>
+<div class="ttc" id="astructscore_html_a8ec6297915e8d7c2b0d7f00c76d1dd63"><div class="ttname"><a href="structscore.html#a8ec6297915e8d7c2b0d7f00c76d1dd63">score::pseudo</a></div><div class="ttdeci">string pseudo</div><div class="ttdoc">nom du joueur</div><div class="ttdef"><b>Definition</b> type.h:65</div></div>
+<div class="ttc" id="astructscore_html_ac7462a8217bf7106db04ccb6f04f3cde"><div class="ttname"><a href="structscore.html#ac7462a8217bf7106db04ccb6f04f3cde">score::niveau</a></div><div class="ttdeci">string niveau</div><div class="ttdoc">ex : &quot;Campagne&quot; ou &quot;Aleatoire&quot;</div><div class="ttdef"><b>Definition</b> type.h:67</div></div>
+<div class="ttc" id="astructscore_html_af467760f3e2483f80f93e66e1150632a"><div class="ttname"><a href="structscore.html#af467760f3e2483f80f93e66e1150632a">score::nbCoups</a></div><div class="ttdeci">unsigned nbCoups</div><div class="ttdoc">total des coups</div><div class="ttdef"><b>Definition</b> type.h:66</div></div>
+<div class="ttc" id="atype_8h_html_a802a32abb1788c2ccbe1cb88a3d56ea0"><div class="ttname"><a href="type_8h.html#a802a32abb1788c2ccbe1cb88a3d56ea0">ligne</a></div><div class="ttdeci">vector&lt; char &gt; ligne</div><div class="ttdoc">une ligne de la grille</div><div class="ttdef"><b>Definition</b> type.h:16</div></div>
+<div class="ttc" id="atype_8h_html_ae204457ea87f70dff02fa99855b711ed"><div class="ttname"><a href="type_8h.html#ae204457ea87f70dff02fa99855b711ed">matrice2D</a></div><div class="ttdeci">vector&lt; ligne &gt; matrice2D</div><div class="ttdoc">la grille</div><div class="ttdef"><b>Definition</b> type.h:17</div></div>
+</div><!-- fragment --></div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Généré par&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+</small></address>
+</body>
+</html>

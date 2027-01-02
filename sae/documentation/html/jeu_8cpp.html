@@ -1,0 +1,1143 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="fr">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Capture The Flag: Référence du fichier jeu.cpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Capture The Flag
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Généré par Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Recherche');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Chargement...</div>
+<div class="SRStatus" id="Searching">Recherche...</div>
+<div class="SRStatus" id="NoMatches">Aucune correspondance</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#func-members">Fonctions</a>  </div>
+  <div class="headertitle"><div class="title">Référence du fichier jeu.cpp</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Règles et mécaniques du jeu.  
+<a href="#details">Plus de détails...</a></p>
+<div class="textblock"><code>#include &lt;iostream&gt;</code><br />
+<code>#include &lt;fstream&gt;</code><br />
+<code>#include &lt;cctype&gt;</code><br />
+<code>#include &lt;termios.h&gt;</code><br />
+<code>#include &lt;unistd.h&gt;</code><br />
+<code>#include &quot;<a class="el" href="jeu_8h_source.html">jeu.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="yaml_8h_source.html">yaml.h</a>&quot;</code><br />
+</div><div class="textblock"><div class="dynheader">
+Graphe des dépendances par inclusion de jeu.cpp:</div>
+<div class="dyncontent">
+<div class="center"><img src="jeu_8cpp__incl.png" border="0" usemap="#ajeu_8cpp" alt=""/></div>
+<map name="ajeu_8cpp" id="ajeu_8cpp">
+<area shape="rect" title="Règles et mécaniques du jeu." alt="" coords="304,5,373,31"/>
+<area shape="rect" title=" " alt="" coords="5,79,85,104"/>
+<area shape="poly" title=" " alt="" coords="304,30,100,80,98,74,303,25"/>
+<area shape="rect" title=" " alt="" coords="110,79,183,104"/>
+<area shape="poly" title=" " alt="" coords="309,33,192,76,190,71,307,28"/>
+<area shape="rect" title=" " alt="" coords="207,79,273,104"/>
+<area shape="poly" title=" " alt="" coords="324,33,269,73,266,68,321,29"/>
+<area shape="rect" title=" " alt="" coords="297,79,381,104"/>
+<area shape="poly" title=" " alt="" coords="341,31,341,65,336,65,336,31"/>
+<area shape="rect" title=" " alt="" coords="405,79,480,104"/>
+<area shape="poly" title=" " alt="" coords="357,28,416,68,413,73,354,33"/>
+<area shape="rect" href="jeu_8h.html" title="Clavier, configuration et regles de deplacement." alt="" coords="505,79,559,104"/>
+<area shape="poly" title=" " alt="" coords="371,28,493,73,491,78,369,33"/>
+<area shape="rect" href="yaml_8h.html" title="Petites fonctions communes a la lecture des fichiers YAML." alt="" coords="620,152,687,177"/>
+<area shape="poly" title=" " alt="" coords="374,20,467,36,521,53,572,76,610,106,639,139,635,142,607,110,569,81,519,58,465,41,373,25"/>
+<area shape="rect" title=" " alt="" coords="308,299,359,324"/>
+<area shape="poly" title=" " alt="" coords="505,103,463,119,413,145,365,180,344,202,328,227,323,241,322,256,327,285,321,286,316,256,318,239,323,224,340,199,361,176,410,140,461,114,504,98"/>
+<area shape="rect" title=" " alt="" coords="528,299,587,324"/>
+<area shape="poly" title=" " alt="" coords="536,104,543,152,557,285,552,285,537,152,531,104"/>
+<area shape="rect" href="type_8h.html" title="Types et structures de donnees du jeu." alt="" coords="466,152,529,177"/>
+<area shape="poly" title=" " alt="" coords="529,106,511,141,507,138,524,103"/>
+<area shape="poly" title=" " alt="" coords="505,177,550,285,545,287,500,179"/>
+<area shape="rect" title=" " alt="" coords="387,299,450,324"/>
+<area shape="poly" title=" " alt="" coords="494,179,457,252,436,288,431,286,452,249,489,176"/>
+<area shape="rect" href="constantes_8h.html" title="Toutes les constantes du jeu Capture The Flag." alt="" coords="338,225,443,251"/>
+<area shape="poly" title=" " alt="" coords="482,180,421,220,418,215,479,175"/>
+<area shape="poly" title=" " alt="" coords="383,253,353,290,349,286,379,249"/>
+<area shape="poly" title=" " alt="" coords="418,248,519,291,517,296,416,253"/>
+<area shape="poly" title=" " alt="" coords="398,250,412,285,407,287,393,252"/>
+<area shape="poly" title=" " alt="" coords="649,179,604,252,577,289,572,286,599,249,644,176"/>
+</map>
+</div>
+</div><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
+Fonctions</h2></td></tr>
+<tr class="memitem:aa4af8702ad3bdcd1ed82da105678eec6" id="r_aa4af8702ad3bdcd1ed82da105678eec6"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="jeu_8cpp.html#aa4af8702ad3bdcd1ed82da105678eec6">preparerConsole</a> ()</td></tr>
+<tr class="memdesc:aa4af8702ad3bdcd1ed82da105678eec6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Prepare la console (couleurs VT100 sous Windows)  <br /></td></tr>
+<tr class="separator:aa4af8702ad3bdcd1ed82da105678eec6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7a2a05e3501ba6c6d36703c743233b2c" id="r_a7a2a05e3501ba6c6d36703c743233b2c"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="jeu_8cpp.html#a7a2a05e3501ba6c6d36703c743233b2c">lireCaractere</a> (char &amp;caractere)</td></tr>
+<tr class="separator:a7a2a05e3501ba6c6d36703c743233b2c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a209d31bbbc1a88ed7783d0357b7e588b" id="r_a209d31bbbc1a88ed7783d0357b7e588b"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="jeu_8cpp.html#a209d31bbbc1a88ed7783d0357b7e588b">ignorerSequence</a> ()</td></tr>
+<tr class="separator:a209d31bbbc1a88ed7783d0357b7e588b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af3facad10e05defa48d45b46eb9ebe7e" id="r_af3facad10e05defa48d45b46eb9ebe7e"><td class="memItemLeft" align="right" valign="top">char&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="jeu_8cpp.html#af3facad10e05defa48d45b46eb9ebe7e">getch</a> ()</td></tr>
+<tr class="memdesc:af3facad10e05defa48d45b46eb9ebe7e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lit une touche sans attendre la touche Entree.  <br /></td></tr>
+<tr class="separator:af3facad10e05defa48d45b46eb9ebe7e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a93aa81b360bf58114ee7f0fed1a4ef0e" id="r_a93aa81b360bf58114ee7f0fed1a4ef0e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="jeu_8cpp.html#a93aa81b360bf58114ee7f0fed1a4ef0e">initMat</a> (<a class="el" href="type_8h.html#ae204457ea87f70dff02fa99855b711ed">matrice2D</a> &amp;mat, unsigned nbLignes, unsigned nbColonnes, <a class="el" href="structposition.html">position</a> &amp;posJoueur, <a class="el" href="structposition.html">position</a> &amp;posDrapeau, const <a class="el" href="structparametres.html">parametres</a> &amp;params)</td></tr>
+<tr class="memdesc:a93aa81b360bf58114ee7f0fed1a4ef0e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cree une grille vide avec le joueur en haut a droite et le drapeau en bas a gauche.  <br /></td></tr>
+<tr class="separator:a93aa81b360bf58114ee7f0fed1a4ef0e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a92d651087e88823543c2ea8644c48d3e" id="r_a92d651087e88823543c2ea8644c48d3e"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="jeu_8cpp.html#a92d651087e88823543c2ea8644c48d3e">memePosition</a> (const <a class="el" href="structposition.html">position</a> &amp;a, const <a class="el" href="structposition.html">position</a> &amp;b)</td></tr>
+<tr class="memdesc:a92d651087e88823543c2ea8644c48d3e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Teste si deux positions sont identiques.  <br /></td></tr>
+<tr class="separator:a92d651087e88823543c2ea8644c48d3e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad73d48f98a92e2a0459c8fc82031e8d0" id="r_ad73d48f98a92e2a0459c8fc82031e8d0"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="jeu_8cpp.html#ad73d48f98a92e2a0459c8fc82031e8d0">estNuit</a> (unsigned nbTours)</td></tr>
+<tr class="memdesc:ad73d48f98a92e2a0459c8fc82031e8d0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Dit s'il fait nuit.  <br /></td></tr>
+<tr class="separator:ad73d48f98a92e2a0459c8fc82031e8d0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab2a1ae00b817afc9546e2d9047e645c5" id="r_ab2a1ae00b817afc9546e2d9047e645c5"><td class="memItemLeft" align="right" valign="top">static char&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="jeu_8cpp.html#ab2a1ae00b817afc9546e2d9047e645c5">enMinuscule</a> (char lettre)</td></tr>
+<tr class="separator:ab2a1ae00b817afc9546e2d9047e645c5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:add4c592c0ab4e05fd2facf0874ce2fa9" id="r_add4c592c0ab4e05fd2facf0874ce2fa9"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="structposition.html">position</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="jeu_8cpp.html#add4c592c0ab4e05fd2facf0874ce2fa9">teleporteurSuivant</a> (const <a class="el" href="type_8h.html#ae204457ea87f70dff02fa99855b711ed">matrice2D</a> &amp;grille, const <a class="el" href="structposition.html">position</a> &amp;actuel)</td></tr>
+<tr class="separator:add4c592c0ab4e05fd2facf0874ce2fa9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1765401f4aec72dca3d2d51dab0c1ad6" id="r_a1765401f4aec72dca3d2d51dab0c1ad6"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="jeu_8cpp.html#a1765401f4aec72dca3d2d51dab0c1ad6">moveToken</a> (<a class="el" href="structcarte.html">carte</a> &amp;laCarte, <a class="el" href="structjoueur.html">joueur</a> &amp;leJoueur, char deplacement, const <a class="el" href="structcommandes.html">commandes</a> &amp;touches, bool nuit)</td></tr>
+<tr class="memdesc:a1765401f4aec72dca3d2d51dab0c1ad6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Deplace un joueur d'une case et applique l'effet de la case.  <br /></td></tr>
+<tr class="separator:a1765401f4aec72dca3d2d51dab0c1ad6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aee96725284f8ab6cfa0ed737c4af3bcf" id="r_aee96725284f8ab6cfa0ed737c4af3bcf"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="jeu_8cpp.html#aee96725284f8ab6cfa0ed737c4af3bcf">verifierContact</a> (<a class="el" href="structjoueur.html">joueur</a> &amp;leJoueur, const vector&lt; <a class="el" href="structposition.html">position</a> &gt; &amp;gardes)</td></tr>
+<tr class="memdesc:aee96725284f8ab6cfa0ed737c4af3bcf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Applique la penalite si un garde est sur le joueur.  <br /></td></tr>
+<tr class="separator:aee96725284f8ab6cfa0ed737c4af3bcf"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adb198392209d076240097620e3443ae3" id="r_adb198392209d076240097620e3443ae3"><td class="memItemLeft" align="right" valign="top">map&lt; string, char &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="jeu_8cpp.html#adb198392209d076240097620e3443ae3">chargerConfigYAML</a> (const string &amp;nomFichier, const map&lt; string, char &gt; &amp;configDefaut)</td></tr>
+<tr class="memdesc:adb198392209d076240097620e3443ae3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lit un fichier de configuration YAML (une paire cle: valeur par ligne)  <br /></td></tr>
+<tr class="separator:adb198392209d076240097620e3443ae3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adad34a0fb3e208cae8d229f3e5b74df3" id="r_adad34a0fb3e208cae8d229f3e5b74df3"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="jeu_8cpp.html#adad34a0fb3e208cae8d229f3e5b74df3">touchesValides</a> (const string &amp;touches)</td></tr>
+<tr class="separator:adad34a0fb3e208cae8d229f3e5b74df3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abf166d10b45a56a192a29d26ac3d676b" id="r_abf166d10b45a56a192a29d26ac3d676b"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="jeu_8cpp.html#abf166d10b45a56a192a29d26ac3d676b">symboleValide</a> (char symbole)</td></tr>
+<tr class="separator:abf166d10b45a56a192a29d26ac3d676b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1733bb782b7365eb4b6fff56cdf9bbea" id="r_a1733bb782b7365eb4b6fff56cdf9bbea"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="structcommandes.html">commandes</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="jeu_8cpp.html#a1733bb782b7365eb4b6fff56cdf9bbea">lireCommandes</a> (const map&lt; string, char &gt; &amp;config, const string &amp;haut, const string &amp;bas, const string &amp;gauche, const string &amp;droite)</td></tr>
+<tr class="separator:a1733bb782b7365eb4b6fff56cdf9bbea"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae64de15868ef908a32d7c3cfd73db125" id="r_ae64de15868ef908a32d7c3cfd73db125"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="jeu_8cpp.html#ae64de15868ef908a32d7c3cfd73db125">initParams</a> (<a class="el" href="structparametres.html">parametres</a> &amp;params, const string &amp;nomFichierConfig)</td></tr>
+<tr class="memdesc:ae64de15868ef908a32d7c3cfd73db125"><td class="mdescLeft">&#160;</td><td class="mdescRight">Remplit les parametres a partir du fichier de configuration.  <br /></td></tr>
+<tr class="separator:ae64de15868ef908a32d7c3cfd73db125"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">Description détaillée</h2>
+<div class="textblock"><p>Règles et mécaniques du jeu. </p>
+<p>SOURCE : code de l'equipe, modifie par une IA (Claude, Anthropic). [IA] Version finale : fichier largement reecrit par l'IA. </p>
+</div><h2 class="groupheader">Documentation des fonctions</h2>
+<a id="adb198392209d076240097620e3443ae3" name="adb198392209d076240097620e3443ae3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adb198392209d076240097620e3443ae3">&#9670;&#160;</a></span>chargerConfigYAML()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">map&lt; string, char &gt; chargerConfigYAML </td>
+          <td>(</td>
+          <td class="paramtype">const string &amp;&#160;</td>
+          <td class="paramname"><em>nomFichier</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const map&lt; string, char &gt; &amp;&#160;</td>
+          <td class="paramname"><em>configDefaut</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Lit un fichier de configuration YAML (une paire cle: valeur par ligne) </p>
+<dl class="params"><dt>Paramètres</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">nomFichier</td><td>: le fichier a lire </td></tr>
+    <tr><td class="paramname">configDefaut</td><td>: les valeurs par defaut </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Renvoie</dt><dd>la configuration lue </dd></dl>
+<div class="dynheader">
+Voici le graphe d'appel pour cette fonction :</div>
+<div class="dyncontent">
+<div class="center"><img src="jeu_8cpp_adb198392209d076240097620e3443ae3_cgraph.png" border="0" usemap="#ajeu_8cpp_adb198392209d076240097620e3443ae3_cgraph" alt=""/></div>
+<map name="ajeu_8cpp_adb198392209d076240097620e3443ae3_cgraph" id="ajeu_8cpp_adb198392209d076240097620e3443ae3_cgraph">
+<area shape="rect" title="Lit un fichier de configuration YAML (une paire cle: valeur par ligne)" alt="" coords="5,31,152,56"/>
+<area shape="rect" href="yaml_8cpp.html#a132f399b87b483094510c1e0f988836d" title="Enleve les espaces au debut et a la fin d&#39;un texte." alt="" coords="221,5,298,31"/>
+<area shape="poly" title=" " alt="" coords="152,30,206,23,207,28,153,36"/>
+<area shape="rect" href="yaml_8cpp.html#aaa992fe972e94656e986a49ab4beb341" title="[IA] Enleve la marque UTF&#45;8 (BOM) au debut d&#39;une ligne" alt="" coords="200,55,319,80"/>
+<area shape="poly" title=" " alt="" coords="153,50,187,55,186,60,152,56"/>
+</map>
+</div>
+<div class="dynheader">
+Voici le graphe des appelants de cette fonction :</div>
+<div class="dyncontent">
+<div class="center"><img src="jeu_8cpp_adb198392209d076240097620e3443ae3_icgraph.png" border="0" usemap="#ajeu_8cpp_adb198392209d076240097620e3443ae3_icgraph" alt=""/></div>
+<map name="ajeu_8cpp_adb198392209d076240097620e3443ae3_icgraph" id="ajeu_8cpp_adb198392209d076240097620e3443ae3_icgraph">
+<area shape="rect" title="Lit un fichier de configuration YAML (une paire cle: valeur par ligne)" alt="" coords="345,5,492,31"/>
+<area shape="rect" href="jeu_8cpp.html#ae64de15868ef908a32d7c3cfd73db125" title="Remplit les parametres a partir du fichier de configuration." alt="" coords="207,5,297,31"/>
+<area shape="poly" title=" " alt="" coords="331,21,298,21,298,15,331,15"/>
+<area shape="rect" href="menu_8cpp.html#aeb20a78f27f5e86fee264aab32ceaa15" title="Boucle principale : affiche le menu et lance l&#39;action choisie." alt="" coords="108,5,159,31"/>
+<area shape="poly" title=" " alt="" coords="193,21,159,21,159,15,193,15"/>
+<area shape="rect" href="main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title="Initialise le hasard et la console, puis lance le menu." alt="" coords="5,5,60,31"/>
+<area shape="poly" title=" " alt="" coords="94,21,60,21,60,15,94,15"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="ab2a1ae00b817afc9546e2d9047e645c5" name="ab2a1ae00b817afc9546e2d9047e645c5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab2a1ae00b817afc9546e2d9047e645c5">&#9670;&#160;</a></span>enMinuscule()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static char enMinuscule </td>
+          <td>(</td>
+          <td class="paramtype">char&#160;</td>
+          <td class="paramname"><em>lettre</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+Voici le graphe des appelants de cette fonction :</div>
+<div class="dyncontent">
+<div class="center"><img src="jeu_8cpp_ab2a1ae00b817afc9546e2d9047e645c5_icgraph.png" border="0" usemap="#ajeu_8cpp_ab2a1ae00b817afc9546e2d9047e645c5_icgraph" alt=""/></div>
+<map name="ajeu_8cpp_ab2a1ae00b817afc9546e2d9047e645c5_icgraph" id="ajeu_8cpp_ab2a1ae00b817afc9546e2d9047e645c5_icgraph">
+<area shape="rect" title=" " alt="" coords="693,44,797,69"/>
+<area shape="rect" href="jeu_8cpp.html#a1733bb782b7365eb4b6fff56cdf9bbea" title=" " alt="" coords="520,19,645,44"/>
+<area shape="poly" title=" " alt="" coords="679,49,645,44,646,38,680,44"/>
+<area shape="rect" href="jeu_8cpp.html#a1765401f4aec72dca3d2d51dab0c1ad6" title="Deplace un joueur d&#39;une case et applique l&#39;effet de la case." alt="" coords="535,68,631,93"/>
+<area shape="poly" title=" " alt="" coords="680,69,631,76,630,71,679,64"/>
+<area shape="rect" href="jeu_8cpp.html#ae64de15868ef908a32d7c3cfd73db125" title="Remplit les parametres a partir du fichier de configuration." alt="" coords="381,5,471,31"/>
+<area shape="poly" title=" " alt="" coords="506,27,471,24,472,19,506,22"/>
+<area shape="rect" href="menu_8cpp.html#aeb20a78f27f5e86fee264aab32ceaa15" title="Boucle principale : affiche le menu et lance l&#39;action choisie." alt="" coords="108,68,159,93"/>
+<area shape="poly" title=" " alt="" coords="367,15,290,16,248,22,208,32,175,49,150,70,147,65,173,45,206,28,247,17,289,11,367,10"/>
+<area shape="rect" href="main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title="Initialise le hasard et la console, puis lance le menu." alt="" coords="5,68,60,93"/>
+<area shape="poly" title=" " alt="" coords="94,83,60,83,60,78,94,78"/>
+<area shape="rect" href="partie_8cpp.html#aadb333617ca8e7d952f58e9e5ae1ccdc" title="Joue une carte jusqu&#39;a la victoire ou l&#39;abandon, a tour de role." alt="" coords="380,68,472,93"/>
+<area shape="poly" title=" " alt="" coords="521,83,473,83,473,78,521,78"/>
+<area shape="rect" href="menu_8cpp.html#a993eb6808f1aad2a23a8da25276e2aef" title=" " alt="" coords="212,43,327,68"/>
+<area shape="poly" title=" " alt="" coords="366,74,326,67,327,62,367,68"/>
+<area shape="rect" href="menu_8cpp.html#aa9dba7c7ab23a78352690f1df0514368" title=" " alt="" coords="207,92,332,117"/>
+<area shape="poly" title=" " alt="" coords="367,92,333,98,332,92,366,87"/>
+<area shape="rect" href="menu_8cpp.html#a5586ac2d6009ffa967b40db713e44a75" title=" " alt="" coords="220,141,319,167"/>
+<area shape="poly" title=" " alt="" coords="392,102,333,132,306,144,304,139,331,128,390,98"/>
+<area shape="poly" title=" " alt="" coords="199,71,159,79,158,73,198,66"/>
+<area shape="poly" title=" " alt="" coords="192,94,158,88,159,82,193,89"/>
+<area shape="poly" title=" " alt="" coords="218,138,205,132,150,96,153,91,208,128,220,133"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="ad73d48f98a92e2a0459c8fc82031e8d0" name="ad73d48f98a92e2a0459c8fc82031e8d0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad73d48f98a92e2a0459c8fc82031e8d0">&#9670;&#160;</a></span>estNuit()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool estNuit </td>
+          <td>(</td>
+          <td class="paramtype">unsigned&#160;</td>
+          <td class="paramname"><em>nbTours</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Dit s'il fait nuit. </p>
+<dl class="params"><dt>Paramètres</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">nbTours</td><td>: nombre de tours joues </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Renvoie</dt><dd>true une periode de kDureeCycle tours sur deux </dd></dl>
+<div class="dynheader">
+Voici le graphe des appelants de cette fonction :</div>
+<div class="dyncontent">
+<div class="center"><img src="jeu_8cpp_ad73d48f98a92e2a0459c8fc82031e8d0_icgraph.png" border="0" usemap="#ajeu_8cpp_ad73d48f98a92e2a0459c8fc82031e8d0_icgraph" alt=""/></div>
+<map name="ajeu_8cpp_ad73d48f98a92e2a0459c8fc82031e8d0_icgraph" id="ajeu_8cpp_ad73d48f98a92e2a0459c8fc82031e8d0_icgraph">
+<area shape="rect" title="Dit s&#39;il fait nuit." alt="" coords="567,55,636,80"/>
+<area shape="rect" href="affichage_8cpp.html#a77590881c160e52a46e7fc838793e58f" title="Affiche le tour, le jour ou la nuit, les compteurs et les touches." alt="" coords="417,29,519,55"/>
+<area shape="poly" title=" " alt="" coords="552,61,519,54,520,49,553,56"/>
+<area shape="rect" href="partie_8cpp.html#aadb333617ca8e7d952f58e9e5ae1ccdc" title="Joue une carte jusqu&#39;a la victoire ou l&#39;abandon, a tour de role." alt="" coords="277,55,369,80"/>
+<area shape="poly" title=" " alt="" coords="553,70,370,70,370,65,553,65"/>
+<area shape="poly" title=" " alt="" coords="404,56,370,62,369,57,403,51"/>
+<area shape="rect" href="menu_8cpp.html#a993eb6808f1aad2a23a8da25276e2aef" title=" " alt="" coords="109,5,224,31"/>
+<area shape="poly" title=" " alt="" coords="269,53,207,33,209,28,270,48"/>
+<area shape="rect" href="menu_8cpp.html#aa9dba7c7ab23a78352690f1df0514368" title=" " alt="" coords="104,55,229,80"/>
+<area shape="poly" title=" " alt="" coords="263,70,230,70,230,65,263,65"/>
+<area shape="rect" href="menu_8cpp.html#a5586ac2d6009ffa967b40db713e44a75" title=" " alt="" coords="117,104,216,129"/>
+<area shape="poly" title=" " alt="" coords="270,87,209,106,207,101,269,82"/>
+<area shape="rect" href="menu_8cpp.html#aeb20a78f27f5e86fee264aab32ceaa15" title="Boucle principale : affiche le menu et lance l&#39;action choisie." alt="" coords="5,55,56,80"/>
+<area shape="poly" title=" " alt="" coords="119,38,57,61,55,56,117,33"/>
+<area shape="poly" title=" " alt="" coords="90,70,56,70,56,65,90,65"/>
+<area shape="poly" title=" " alt="" coords="117,102,55,79,57,74,119,97"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="af3facad10e05defa48d45b46eb9ebe7e" name="af3facad10e05defa48d45b46eb9ebe7e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af3facad10e05defa48d45b46eb9ebe7e">&#9670;&#160;</a></span>getch()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">char getch </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Lit une touche sans attendre la touche Entree. </p>
+<dl class="section return"><dt>Renvoie</dt><dd>kFinSaisie apres Ctrl+C ou fin de saisie, kEspace pour une fleche, sinon la touche </dd></dl>
+<div class="dynheader">
+Voici le graphe d'appel pour cette fonction :</div>
+<div class="dyncontent">
+<div class="center"><img src="jeu_8cpp_af3facad10e05defa48d45b46eb9ebe7e_cgraph.png" border="0" usemap="#ajeu_8cpp_af3facad10e05defa48d45b46eb9ebe7e_cgraph" alt=""/></div>
+<map name="ajeu_8cpp_af3facad10e05defa48d45b46eb9ebe7e_cgraph" id="ajeu_8cpp_af3facad10e05defa48d45b46eb9ebe7e_cgraph">
+<area shape="rect" title="Lit une touche sans attendre la touche Entree." alt="" coords="5,5,64,31"/>
+<area shape="rect" href="jeu_8cpp.html#a209d31bbbc1a88ed7783d0357b7e588b" title=" " alt="" coords="112,5,243,31"/>
+<area shape="poly" title=" " alt="" coords="64,15,98,15,98,21,64,21"/>
+<area shape="rect" href="jeu_8cpp.html#a7a2a05e3501ba6c6d36703c743233b2c" title=" " alt="" coords="291,5,397,31"/>
+<area shape="poly" title=" " alt="" coords="243,15,277,15,277,21,243,21"/>
+</map>
+</div>
+<div class="dynheader">
+Voici le graphe des appelants de cette fonction :</div>
+<div class="dyncontent">
+<div class="center"><img src="jeu_8cpp_af3facad10e05defa48d45b46eb9ebe7e_icgraph.png" border="0" usemap="#ajeu_8cpp_af3facad10e05defa48d45b46eb9ebe7e_icgraph" alt=""/></div>
+<map name="ajeu_8cpp_af3facad10e05defa48d45b46eb9ebe7e_icgraph" id="ajeu_8cpp_af3facad10e05defa48d45b46eb9ebe7e_icgraph">
+<area shape="rect" title="Lit une touche sans attendre la touche Entree." alt="" coords="520,55,579,80"/>
+<area shape="rect" href="partie_8cpp.html#aadb333617ca8e7d952f58e9e5ae1ccdc" title="Joue une carte jusqu&#39;a la victoire ou l&#39;abandon, a tour de role." alt="" coords="380,55,472,80"/>
+<area shape="poly" title=" " alt="" coords="506,70,472,70,472,65,506,65"/>
+<area shape="rect" href="menu_8cpp.html#a993eb6808f1aad2a23a8da25276e2aef" title=" " alt="" coords="212,5,327,31"/>
+<area shape="poly" title=" " alt="" coords="371,53,310,33,312,28,373,48"/>
+<area shape="rect" href="menu_8cpp.html#aa9dba7c7ab23a78352690f1df0514368" title=" " alt="" coords="207,55,332,80"/>
+<area shape="poly" title=" " alt="" coords="366,70,333,70,333,65,366,65"/>
+<area shape="rect" href="menu_8cpp.html#a5586ac2d6009ffa967b40db713e44a75" title=" " alt="" coords="220,104,319,129"/>
+<area shape="poly" title=" " alt="" coords="373,87,312,106,310,101,371,82"/>
+<area shape="rect" href="menu_8cpp.html#aeb20a78f27f5e86fee264aab32ceaa15" title="Boucle principale : affiche le menu et lance l&#39;action choisie." alt="" coords="108,55,159,80"/>
+<area shape="poly" title=" " alt="" coords="222,38,160,61,158,56,220,33"/>
+<area shape="rect" href="main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title="Initialise le hasard et la console, puis lance le menu." alt="" coords="5,55,60,80"/>
+<area shape="poly" title=" " alt="" coords="94,70,60,70,60,65,94,65"/>
+<area shape="poly" title=" " alt="" coords="193,70,159,70,159,65,193,65"/>
+<area shape="poly" title=" " alt="" coords="220,102,158,79,160,74,222,97"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a209d31bbbc1a88ed7783d0357b7e588b" name="a209d31bbbc1a88ed7783d0357b7e588b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a209d31bbbc1a88ed7783d0357b7e588b">&#9670;&#160;</a></span>ignorerSequence()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void ignorerSequence </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+Voici le graphe d'appel pour cette fonction :</div>
+<div class="dyncontent">
+<div class="center"><img src="jeu_8cpp_a209d31bbbc1a88ed7783d0357b7e588b_cgraph.png" border="0" usemap="#ajeu_8cpp_a209d31bbbc1a88ed7783d0357b7e588b_cgraph" alt=""/></div>
+<map name="ajeu_8cpp_a209d31bbbc1a88ed7783d0357b7e588b_cgraph" id="ajeu_8cpp_a209d31bbbc1a88ed7783d0357b7e588b_cgraph">
+<area shape="rect" title=" " alt="" coords="5,5,136,31"/>
+<area shape="rect" href="jeu_8cpp.html#a7a2a05e3501ba6c6d36703c743233b2c" title=" " alt="" coords="184,5,291,31"/>
+<area shape="poly" title=" " alt="" coords="136,15,171,15,171,21,136,21"/>
+</map>
+</div>
+<div class="dynheader">
+Voici le graphe des appelants de cette fonction :</div>
+<div class="dyncontent">
+<div class="center"><img src="jeu_8cpp_a209d31bbbc1a88ed7783d0357b7e588b_icgraph.png" border="0" usemap="#ajeu_8cpp_a209d31bbbc1a88ed7783d0357b7e588b_icgraph" alt=""/></div>
+<map name="ajeu_8cpp_a209d31bbbc1a88ed7783d0357b7e588b_icgraph" id="ajeu_8cpp_a209d31bbbc1a88ed7783d0357b7e588b_icgraph">
+<area shape="rect" title=" " alt="" coords="524,55,655,80"/>
+<area shape="rect" href="jeu_8cpp.html#af3facad10e05defa48d45b46eb9ebe7e" title="Lit une touche sans attendre la touche Entree." alt="" coords="417,55,476,80"/>
+<area shape="poly" title=" " alt="" coords="510,70,476,70,476,65,510,65"/>
+<area shape="rect" href="partie_8cpp.html#aadb333617ca8e7d952f58e9e5ae1ccdc" title="Joue une carte jusqu&#39;a la victoire ou l&#39;abandon, a tour de role." alt="" coords="277,55,369,80"/>
+<area shape="poly" title=" " alt="" coords="403,70,370,70,370,65,403,65"/>
+<area shape="rect" href="menu_8cpp.html#a993eb6808f1aad2a23a8da25276e2aef" title=" " alt="" coords="109,5,224,31"/>
+<area shape="poly" title=" " alt="" coords="269,53,207,33,209,28,270,48"/>
+<area shape="rect" href="menu_8cpp.html#aa9dba7c7ab23a78352690f1df0514368" title=" " alt="" coords="104,55,229,80"/>
+<area shape="poly" title=" " alt="" coords="263,70,230,70,230,65,263,65"/>
+<area shape="rect" href="menu_8cpp.html#a5586ac2d6009ffa967b40db713e44a75" title=" " alt="" coords="117,104,216,129"/>
+<area shape="poly" title=" " alt="" coords="270,87,209,106,207,101,269,82"/>
+<area shape="rect" href="menu_8cpp.html#aeb20a78f27f5e86fee264aab32ceaa15" title="Boucle principale : affiche le menu et lance l&#39;action choisie." alt="" coords="5,55,56,80"/>
+<area shape="poly" title=" " alt="" coords="119,38,57,61,55,56,117,33"/>
+<area shape="poly" title=" " alt="" coords="90,70,56,70,56,65,90,65"/>
+<area shape="poly" title=" " alt="" coords="117,102,55,79,57,74,119,97"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a93aa81b360bf58114ee7f0fed1a4ef0e" name="a93aa81b360bf58114ee7f0fed1a4ef0e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a93aa81b360bf58114ee7f0fed1a4ef0e">&#9670;&#160;</a></span>initMat()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void initMat </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="type_8h.html#ae204457ea87f70dff02fa99855b711ed">matrice2D</a> &amp;&#160;</td>
+          <td class="paramname"><em>mat</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">unsigned&#160;</td>
+          <td class="paramname"><em>nbLignes</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">unsigned&#160;</td>
+          <td class="paramname"><em>nbColonnes</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="structposition.html">position</a> &amp;&#160;</td>
+          <td class="paramname"><em>posJoueur</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="structposition.html">position</a> &amp;&#160;</td>
+          <td class="paramname"><em>posDrapeau</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structparametres.html">parametres</a> &amp;&#160;</td>
+          <td class="paramname"><em>params</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Cree une grille vide avec le joueur en haut a droite et le drapeau en bas a gauche. </p>
+<dl class="params"><dt>Paramètres</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">mat</td><td>: la grille a remplir </td></tr>
+    <tr><td class="paramname">nbLignes</td><td>: nombre de lignes </td></tr>
+    <tr><td class="paramname">nbColonnes</td><td>: nombre de colonnes </td></tr>
+    <tr><td class="paramname">posJoueur</td><td>: position du joueur (sortie) </td></tr>
+    <tr><td class="paramname">posDrapeau</td><td>: position du drapeau (sortie) </td></tr>
+    <tr><td class="paramname">params</td><td>: les symboles a utiliser </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="ae64de15868ef908a32d7c3cfd73db125" name="ae64de15868ef908a32d7c3cfd73db125"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae64de15868ef908a32d7c3cfd73db125">&#9670;&#160;</a></span>initParams()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void initParams </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structparametres.html">parametres</a> &amp;&#160;</td>
+          <td class="paramname"><em>params</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const string &amp;&#160;</td>
+          <td class="paramname"><em>nomFichierConfig</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Remplit les parametres a partir du fichier de configuration. </p>
+<dl class="params"><dt>Paramètres</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">params</td><td>: les parametres a remplir </td></tr>
+    <tr><td class="paramname">nomFichierConfig</td><td>: le fichier de configuration </td></tr>
+  </table>
+  </dd>
+</dl>
+<div class="dynheader">
+Voici le graphe d'appel pour cette fonction :</div>
+<div class="dyncontent">
+<div class="center"><img src="jeu_8cpp_ae64de15868ef908a32d7c3cfd73db125_cgraph.png" border="0" usemap="#ajeu_8cpp_ae64de15868ef908a32d7c3cfd73db125_cgraph" alt=""/></div>
+<map name="ajeu_8cpp_ae64de15868ef908a32d7c3cfd73db125_cgraph" id="ajeu_8cpp_ae64de15868ef908a32d7c3cfd73db125_cgraph">
+<area shape="rect" title="Remplit les parametres a partir du fichier de configuration." alt="" coords="5,129,96,155"/>
+<area shape="rect" href="jeu_8cpp.html#adb198392209d076240097620e3443ae3" title="Lit un fichier de configuration YAML (une paire cle: valeur par ligne)" alt="" coords="144,55,291,80"/>
+<area shape="poly" title=" " alt="" coords="71,127,143,89,160,82,162,87,145,94,74,132"/>
+<area shape="rect" href="jeu_8cpp.html#a1733bb782b7365eb4b6fff56cdf9bbea" title=" " alt="" coords="155,104,280,129"/>
+<area shape="poly" title=" " alt="" coords="96,133,141,126,141,131,97,138"/>
+<area shape="rect" href="jeu_8cpp.html#abf166d10b45a56a192a29d26ac3d676b" title=" " alt="" coords="158,153,277,179"/>
+<area shape="poly" title=" " alt="" coords="97,146,144,153,144,158,96,151"/>
+<area shape="rect" href="jeu_8cpp.html#adad34a0fb3e208cae8d229f3e5b74df3" title=" " alt="" coords="157,203,277,228"/>
+<area shape="poly" title=" " alt="" coords="75,152,145,189,162,196,160,201,143,194,72,157"/>
+<area shape="rect" href="yaml_8cpp.html#a132f399b87b483094510c1e0f988836d" title="Enleve les espaces au debut et a la fin d&#39;un texte." alt="" coords="359,5,437,31"/>
+<area shape="poly" title=" " alt="" coords="264,52,345,29,347,35,265,57"/>
+<area shape="rect" href="yaml_8cpp.html#aaa992fe972e94656e986a49ab4beb341" title="[IA] Enleve la marque UTF&#45;8 (BOM) au debut d&#39;une ligne" alt="" coords="339,55,457,80"/>
+<area shape="poly" title=" " alt="" coords="291,65,325,65,325,70,291,70"/>
+<area shape="rect" href="jeu_8cpp.html#ab2a1ae00b817afc9546e2d9047e645c5" title=" " alt="" coords="346,104,450,129"/>
+<area shape="poly" title=" " alt="" coords="280,114,332,114,332,119,280,119"/>
+</map>
+</div>
+<div class="dynheader">
+Voici le graphe des appelants de cette fonction :</div>
+<div class="dyncontent">
+<div class="center"><img src="jeu_8cpp_ae64de15868ef908a32d7c3cfd73db125_icgraph.png" border="0" usemap="#ajeu_8cpp_ae64de15868ef908a32d7c3cfd73db125_icgraph" alt=""/></div>
+<map name="ajeu_8cpp_ae64de15868ef908a32d7c3cfd73db125_icgraph" id="ajeu_8cpp_ae64de15868ef908a32d7c3cfd73db125_icgraph">
+<area shape="rect" title="Remplit les parametres a partir du fichier de configuration." alt="" coords="207,5,297,31"/>
+<area shape="rect" href="menu_8cpp.html#aeb20a78f27f5e86fee264aab32ceaa15" title="Boucle principale : affiche le menu et lance l&#39;action choisie." alt="" coords="108,5,159,31"/>
+<area shape="poly" title=" " alt="" coords="193,21,159,21,159,15,193,15"/>
+<area shape="rect" href="main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title="Initialise le hasard et la console, puis lance le menu." alt="" coords="5,5,60,31"/>
+<area shape="poly" title=" " alt="" coords="94,21,60,21,60,15,94,15"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a7a2a05e3501ba6c6d36703c743233b2c" name="a7a2a05e3501ba6c6d36703c743233b2c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7a2a05e3501ba6c6d36703c743233b2c">&#9670;&#160;</a></span>lireCaractere()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static bool lireCaractere </td>
+          <td>(</td>
+          <td class="paramtype">char &amp;&#160;</td>
+          <td class="paramname"><em>caractere</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+Voici le graphe des appelants de cette fonction :</div>
+<div class="dyncontent">
+<div class="center"><img src="jeu_8cpp_a7a2a05e3501ba6c6d36703c743233b2c_icgraph.png" border="0" usemap="#ajeu_8cpp_a7a2a05e3501ba6c6d36703c743233b2c_icgraph" alt=""/></div>
+<map name="ajeu_8cpp_a7a2a05e3501ba6c6d36703c743233b2c_icgraph" id="ajeu_8cpp_a7a2a05e3501ba6c6d36703c743233b2c_icgraph">
+<area shape="rect" title=" " alt="" coords="604,55,711,80"/>
+<area shape="rect" href="jeu_8cpp.html#a209d31bbbc1a88ed7783d0357b7e588b" title=" " alt="" coords="425,55,556,80"/>
+<area shape="poly" title=" " alt="" coords="590,70,556,70,556,65,590,65"/>
+<area shape="rect" href="jeu_8cpp.html#af3facad10e05defa48d45b46eb9ebe7e" title="Lit une touche sans attendre la touche Entree." alt="" coords="319,55,377,80"/>
+<area shape="poly" title=" " alt="" coords="411,70,378,70,378,65,411,65"/>
+<area shape="rect" href="partie_8cpp.html#aadb333617ca8e7d952f58e9e5ae1ccdc" title="Joue une carte jusqu&#39;a la victoire ou l&#39;abandon, a tour de role." alt="" coords="179,55,271,80"/>
+<area shape="poly" title=" " alt="" coords="304,70,271,70,271,65,304,65"/>
+<area shape="rect" href="menu_8cpp.html#a993eb6808f1aad2a23a8da25276e2aef" title=" " alt="" coords="11,5,125,31"/>
+<area shape="poly" title=" " alt="" coords="170,53,109,33,110,28,172,48"/>
+<area shape="rect" href="menu_8cpp.html#aa9dba7c7ab23a78352690f1df0514368" title=" " alt="" coords="5,55,131,80"/>
+<area shape="poly" title=" " alt="" coords="165,70,131,70,131,65,165,65"/>
+<area shape="rect" href="menu_8cpp.html#a5586ac2d6009ffa967b40db713e44a75" title=" " alt="" coords="19,104,117,129"/>
+<area shape="poly" title=" " alt="" coords="172,87,110,106,109,101,170,82"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a1733bb782b7365eb4b6fff56cdf9bbea" name="a1733bb782b7365eb4b6fff56cdf9bbea"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1733bb782b7365eb4b6fff56cdf9bbea">&#9670;&#160;</a></span>lireCommandes()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static <a class="el" href="structcommandes.html">commandes</a> lireCommandes </td>
+          <td>(</td>
+          <td class="paramtype">const map&lt; string, char &gt; &amp;&#160;</td>
+          <td class="paramname"><em>config</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const string &amp;&#160;</td>
+          <td class="paramname"><em>haut</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const string &amp;&#160;</td>
+          <td class="paramname"><em>bas</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const string &amp;&#160;</td>
+          <td class="paramname"><em>gauche</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const string &amp;&#160;</td>
+          <td class="paramname"><em>droite</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+Voici le graphe d'appel pour cette fonction :</div>
+<div class="dyncontent">
+<div class="center"><img src="jeu_8cpp_a1733bb782b7365eb4b6fff56cdf9bbea_cgraph.png" border="0" usemap="#ajeu_8cpp_a1733bb782b7365eb4b6fff56cdf9bbea_cgraph" alt=""/></div>
+<map name="ajeu_8cpp_a1733bb782b7365eb4b6fff56cdf9bbea_cgraph" id="ajeu_8cpp_a1733bb782b7365eb4b6fff56cdf9bbea_cgraph">
+<area shape="rect" title=" " alt="" coords="5,5,131,31"/>
+<area shape="rect" href="jeu_8cpp.html#ab2a1ae00b817afc9546e2d9047e645c5" title=" " alt="" coords="179,5,283,31"/>
+<area shape="poly" title=" " alt="" coords="131,15,165,15,165,21,131,21"/>
+</map>
+</div>
+<div class="dynheader">
+Voici le graphe des appelants de cette fonction :</div>
+<div class="dyncontent">
+<div class="center"><img src="jeu_8cpp_a1733bb782b7365eb4b6fff56cdf9bbea_icgraph.png" border="0" usemap="#ajeu_8cpp_a1733bb782b7365eb4b6fff56cdf9bbea_icgraph" alt=""/></div>
+<map name="ajeu_8cpp_a1733bb782b7365eb4b6fff56cdf9bbea_icgraph" id="ajeu_8cpp_a1733bb782b7365eb4b6fff56cdf9bbea_icgraph">
+<area shape="rect" title=" " alt="" coords="345,5,471,31"/>
+<area shape="rect" href="jeu_8cpp.html#ae64de15868ef908a32d7c3cfd73db125" title="Remplit les parametres a partir du fichier de configuration." alt="" coords="207,5,297,31"/>
+<area shape="poly" title=" " alt="" coords="332,21,297,21,297,15,332,15"/>
+<area shape="rect" href="menu_8cpp.html#aeb20a78f27f5e86fee264aab32ceaa15" title="Boucle principale : affiche le menu et lance l&#39;action choisie." alt="" coords="108,5,159,31"/>
+<area shape="poly" title=" " alt="" coords="193,21,159,21,159,15,193,15"/>
+<area shape="rect" href="main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title="Initialise le hasard et la console, puis lance le menu." alt="" coords="5,5,60,31"/>
+<area shape="poly" title=" " alt="" coords="94,21,60,21,60,15,94,15"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a92d651087e88823543c2ea8644c48d3e" name="a92d651087e88823543c2ea8644c48d3e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a92d651087e88823543c2ea8644c48d3e">&#9670;&#160;</a></span>memePosition()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool memePosition </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structposition.html">position</a> &amp;&#160;</td>
+          <td class="paramname"><em>a</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structposition.html">position</a> &amp;&#160;</td>
+          <td class="paramname"><em>b</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Teste si deux positions sont identiques. </p>
+<dl class="params"><dt>Paramètres</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">a</td><td>: la premiere position </td></tr>
+    <tr><td class="paramname">b</td><td>: la seconde position </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Renvoie</dt><dd>true si ce sont les memes coordonnees </dd></dl>
+<div class="dynheader">
+Voici le graphe des appelants de cette fonction :</div>
+<div class="dyncontent">
+<div class="center"><img src="jeu_8cpp_a92d651087e88823543c2ea8644c48d3e_icgraph.png" border="0" usemap="#ajeu_8cpp_a92d651087e88823543c2ea8644c48d3e_icgraph" alt=""/></div>
+<map name="ajeu_8cpp_a92d651087e88823543c2ea8644c48d3e_icgraph" id="ajeu_8cpp_a92d651087e88823543c2ea8644c48d3e_icgraph">
+<area shape="rect" title="Teste si deux positions sont identiques." alt="" coords="897,118,1013,143"/>
+<area shape="rect" href="labyrinthe_8cpp.html#a7976c63df2d8de8e1c4369961190877d" title="Charge un niveau depuis un fichier YAML." alt="" coords="380,44,487,70"/>
+<area shape="poly" title=" " alt="" coords="936,108,899,67,875,48,848,33,798,18,746,10,692,8,640,12,545,28,473,47,471,42,543,22,639,6,692,3,746,5,799,12,850,28,878,43,903,63,940,105"/>
+<area shape="rect" href="partie_8cpp.html#aadb333617ca8e7d952f58e9e5ae1ccdc" title="Joue une carte jusqu&#39;a la victoire ou l&#39;abandon, a tour de role." alt="" coords="387,118,479,143"/>
+<area shape="poly" title=" " alt="" coords="905,150,832,170,739,187,637,194,585,191,534,182,489,166,453,146,455,141,491,161,535,177,585,186,637,188,739,182,831,164,903,145"/>
+<area shape="rect" href="chemin_8cpp.html#a4e0cb104f616603391bf53a488a73abe" title=" " alt="" coords="724,244,832,270"/>
+<area shape="poly" title=" " alt="" coords="935,155,897,191,851,227,814,247,811,242,848,223,894,187,931,151"/>
+<area shape="rect" href="affichage_8cpp.html#a6b44b1b4f0f9bd944afd7c68da627508" title=" " alt="" coords="717,43,839,68"/>
+<area shape="poly" title=" " alt="" coords="916,114,848,82,818,71,820,66,850,77,919,109"/>
+<area shape="rect" href="jeu_8cpp.html#add4c592c0ab4e05fd2facf0874ce2fa9" title=" " alt="" coords="707,92,849,118"/>
+<area shape="poly" title=" " alt="" coords="883,123,849,118,850,113,884,118"/>
+<area shape="rect" href="jeu_8cpp.html#aee96725284f8ab6cfa0ed737c4af3bcf" title="Applique la penalite si un garde est sur le joueur." alt="" coords="537,143,656,168"/>
+<area shape="poly" title=" " alt="" coords="884,138,657,154,656,149,883,133"/>
+<area shape="rect" href="menu_8cpp.html#aa9dba7c7ab23a78352690f1df0514368" title=" " alt="" coords="207,94,332,119"/>
+<area shape="poly" title=" " alt="" coords="378,76,313,96,312,91,377,71"/>
+<area shape="rect" href="menu_8cpp.html#a5586ac2d6009ffa967b40db713e44a75" title=" " alt="" coords="220,44,319,70"/>
+<area shape="poly" title=" " alt="" coords="366,60,319,60,319,54,366,54"/>
+<area shape="rect" href="menu_8cpp.html#aeb20a78f27f5e86fee264aab32ceaa15" title="Boucle principale : affiche le menu et lance l&#39;action choisie." alt="" coords="108,94,159,119"/>
+<area shape="poly" title=" " alt="" coords="193,109,159,109,159,104,193,104"/>
+<area shape="rect" href="main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title="Initialise le hasard et la console, puis lance le menu." alt="" coords="5,94,60,119"/>
+<area shape="poly" title=" " alt="" coords="94,109,60,109,60,104,94,104"/>
+<area shape="poly" title=" " alt="" coords="222,77,160,100,158,95,220,72"/>
+<area shape="poly" title=" " alt="" coords="373,124,332,118,333,113,374,119"/>
+<area shape="poly" title=" " alt="" coords="394,114,331,84,304,72,306,67,333,79,397,109"/>
+<area shape="rect" href="menu_8cpp.html#a993eb6808f1aad2a23a8da25276e2aef" title=" " alt="" coords="212,143,327,168"/>
+<area shape="poly" title=" " alt="" coords="374,142,327,150,326,144,373,137"/>
+<area shape="poly" title=" " alt="" coords="220,141,158,118,160,113,222,136"/>
+<area shape="rect" href="chemin_8cpp.html#ad6e46ae7ed6d80b3472ec2365e99ebf8" title="Deplace chaque garde : vers un joueur qu&#39;il voit, sinon au hasard." alt="" coords="535,244,659,270"/>
+<area shape="poly" title=" " alt="" coords="710,260,659,260,659,254,710,254"/>
+<area shape="poly" title=" " alt="" coords="554,240,533,227,482,184,444,145,448,141,486,180,536,223,556,236"/>
+<area shape="rect" href="affichage_8cpp.html#a17c4b9ffc324f9512c57f587803604c8" title="Affiche la grille, les joueurs et les gardes." alt="" coords="535,43,659,68"/>
+<area shape="poly" title=" " alt="" coords="703,58,659,58,659,53,703,53"/>
+<area shape="poly" title=" " alt="" coords="550,76,536,82,459,120,457,115,534,77,548,71"/>
+<area shape="rect" href="jeu_8cpp.html#a1765401f4aec72dca3d2d51dab0c1ad6" title="Deplace un joueur d&#39;une case et applique l&#39;effet de la case." alt="" coords="549,92,645,118"/>
+<area shape="poly" title=" " alt="" coords="693,108,645,108,645,102,693,102"/>
+<area shape="poly" title=" " alt="" coords="535,117,480,126,479,121,534,112"/>
+<area shape="poly" title=" " alt="" coords="524,147,479,140,480,135,525,142"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a1765401f4aec72dca3d2d51dab0c1ad6" name="a1765401f4aec72dca3d2d51dab0c1ad6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1765401f4aec72dca3d2d51dab0c1ad6">&#9670;&#160;</a></span>moveToken()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool moveToken </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structcarte.html">carte</a> &amp;&#160;</td>
+          <td class="paramname"><em>laCarte</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="structjoueur.html">joueur</a> &amp;&#160;</td>
+          <td class="paramname"><em>leJoueur</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">char&#160;</td>
+          <td class="paramname"><em>deplacement</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structcommandes.html">commandes</a> &amp;&#160;</td>
+          <td class="paramname"><em>touches</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>nuit</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Deplace un joueur d'une case et applique l'effet de la case. </p>
+<dl class="params"><dt>Paramètres</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">laCarte</td><td>: la carte (les objets ramasses disparaissent) </td></tr>
+    <tr><td class="paramname">leJoueur</td><td>: le joueur a deplacer </td></tr>
+    <tr><td class="paramname">deplacement</td><td>: la touche appuyee </td></tr>
+    <tr><td class="paramname">touches</td><td>: les touches de ce joueur </td></tr>
+    <tr><td class="paramname">nuit</td><td>: true s'il fait nuit (teleporteurs coupes) </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Renvoie</dt><dd>true si le deplacement a eu lieu </dd></dl>
+<div class="dynheader">
+Voici le graphe d'appel pour cette fonction :</div>
+<div class="dyncontent">
+<div class="center"><img src="jeu_8cpp_a1765401f4aec72dca3d2d51dab0c1ad6_cgraph.png" border="0" usemap="#ajeu_8cpp_a1765401f4aec72dca3d2d51dab0c1ad6_cgraph" alt=""/></div>
+<map name="ajeu_8cpp_a1765401f4aec72dca3d2d51dab0c1ad6_cgraph" id="ajeu_8cpp_a1765401f4aec72dca3d2d51dab0c1ad6_cgraph">
+<area shape="rect" title="Deplace un joueur d&#39;une case et applique l&#39;effet de la case." alt="" coords="5,31,101,56"/>
+<area shape="rect" href="jeu_8cpp.html#ab2a1ae00b817afc9546e2d9047e645c5" title=" " alt="" coords="169,5,273,31"/>
+<area shape="poly" title=" " alt="" coords="101,34,155,25,155,31,102,39"/>
+<area shape="rect" href="jeu_8cpp.html#add4c592c0ab4e05fd2facf0874ce2fa9" title=" " alt="" coords="149,55,292,80"/>
+<area shape="poly" title=" " alt="" coords="102,48,136,53,135,58,101,53"/>
+<area shape="rect" href="jeu_8cpp.html#a92d651087e88823543c2ea8644c48d3e" title="Teste si deux positions sont identiques." alt="" coords="340,55,456,80"/>
+<area shape="poly" title=" " alt="" coords="292,65,326,65,326,70,292,70"/>
+</map>
+</div>
+<div class="dynheader">
+Voici le graphe des appelants de cette fonction :</div>
+<div class="dyncontent">
+<div class="center"><img src="jeu_8cpp_a1765401f4aec72dca3d2d51dab0c1ad6_icgraph.png" border="0" usemap="#ajeu_8cpp_a1765401f4aec72dca3d2d51dab0c1ad6_icgraph" alt=""/></div>
+<map name="ajeu_8cpp_a1765401f4aec72dca3d2d51dab0c1ad6_icgraph" id="ajeu_8cpp_a1765401f4aec72dca3d2d51dab0c1ad6_icgraph">
+<area shape="rect" title="Deplace un joueur d&#39;une case et applique l&#39;effet de la case." alt="" coords="520,55,616,80"/>
+<area shape="rect" href="partie_8cpp.html#aadb333617ca8e7d952f58e9e5ae1ccdc" title="Joue une carte jusqu&#39;a la victoire ou l&#39;abandon, a tour de role." alt="" coords="380,55,472,80"/>
+<area shape="poly" title=" " alt="" coords="506,70,472,70,472,65,506,65"/>
+<area shape="rect" href="menu_8cpp.html#a993eb6808f1aad2a23a8da25276e2aef" title=" " alt="" coords="212,5,327,31"/>
+<area shape="poly" title=" " alt="" coords="371,53,310,33,312,28,373,48"/>
+<area shape="rect" href="menu_8cpp.html#aa9dba7c7ab23a78352690f1df0514368" title=" " alt="" coords="207,55,332,80"/>
+<area shape="poly" title=" " alt="" coords="366,70,333,70,333,65,366,65"/>
+<area shape="rect" href="menu_8cpp.html#a5586ac2d6009ffa967b40db713e44a75" title=" " alt="" coords="220,104,319,129"/>
+<area shape="poly" title=" " alt="" coords="373,87,312,106,310,101,371,82"/>
+<area shape="rect" href="menu_8cpp.html#aeb20a78f27f5e86fee264aab32ceaa15" title="Boucle principale : affiche le menu et lance l&#39;action choisie." alt="" coords="108,55,159,80"/>
+<area shape="poly" title=" " alt="" coords="222,38,160,61,158,56,220,33"/>
+<area shape="rect" href="main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title="Initialise le hasard et la console, puis lance le menu." alt="" coords="5,55,60,80"/>
+<area shape="poly" title=" " alt="" coords="94,70,60,70,60,65,94,65"/>
+<area shape="poly" title=" " alt="" coords="193,70,159,70,159,65,193,65"/>
+<area shape="poly" title=" " alt="" coords="220,102,158,79,160,74,222,97"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="aa4af8702ad3bdcd1ed82da105678eec6" name="aa4af8702ad3bdcd1ed82da105678eec6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa4af8702ad3bdcd1ed82da105678eec6">&#9670;&#160;</a></span>preparerConsole()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void preparerConsole </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Prepare la console (couleurs VT100 sous Windows) </p>
+<div class="dynheader">
+Voici le graphe des appelants de cette fonction :</div>
+<div class="dyncontent">
+<div class="center"><img src="jeu_8cpp_aa4af8702ad3bdcd1ed82da105678eec6_icgraph.png" border="0" usemap="#ajeu_8cpp_aa4af8702ad3bdcd1ed82da105678eec6_icgraph" alt=""/></div>
+<map name="ajeu_8cpp_aa4af8702ad3bdcd1ed82da105678eec6_icgraph" id="ajeu_8cpp_aa4af8702ad3bdcd1ed82da105678eec6_icgraph">
+<area shape="rect" title="Prepare la console (couleurs VT100 sous Windows)" alt="" coords="108,5,237,31"/>
+<area shape="rect" href="main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title="Initialise le hasard et la console, puis lance le menu." alt="" coords="5,5,60,31"/>
+<area shape="poly" title=" " alt="" coords="94,21,60,21,60,15,94,15"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="abf166d10b45a56a192a29d26ac3d676b" name="abf166d10b45a56a192a29d26ac3d676b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abf166d10b45a56a192a29d26ac3d676b">&#9670;&#160;</a></span>symboleValide()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static bool symboleValide </td>
+          <td>(</td>
+          <td class="paramtype">char&#160;</td>
+          <td class="paramname"><em>symbole</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+Voici le graphe des appelants de cette fonction :</div>
+<div class="dyncontent">
+<div class="center"><img src="jeu_8cpp_abf166d10b45a56a192a29d26ac3d676b_icgraph.png" border="0" usemap="#ajeu_8cpp_abf166d10b45a56a192a29d26ac3d676b_icgraph" alt=""/></div>
+<map name="ajeu_8cpp_abf166d10b45a56a192a29d26ac3d676b_icgraph" id="ajeu_8cpp_abf166d10b45a56a192a29d26ac3d676b_icgraph">
+<area shape="rect" title=" " alt="" coords="345,5,464,31"/>
+<area shape="rect" href="jeu_8cpp.html#ae64de15868ef908a32d7c3cfd73db125" title="Remplit les parametres a partir du fichier de configuration." alt="" coords="207,5,297,31"/>
+<area shape="poly" title=" " alt="" coords="331,21,297,21,297,15,331,15"/>
+<area shape="rect" href="menu_8cpp.html#aeb20a78f27f5e86fee264aab32ceaa15" title="Boucle principale : affiche le menu et lance l&#39;action choisie." alt="" coords="108,5,159,31"/>
+<area shape="poly" title=" " alt="" coords="193,21,159,21,159,15,193,15"/>
+<area shape="rect" href="main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title="Initialise le hasard et la console, puis lance le menu." alt="" coords="5,5,60,31"/>
+<area shape="poly" title=" " alt="" coords="94,21,60,21,60,15,94,15"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="add4c592c0ab4e05fd2facf0874ce2fa9" name="add4c592c0ab4e05fd2facf0874ce2fa9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#add4c592c0ab4e05fd2facf0874ce2fa9">&#9670;&#160;</a></span>teleporteurSuivant()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static <a class="el" href="structposition.html">position</a> teleporteurSuivant </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="type_8h.html#ae204457ea87f70dff02fa99855b711ed">matrice2D</a> &amp;&#160;</td>
+          <td class="paramname"><em>grille</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structposition.html">position</a> &amp;&#160;</td>
+          <td class="paramname"><em>actuel</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+Voici le graphe d'appel pour cette fonction :</div>
+<div class="dyncontent">
+<div class="center"><img src="jeu_8cpp_add4c592c0ab4e05fd2facf0874ce2fa9_cgraph.png" border="0" usemap="#ajeu_8cpp_add4c592c0ab4e05fd2facf0874ce2fa9_cgraph" alt=""/></div>
+<map name="ajeu_8cpp_add4c592c0ab4e05fd2facf0874ce2fa9_cgraph" id="ajeu_8cpp_add4c592c0ab4e05fd2facf0874ce2fa9_cgraph">
+<area shape="rect" title=" " alt="" coords="5,5,148,31"/>
+<area shape="rect" href="jeu_8cpp.html#a92d651087e88823543c2ea8644c48d3e" title="Teste si deux positions sont identiques." alt="" coords="196,5,312,31"/>
+<area shape="poly" title=" " alt="" coords="148,15,182,15,182,21,148,21"/>
+</map>
+</div>
+<div class="dynheader">
+Voici le graphe des appelants de cette fonction :</div>
+<div class="dyncontent">
+<div class="center"><img src="jeu_8cpp_add4c592c0ab4e05fd2facf0874ce2fa9_icgraph.png" border="0" usemap="#ajeu_8cpp_add4c592c0ab4e05fd2facf0874ce2fa9_icgraph" alt=""/></div>
+<map name="ajeu_8cpp_add4c592c0ab4e05fd2facf0874ce2fa9_icgraph" id="ajeu_8cpp_add4c592c0ab4e05fd2facf0874ce2fa9_icgraph">
+<area shape="rect" title=" " alt="" coords="561,55,704,80"/>
+<area shape="rect" href="jeu_8cpp.html#a1765401f4aec72dca3d2d51dab0c1ad6" title="Deplace un joueur d&#39;une case et applique l&#39;effet de la case." alt="" coords="417,55,513,80"/>
+<area shape="poly" title=" " alt="" coords="547,70,513,70,513,65,547,65"/>
+<area shape="rect" href="partie_8cpp.html#aadb333617ca8e7d952f58e9e5ae1ccdc" title="Joue une carte jusqu&#39;a la victoire ou l&#39;abandon, a tour de role." alt="" coords="277,55,369,80"/>
+<area shape="poly" title=" " alt="" coords="404,70,370,70,370,65,404,65"/>
+<area shape="rect" href="menu_8cpp.html#a993eb6808f1aad2a23a8da25276e2aef" title=" " alt="" coords="109,5,224,31"/>
+<area shape="poly" title=" " alt="" coords="269,53,207,33,209,28,270,48"/>
+<area shape="rect" href="menu_8cpp.html#aa9dba7c7ab23a78352690f1df0514368" title=" " alt="" coords="104,55,229,80"/>
+<area shape="poly" title=" " alt="" coords="263,70,230,70,230,65,263,65"/>
+<area shape="rect" href="menu_8cpp.html#a5586ac2d6009ffa967b40db713e44a75" title=" " alt="" coords="117,104,216,129"/>
+<area shape="poly" title=" " alt="" coords="270,87,209,106,207,101,269,82"/>
+<area shape="rect" href="menu_8cpp.html#aeb20a78f27f5e86fee264aab32ceaa15" title="Boucle principale : affiche le menu et lance l&#39;action choisie." alt="" coords="5,55,56,80"/>
+<area shape="poly" title=" " alt="" coords="119,38,57,61,55,56,117,33"/>
+<area shape="poly" title=" " alt="" coords="90,70,56,70,56,65,90,65"/>
+<area shape="poly" title=" " alt="" coords="117,102,55,79,57,74,119,97"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="adad34a0fb3e208cae8d229f3e5b74df3" name="adad34a0fb3e208cae8d229f3e5b74df3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adad34a0fb3e208cae8d229f3e5b74df3">&#9670;&#160;</a></span>touchesValides()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static bool touchesValides </td>
+          <td>(</td>
+          <td class="paramtype">const string &amp;&#160;</td>
+          <td class="paramname"><em>touches</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+Voici le graphe des appelants de cette fonction :</div>
+<div class="dyncontent">
+<div class="center"><img src="jeu_8cpp_adad34a0fb3e208cae8d229f3e5b74df3_icgraph.png" border="0" usemap="#ajeu_8cpp_adad34a0fb3e208cae8d229f3e5b74df3_icgraph" alt=""/></div>
+<map name="ajeu_8cpp_adad34a0fb3e208cae8d229f3e5b74df3_icgraph" id="ajeu_8cpp_adad34a0fb3e208cae8d229f3e5b74df3_icgraph">
+<area shape="rect" title=" " alt="" coords="345,5,465,31"/>
+<area shape="rect" href="jeu_8cpp.html#ae64de15868ef908a32d7c3cfd73db125" title="Remplit les parametres a partir du fichier de configuration." alt="" coords="207,5,297,31"/>
+<area shape="poly" title=" " alt="" coords="332,21,298,21,298,15,332,15"/>
+<area shape="rect" href="menu_8cpp.html#aeb20a78f27f5e86fee264aab32ceaa15" title="Boucle principale : affiche le menu et lance l&#39;action choisie." alt="" coords="108,5,159,31"/>
+<area shape="poly" title=" " alt="" coords="193,21,159,21,159,15,193,15"/>
+<area shape="rect" href="main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title="Initialise le hasard et la console, puis lance le menu." alt="" coords="5,5,60,31"/>
+<area shape="poly" title=" " alt="" coords="94,21,60,21,60,15,94,15"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="aee96725284f8ab6cfa0ed737c4af3bcf" name="aee96725284f8ab6cfa0ed737c4af3bcf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aee96725284f8ab6cfa0ed737c4af3bcf">&#9670;&#160;</a></span>verifierContact()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool verifierContact </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structjoueur.html">joueur</a> &amp;&#160;</td>
+          <td class="paramname"><em>leJoueur</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const vector&lt; <a class="el" href="structposition.html">position</a> &gt; &amp;&#160;</td>
+          <td class="paramname"><em>gardes</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Applique la penalite si un garde est sur le joueur. </p>
+<dl class="params"><dt>Paramètres</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">leJoueur</td><td>: le joueur (renvoye au depart si touche) </td></tr>
+    <tr><td class="paramname">gardes</td><td>: les positions des gardes </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Renvoie</dt><dd>true si le joueur a ete touche </dd></dl>
+<div class="dynheader">
+Voici le graphe d'appel pour cette fonction :</div>
+<div class="dyncontent">
+<div class="center"><img src="jeu_8cpp_aee96725284f8ab6cfa0ed737c4af3bcf_cgraph.png" border="0" usemap="#ajeu_8cpp_aee96725284f8ab6cfa0ed737c4af3bcf_cgraph" alt=""/></div>
+<map name="ajeu_8cpp_aee96725284f8ab6cfa0ed737c4af3bcf_cgraph" id="ajeu_8cpp_aee96725284f8ab6cfa0ed737c4af3bcf_cgraph">
+<area shape="rect" title="Applique la penalite si un garde est sur le joueur." alt="" coords="5,5,124,31"/>
+<area shape="rect" href="jeu_8cpp.html#a92d651087e88823543c2ea8644c48d3e" title="Teste si deux positions sont identiques." alt="" coords="172,5,288,31"/>
+<area shape="poly" title=" " alt="" coords="124,15,158,15,158,21,124,21"/>
+</map>
+</div>
+<div class="dynheader">
+Voici le graphe des appelants de cette fonction :</div>
+<div class="dyncontent">
+<div class="center"><img src="jeu_8cpp_aee96725284f8ab6cfa0ed737c4af3bcf_icgraph.png" border="0" usemap="#ajeu_8cpp_aee96725284f8ab6cfa0ed737c4af3bcf_icgraph" alt=""/></div>
+<map name="ajeu_8cpp_aee96725284f8ab6cfa0ed737c4af3bcf_icgraph" id="ajeu_8cpp_aee96725284f8ab6cfa0ed737c4af3bcf_icgraph">
+<area shape="rect" title="Applique la penalite si un garde est sur le joueur." alt="" coords="520,55,639,80"/>
+<area shape="rect" href="partie_8cpp.html#aadb333617ca8e7d952f58e9e5ae1ccdc" title="Joue une carte jusqu&#39;a la victoire ou l&#39;abandon, a tour de role." alt="" coords="380,55,472,80"/>
+<area shape="poly" title=" " alt="" coords="506,70,472,70,472,65,506,65"/>
+<area shape="rect" href="menu_8cpp.html#a993eb6808f1aad2a23a8da25276e2aef" title=" " alt="" coords="212,5,327,31"/>
+<area shape="poly" title=" " alt="" coords="371,53,310,33,312,28,373,48"/>
+<area shape="rect" href="menu_8cpp.html#aa9dba7c7ab23a78352690f1df0514368" title=" " alt="" coords="207,55,332,80"/>
+<area shape="poly" title=" " alt="" coords="366,70,333,70,333,65,366,65"/>
+<area shape="rect" href="menu_8cpp.html#a5586ac2d6009ffa967b40db713e44a75" title=" " alt="" coords="220,104,319,129"/>
+<area shape="poly" title=" " alt="" coords="373,87,312,106,310,101,371,82"/>
+<area shape="rect" href="menu_8cpp.html#aeb20a78f27f5e86fee264aab32ceaa15" title="Boucle principale : affiche le menu et lance l&#39;action choisie." alt="" coords="108,55,159,80"/>
+<area shape="poly" title=" " alt="" coords="222,38,160,61,158,56,220,33"/>
+<area shape="rect" href="main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title="Initialise le hasard et la console, puis lance le menu." alt="" coords="5,55,60,80"/>
+<area shape="poly" title=" " alt="" coords="94,70,60,70,60,65,94,65"/>
+<area shape="poly" title=" " alt="" coords="193,70,159,70,159,65,193,65"/>
+<area shape="poly" title=" " alt="" coords="220,102,158,79,160,74,222,97"/>
+</map>
+</div>
+
+</div>
+</div>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Généré par&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+</small></address>
+</body>
+</html>

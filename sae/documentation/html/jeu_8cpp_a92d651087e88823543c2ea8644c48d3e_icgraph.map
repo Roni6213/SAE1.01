@@ -1,0 +1,39 @@
+<map id="memePosition" name="memePosition">
+<area shape="rect" id="Node000001" title="Teste si deux positions sont identiques." alt="" coords="897,118,1013,143"/>
+<area shape="rect" id="Node000002" href="$labyrinthe_8cpp.html#a7976c63df2d8de8e1c4369961190877d" title="Charge un niveau depuis un fichier YAML." alt="" coords="380,44,487,70"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="936,108,899,67,875,48,848,33,798,18,746,10,692,8,640,12,545,28,473,47,471,42,543,22,639,6,692,3,746,5,799,12,850,28,878,43,903,63,940,105"/>
+<area shape="rect" id="Node000007" href="$partie_8cpp.html#aadb333617ca8e7d952f58e9e5ae1ccdc" title="Joue une carte jusqu&#39;a la victoire ou l&#39;abandon, a tour de role." alt="" coords="387,118,479,143"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="905,150,832,170,739,187,637,194,585,191,534,182,489,166,453,146,455,141,491,161,535,177,585,186,637,188,739,182,831,164,903,145"/>
+<area shape="rect" id="Node000009" href="$chemin_8cpp.html#a4e0cb104f616603391bf53a488a73abe" title=" " alt="" coords="724,244,832,270"/>
+<area shape="poly" id="edge12_Node000001_Node000009" title=" " alt="" coords="935,155,897,191,851,227,814,247,811,242,848,223,894,187,931,151"/>
+<area shape="rect" id="Node000011" href="$affichage_8cpp.html#a6b44b1b4f0f9bd944afd7c68da627508" title=" " alt="" coords="717,43,839,68"/>
+<area shape="poly" id="edge15_Node000001_Node000011" title=" " alt="" coords="916,114,848,82,818,71,820,66,850,77,919,109"/>
+<area shape="rect" id="Node000013" href="$jeu_8cpp.html#add4c592c0ab4e05fd2facf0874ce2fa9" title=" " alt="" coords="707,92,849,118"/>
+<area shape="poly" id="edge18_Node000001_Node000013" title=" " alt="" coords="883,123,849,118,850,113,884,118"/>
+<area shape="rect" id="Node000015" href="$jeu_8cpp.html#aee96725284f8ab6cfa0ed737c4af3bcf" title="Applique la penalite si un garde est sur le joueur." alt="" coords="537,143,656,168"/>
+<area shape="poly" id="edge21_Node000001_Node000015" title=" " alt="" coords="884,138,657,154,656,149,883,133"/>
+<area shape="rect" id="Node000003" href="$menu_8cpp.html#aa9dba7c7ab23a78352690f1df0514368" title=" " alt="" coords="207,94,332,119"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="378,76,313,96,312,91,377,71"/>
+<area shape="rect" id="Node000006" href="$menu_8cpp.html#a5586ac2d6009ffa967b40db713e44a75" title=" " alt="" coords="220,44,319,70"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="366,60,319,60,319,54,366,54"/>
+<area shape="rect" id="Node000004" href="$menu_8cpp.html#aeb20a78f27f5e86fee264aab32ceaa15" title="Boucle principale : affiche le menu et lance l&#39;action choisie." alt="" coords="108,94,159,119"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="193,109,159,109,159,104,193,104"/>
+<area shape="rect" id="Node000005" href="$main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title="Initialise le hasard et la console, puis lance le menu." alt="" coords="5,94,60,119"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="94,109,60,109,60,104,94,104"/>
+<area shape="poly" id="edge6_Node000006_Node000004" title=" " alt="" coords="222,77,160,100,158,95,220,72"/>
+<area shape="poly" id="edge10_Node000007_Node000003" title=" " alt="" coords="373,124,332,118,333,113,374,119"/>
+<area shape="poly" id="edge11_Node000007_Node000006" title=" " alt="" coords="394,114,331,84,304,72,306,67,333,79,397,109"/>
+<area shape="rect" id="Node000008" href="$menu_8cpp.html#a993eb6808f1aad2a23a8da25276e2aef" title=" " alt="" coords="212,143,327,168"/>
+<area shape="poly" id="edge8_Node000007_Node000008" title=" " alt="" coords="374,142,327,150,326,144,373,137"/>
+<area shape="poly" id="edge9_Node000008_Node000004" title=" " alt="" coords="220,141,158,118,160,113,222,136"/>
+<area shape="rect" id="Node000010" href="$chemin_8cpp.html#ad6e46ae7ed6d80b3472ec2365e99ebf8" title="Deplace chaque garde : vers un joueur qu&#39;il voit, sinon au hasard." alt="" coords="535,244,659,270"/>
+<area shape="poly" id="edge13_Node000009_Node000010" title=" " alt="" coords="710,260,659,260,659,254,710,254"/>
+<area shape="poly" id="edge14_Node000010_Node000007" title=" " alt="" coords="554,240,533,227,482,184,444,145,448,141,486,180,536,223,556,236"/>
+<area shape="rect" id="Node000012" href="$affichage_8cpp.html#a17c4b9ffc324f9512c57f587803604c8" title="Affiche la grille, les joueurs et les gardes." alt="" coords="535,43,659,68"/>
+<area shape="poly" id="edge16_Node000011_Node000012" title=" " alt="" coords="703,58,659,58,659,53,703,53"/>
+<area shape="poly" id="edge17_Node000012_Node000007" title=" " alt="" coords="550,76,536,82,459,120,457,115,534,77,548,71"/>
+<area shape="rect" id="Node000014" href="$jeu_8cpp.html#a1765401f4aec72dca3d2d51dab0c1ad6" title="Deplace un joueur d&#39;une case et applique l&#39;effet de la case." alt="" coords="549,92,645,118"/>
+<area shape="poly" id="edge19_Node000013_Node000014" title=" " alt="" coords="693,108,645,108,645,102,693,102"/>
+<area shape="poly" id="edge20_Node000014_Node000007" title=" " alt="" coords="535,117,480,126,479,121,534,112"/>
+<area shape="poly" id="edge22_Node000015_Node000007" title=" " alt="" coords="524,147,479,140,480,135,525,142"/>
+</map>

@@ -1,0 +1,17 @@
+<map id="scores.h" name="scores.h">
+<area shape="rect" id="Node000001" title="Sauvegarde et chargement du classement Top 10 (YAML)" alt="" coords="87,5,163,31"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,225,64,251"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="118,32,81,82,61,116,47,153,40,183,38,211,32,211,35,182,41,151,56,114,76,79,113,29"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="185,225,247,251"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="139,29,179,79,200,114,216,151,221,182,221,212,216,212,216,183,211,153,195,116,175,82,134,33"/>
+<area shape="rect" id="Node000004" href="$type_8h.html" title="Types et structures de donnees du jeu." alt="" coords="94,79,157,104"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="128,31,128,65,123,65,123,31"/>
+<area shape="poly" id="edge4_Node000004_Node000002" title=" " alt="" coords="110,106,85,127,62,153,49,183,41,212,36,211,44,181,58,151,81,123,106,102"/>
+<area shape="poly" id="edge5_Node000004_Node000003" title=" " alt="" coords="143,102,168,123,192,151,206,181,214,211,209,212,201,183,187,153,164,127,140,106"/>
+<area shape="rect" id="Node000005" href="$constantes_8h.html" title="Toutes les constantes du jeu Capture The Flag." alt="" coords="73,152,178,177"/>
+<area shape="poly" id="edge6_Node000004_Node000005" title=" " alt="" coords="128,104,128,138,123,138,123,104"/>
+<area shape="poly" id="edge8_Node000005_Node000002" title=" " alt="" coords="112,179,62,219,59,214,109,175"/>
+<area shape="poly" id="edge9_Node000005_Node000003" title=" " alt="" coords="142,175,192,214,189,219,138,179"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="100,225,151,251"/>
+<area shape="poly" id="edge7_Node000005_Node000006" title=" " alt="" coords="128,178,128,212,123,212,123,178"/>
+</map>

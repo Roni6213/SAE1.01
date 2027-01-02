@@ -1,0 +1,17 @@
+<map id="teleporteurSuivant" name="teleporteurSuivant">
+<area shape="rect" id="Node000001" title=" " alt="" coords="561,55,704,80"/>
+<area shape="rect" id="Node000002" href="$jeu_8cpp.html#a1765401f4aec72dca3d2d51dab0c1ad6" title="Deplace un joueur d&#39;une case et applique l&#39;effet de la case." alt="" coords="417,55,513,80"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="547,70,513,70,513,65,547,65"/>
+<area shape="rect" id="Node000003" href="$partie_8cpp.html#aadb333617ca8e7d952f58e9e5ae1ccdc" title="Joue une carte jusqu&#39;a la victoire ou l&#39;abandon, a tour de role." alt="" coords="277,55,369,80"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="404,70,370,70,370,65,404,65"/>
+<area shape="rect" id="Node000004" href="$menu_8cpp.html#a993eb6808f1aad2a23a8da25276e2aef" title=" " alt="" coords="109,5,224,31"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="269,53,207,33,209,28,270,48"/>
+<area shape="rect" id="Node000007" href="$menu_8cpp.html#aa9dba7c7ab23a78352690f1df0514368" title=" " alt="" coords="104,55,229,80"/>
+<area shape="poly" id="edge5_Node000003_Node000007" title=" " alt="" coords="263,70,230,70,230,65,263,65"/>
+<area shape="rect" id="Node000008" href="$menu_8cpp.html#a5586ac2d6009ffa967b40db713e44a75" title=" " alt="" coords="117,104,216,129"/>
+<area shape="poly" id="edge7_Node000003_Node000008" title=" " alt="" coords="270,87,209,106,207,101,269,82"/>
+<area shape="rect" id="Node000005" href="$menu_8cpp.html#aeb20a78f27f5e86fee264aab32ceaa15" title="Boucle principale : affiche le menu et lance l&#39;action choisie." alt="" coords="5,55,56,80"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="119,38,57,61,55,56,117,33"/>
+<area shape="poly" id="edge6_Node000007_Node000005" title=" " alt="" coords="90,70,56,70,56,65,90,65"/>
+<area shape="poly" id="edge8_Node000008_Node000005" title=" " alt="" coords="117,102,55,79,57,74,119,97"/>
+</map>

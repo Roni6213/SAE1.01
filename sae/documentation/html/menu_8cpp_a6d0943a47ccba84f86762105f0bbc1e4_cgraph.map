@@ -1,0 +1,9 @@
+<map id="lireNombre" name="lireNombre">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,31,100,56"/>
+<area shape="rect" id="Node000002" href="$yaml_8cpp.html#a9a62bf4c581b360eec0c62a70a8d5f53" title="Teste si un texte est un nombre entier positif." alt="" coords="150,5,245,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="100,32,136,26,137,31,101,38"/>
+<area shape="rect" id="Node000003" href="$menu_8cpp.html#a651f733b5fe64b9eb4c87efe5d35bc81" title=" " alt="" coords="148,55,247,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="101,48,135,54,134,60,100,54"/>
+<area shape="rect" id="Node000004" href="$yaml_8cpp.html#a132f399b87b483094510c1e0f988836d" title="Enleve les espaces au debut et a la fin d&#39;un texte." alt="" coords="295,55,372,80"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="247,65,281,65,281,70,247,70"/>
+</map>

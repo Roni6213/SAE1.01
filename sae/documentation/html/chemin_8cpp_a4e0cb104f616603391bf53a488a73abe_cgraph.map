@@ -1,0 +1,7 @@
+<map id="pasAuHasard" name="pasAuHasard">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,31,113,56"/>
+<area shape="rect" id="Node000002" href="$chemin_8cpp.html#ae9e0c0cc387c9c2e2037b56a45ec0435" title="Teste si une case est dans la grille et n&#39;est ni un mur ni une porte." alt="" coords="182,5,257,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="113,32,168,23,169,29,114,37"/>
+<area shape="rect" id="Node000003" href="$jeu_8cpp.html#a92d651087e88823543c2ea8644c48d3e" title="Teste si deux positions sont identiques." alt="" coords="161,55,277,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="114,49,148,54,147,59,113,54"/>
+</map>

@@ -1,0 +1,15 @@
+<map id="yaml.h" name="yaml.h">
+<area shape="rect" id="Node000001" title="Petites fonctions communes a la lecture des fichiers YAML." alt="" coords="319,5,385,31"/>
+<area shape="rect" id="Node000002" href="$affichage_8cpp.html" title="Affichage dans le terminal (VT100)" alt="" coords="5,79,115,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="306,33,108,81,106,76,305,28"/>
+<area shape="rect" id="Node000003" href="$jeu_8cpp.html" title="Règles et mécaniques du jeu." alt="" coords="139,79,208,104"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="312,38,204,81,202,76,310,33"/>
+<area shape="rect" id="Node000004" href="$labyrinthe_8cpp.html" title="Generation et chargement des labyrinthes." alt="" coords="232,79,347,104"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="335,43,301,80,297,77,331,39"/>
+<area shape="rect" id="Node000005" href="$menu_8cpp.html" title="Menu principal et saisies." alt="" coords="371,79,458,104"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="373,39,407,77,403,80,369,43"/>
+<area shape="rect" id="Node000006" href="$scores_8cpp.html" title="Sauvegarde et chargement du classement Top 10 (YAML)" alt="" coords="483,79,573,104"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="394,33,500,76,498,81,392,38"/>
+<area shape="rect" id="Node000007" href="$yaml_8cpp.html" title="Petites fonctions communes a la lecture des fichiers YAML." alt="" coords="597,79,680,104"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="399,28,598,77,596,82,398,33"/>
+</map>

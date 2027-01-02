@@ -1,0 +1,9 @@
+<map id="moveToken" name="moveToken">
+<area shape="rect" id="Node000001" title="Deplace un joueur d&#39;une case et applique l&#39;effet de la case." alt="" coords="5,31,101,56"/>
+<area shape="rect" id="Node000002" href="$jeu_8cpp.html#ab2a1ae00b817afc9546e2d9047e645c5" title=" " alt="" coords="169,5,273,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="101,34,155,25,155,31,102,39"/>
+<area shape="rect" id="Node000003" href="$jeu_8cpp.html#add4c592c0ab4e05fd2facf0874ce2fa9" title=" " alt="" coords="149,55,292,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="102,48,136,53,135,58,101,53"/>
+<area shape="rect" id="Node000004" href="$jeu_8cpp.html#a92d651087e88823543c2ea8644c48d3e" title="Teste si deux positions sont identiques." alt="" coords="340,55,456,80"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="292,65,326,65,326,70,292,70"/>
+</map>

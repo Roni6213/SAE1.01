@@ -1,0 +1,28 @@
+<map id="couleur" name="couleur">
+<area shape="rect" id="Node000001" title="Change la couleur d&#39;ecriture." alt="" coords="627,116,697,141"/>
+<area shape="rect" id="Node000002" href="$affichage_8cpp.html#a22652578a517e77aa4a632d02788137b" title="Affiche le classement." alt="" coords="462,66,571,92"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="613,115,554,94,556,89,615,110"/>
+<area shape="rect" id="Node000009" href="$menu_8cpp.html#a43df76888ee2912d2257797d2f1c4493" title=" " alt="" coords="285,190,399,216"/>
+<area shape="poly" id="edge10_Node000001_Node000009" title=" " alt="" coords="614,145,579,155,400,195,399,189,578,150,613,140"/>
+<area shape="rect" id="Node000010" href="$affichage_8cpp.html#a17c4b9ffc324f9512c57f587803604c8" title="Affiche la grille, les joueurs et les gardes." alt="" coords="455,116,579,141"/>
+<area shape="poly" id="edge12_Node000001_Node000010" title=" " alt="" coords="613,131,579,131,579,126,613,126"/>
+<area shape="rect" id="Node000003" href="$menu_8cpp.html#a31878128fc0f58772f9691665fa4e49c" title=" " alt="" coords="277,66,407,92"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="449,82,407,82,407,76,449,76"/>
+<area shape="rect" id="Node000005" href="$menu_8cpp.html#aeb20a78f27f5e86fee264aab32ceaa15" title="Boucle principale : affiche le menu et lance l&#39;action choisie." alt="" coords="5,90,56,116"/>
+<area shape="poly" id="edge9_Node000002_Node000005" title=" " alt="" coords="474,63,402,38,308,15,257,9,205,9,154,16,105,31,85,43,67,59,42,92,38,88,63,55,82,39,103,26,153,10,205,4,257,4,309,10,404,33,476,58"/>
+<area shape="rect" id="Node000004" href="$menu_8cpp.html#a993eb6808f1aad2a23a8da25276e2aef" title=" " alt="" coords="109,41,224,66"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="263,70,224,65,225,59,264,65"/>
+<area shape="rect" id="Node000007" href="$menu_8cpp.html#aa9dba7c7ab23a78352690f1df0514368" title=" " alt="" coords="104,90,229,116"/>
+<area shape="poly" id="edge5_Node000003_Node000007" title=" " alt="" coords="264,92,230,97,229,92,263,87"/>
+<area shape="rect" id="Node000008" href="$menu_8cpp.html#a5586ac2d6009ffa967b40db713e44a75" title=" " alt="" coords="117,140,216,165"/>
+<area shape="poly" id="edge7_Node000003_Node000008" title=" " alt="" coords="293,99,278,105,230,129,201,142,199,137,228,125,276,101,291,94"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="119,74,57,97,55,92,117,69"/>
+<area shape="poly" id="edge6_Node000007_Node000005" title=" " alt="" coords="90,106,56,106,56,100,90,100"/>
+<area shape="poly" id="edge8_Node000008_Node000005" title=" " alt="" coords="117,137,55,114,57,109,119,132"/>
+<area shape="poly" id="edge11_Node000009_Node000005" title=" " alt="" coords="271,210,188,205,144,196,103,180,82,167,64,150,38,118,42,115,68,146,85,163,105,175,146,191,189,200,271,205"/>
+<area shape="rect" id="Node000011" href="$partie_8cpp.html#aadb333617ca8e7d952f58e9e5ae1ccdc" title="Joue une carte jusqu&#39;a la victoire ou l&#39;abandon, a tour de role." alt="" coords="296,116,388,141"/>
+<area shape="poly" id="edge13_Node000010_Node000011" title=" " alt="" coords="441,131,388,131,388,126,441,126"/>
+<area shape="poly" id="edge14_Node000011_Node000004" title=" " alt="" coords="293,113,276,105,228,80,202,69,204,64,230,75,278,101,295,108"/>
+<area shape="poly" id="edge15_Node000011_Node000007" title=" " alt="" coords="282,122,229,115,230,109,283,117"/>
+<area shape="poly" id="edge16_Node000011_Node000008" title=" " alt="" coords="282,139,217,148,216,143,282,134"/>
+</map>

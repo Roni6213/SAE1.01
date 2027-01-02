@@ -1,241 +1,315 @@
 /**
  * @file labyrinthe.cpp
- * @brief Génération et chargement des labyrinthes
+ * @brief Generation et chargement des labyrinthes
  *
  * SOURCE : code de l'equipe, modifie par une IA (Claude, Anthropic).
- * Les parties ecrites ou corrigees par l'IA sont signalees par [IA].
+ * [IA] Version finale : fichier largement reecrit par l'IA.
  */
-#include <iostream>
-#include <fstream>
-#include <vector>
 #include <cstdlib>
+#include <fstream>
+#include <iostream>
+#include "chemin.h"
+#include "jeu.h"
 #include "labyrinthe.h"
 #include "yaml.h"
 using namespace std;
 
-bool estValide (const matrice2D & mat, int lig, int col, const parametres & params) {
+bool estValide (const matrice2D & mat, int lig, int col) {
     int nbLignes = mat.size();
     int nbColonnes = mat[0].size();
-    return lig >= kDebutLaby && lig < nbLignes - 1
-           && col >= kDebutLaby && col < nbColonnes - 1
-           && mat[lig][col] == params.symboleMur;
+    return lig >= kDebutLaby && lig < nbLignes - kEpaisseurBordure
+           && col >= kDebutLaby && col < nbColonnes - kEpaisseurBordure
+           && mat[lig][col] == kMur;
 }
 
-// Mélange un vecteur (échange aléatoire)
-static void melanger (vector<unsigned> & v) {
-    for (unsigned i = v.size() - 1; i > 0; i = i - 1) {
+// melange les directions (echanges aleatoires)
+static void melanger (vector<unsigned> & directions) {
+    for (unsigned i = directions.size() - 1; i > 0; i = i - 1) {
         unsigned j = rand() % (i + 1);
-        unsigned temp = v[i];
-        v[i] = v[j];
-        v[j] = temp;
+        unsigned echange = directions[i];
+        directions[i] = directions[j];
+        directions[j] = echange;
     }
 }
 
-// Creuse le labyrinthe à partir de la case (lig, col)
-static void creuser (matrice2D & mat, int lig, int col, const parametres & params) {
-    const int dLig[kNbDirections] = {-kPasCreusage, 0, kPasCreusage, 0};
-    const int dCol[kNbDirections] = {0, kPasCreusage, 0, -kPasCreusage};
+// creuse le labyrinthe a partir de la case (lig, col)
+static void creuser (matrice2D & mat, int lig, int col) {
+    mat[lig][col] = kVide;
 
-    mat[lig][col] = params.symboleVide;
-
-    vector<unsigned> ordre = {0, 1, 2, 3};
+    vector<unsigned> ordre;
+    for (unsigned sens = 0; sens < kNbDirections; sens = sens + 1) {
+        ordre.push_back(sens);
+    }
     melanger(ordre);
 
     for (unsigned i = 0; i < ordre.size(); i = i + 1) {
-        int d = ordre[i];
-        int nLig = lig + dLig[d];
-        int nCol = col + dCol[d];
-        if (estValide(mat, nLig, nCol, params)) {
+        int ligneSuivante = lig + kDecalageLigne[ordre[i]] * kPasCreusage;
+        int colonneSuivante = col + kDecalageColonne[ordre[i]] * kPasCreusage;
+        if (estValide(mat, ligneSuivante, colonneSuivante)) {
             // on casse aussi le mur entre les deux cases
-            mat[lig + dLig[d] / kPasCreusage][col + dCol[d] / kPasCreusage] = params.symboleVide;
-            creuser(mat, nLig, nCol, params);
+            mat[lig + kDecalageLigne[ordre[i]]][col + kDecalageColonne[ordre[i]]] = kVide;
+            creuser(mat, ligneSuivante, colonneSuivante);
         }
     }
 }
 
-void genererLabyrinthe (matrice2D & mat, unsigned nbLignes, unsigned nbColonnes,
-                       position & posJoueur, position & posDrapeau,
-                       const parametres & params) {
-    if (nbLignes < kTailleMin) nbLignes = kTailleMin;
-    if (nbColonnes < kTailleMin) nbColonnes = kTailleMin;
-    if (nbLignes > kTailleMax) nbLignes = kTailleMax;       // [IA]
-    if (nbColonnes > kTailleMax) nbColonnes = kTailleMax;   // [IA]
-    if (nbLignes % 2 == 0) nbLignes = nbLignes + 1;
-    if (nbColonnes % 2 == 0) nbColonnes = nbColonnes + 1;
-
-    mat.assign(nbLignes, ligne(nbColonnes, params.symboleMur));
-    creuser(mat, kDebutLaby, kDebutLaby, params);
-
-    // joueur en haut à droite, drapeau en bas à gauche
-    posJoueur.ordonnee = kDebutLaby;
-    posJoueur.abscisse = nbColonnes - 2;
-    posDrapeau.ordonnee = nbLignes - 2;
-    posDrapeau.abscisse = kDebutLaby;
-
-    mat[posJoueur.ordonnee][posJoueur.abscisse] = params.symboleJoueur;
-    mat[posDrapeau.ordonnee][posDrapeau.abscisse] = params.symboleDrapeau;
+static unsigned corrigerTaille (unsigned taille) {
+    if (taille < kTailleMin) taille = kTailleMin;
+    if (taille > kTailleMax) taille = kTailleMax;
+    if (taille % kPasCreusage == 0) taille = taille + 1;
+    return taille;
 }
 
-// [IA] parcourt les cases libres depuis le joueur pour savoir si le drapeau est accessible
-static bool drapeauAccessible (const matrice2D & grille, const position & joueur,
-                               const position & drapeau, const parametres & params) {
-    const int dLig[kNbDirections] = {-1, 0, 1, 0};
-    const int dCol[kNbDirections] = {0, 1, 0, -1};
-    const int nbLignes = grille.size();
-    const int nbColonnes = grille[0].size();
-
-    vector<vector<bool>> dejaVue(nbLignes, vector<bool>(nbColonnes, false));
-    vector<position> aVisiter = {joueur};
-    dejaVue[joueur.ordonnee][joueur.abscisse] = true;
-
-    while (!aVisiter.empty()) {
-        position courante = aVisiter.back();
-        aVisiter.pop_back();
-        for (unsigned d = 0; d < kNbDirections; d = d + 1) {
-            int lig = static_cast<int>(courante.ordonnee) + dLig[d];
-            int col = static_cast<int>(courante.abscisse) + dCol[d];
-            if (lig >= 0 && lig < nbLignes && col >= 0 && col < nbColonnes
-                && !dejaVue[lig][col] && grille[lig][col] != params.symboleMur) {
-                dejaVue[lig][col] = true;
-                aVisiter.push_back({static_cast<unsigned>(col), static_cast<unsigned>(lig)});
+// place le drapeau sur la case la plus equitable entre les deux departs
+static position drapeauEquitable (const carte & laCarte) {
+    vector<vector<int>> depuis1 = calculerDistances(laCarte.grille, laCarte.depart1);
+    vector<vector<int>> depuis2 = calculerDistances(laCarte.grille, laCarte.depart2);
+    position meilleure = laCarte.depart1;
+    int meilleurEcart = kTailleMax * kTailleMax;
+    int meilleureDistance = 0;
+    for (unsigned i = 0; i < laCarte.grille.size(); i = i + 1) {
+        for (unsigned j = 0; j < laCarte.grille[i].size(); j = j + 1) {
+            if (depuis1[i][j] > 0 && depuis2[i][j] > 0) {
+                int ecart = abs(depuis1[i][j] - depuis2[i][j]);
+                if (ecart < meilleurEcart
+                    || (ecart == meilleurEcart && depuis1[i][j] > meilleureDistance)) {
+                    meilleure = {j, i};
+                    meilleurEcart = ecart;
+                    meilleureDistance = depuis1[i][j];
+                }
             }
         }
     }
-    return dejaVue[drapeau.ordonnee][drapeau.abscisse];
+    return meilleure;
 }
 
-bool initJeuFichier (const string & nomFichier, matrice2D & mat,
-                    position & posJoueur, position & posDrapeau,
-                    const parametres & params) {
-    ifstream ifs(nomFichier);
-    if (!ifs.is_open()) {
-        cout << "Erreur : impossible d'ouvrir " << nomFichier << endl;
-        return false;
+// cases vides assez loin des deux departs
+static vector<position> casesPourObjets (const carte & laCarte) {
+    vector<vector<int>> depuis1 = calculerDistances(laCarte.grille, laCarte.depart1);
+    vector<vector<int>> depuis2 = calculerDistances(laCarte.grille, laCarte.depart2);
+    vector<position> cases;
+    for (unsigned i = 0; i < laCarte.grille.size(); i = i + 1) {
+        for (unsigned j = 0; j < laCarte.grille[i].size(); j = j + 1) {
+            if (laCarte.grille[i][j] == kVide && depuis1[i][j] >= kDistanceMinDepart
+                && depuis2[i][j] >= kDistanceMinDepart) {
+                cases.push_back({j, i});
+            }
+        }
     }
+    return cases;
+}
 
+// retire et renvoie une case au hasard (la liste ne doit pas etre vide)
+static position prendreAuHasard (vector<position> & cases) {
+    unsigned indice = rand() % cases.size();
+    position choisie = cases[indice];
+    cases[indice] = cases.back();
+    cases.pop_back();
+    return choisie;
+}
+
+void genererLabyrinthe (carte & laCarte, unsigned nbLignes, unsigned nbColonnes,
+                        unsigned nbJoueurs, const parametres & params) {
+    nbLignes = corrigerTaille(nbLignes);
+    nbColonnes = corrigerTaille(nbColonnes);
+    laCarte = carte();
+    laCarte.grille.assign(nbLignes, ligne(nbColonnes, kMur));
+    creuser(laCarte.grille, kDebutLaby, kDebutLaby);
+
+    unsigned derniereColonne = nbColonnes - 1 - kEpaisseurBordure;
+    unsigned derniereLigne = nbLignes - 1 - kEpaisseurBordure;
+    unsigned premiere = kDebutLaby;
+    laCarte.depart1 = {derniereColonne, premiere};   // en haut a droite
+    position basGauche = {premiere, derniereLigne};
+    if (nbJoueurs == kDeuxJoueurs) {
+        laCarte.depart2 = basGauche;
+        laCarte.drapeau = drapeauEquitable(laCarte);
+    }
+    else {
+        laCarte.depart2 = laCarte.depart1;
+        laCarte.drapeau = basGauche;
+    }
+    laCarte.grille[laCarte.drapeau.ordonnee][laCarte.drapeau.abscisse] = params.symboleDrapeau;
+
+    vector<position> libres = casesPourObjets(laCarte);
+    for (unsigned i = 0; i < kNbTeleportAleatoire && !libres.empty(); i = i + 1) {
+        position place = prendreAuHasard(libres);
+        laCarte.grille[place.ordonnee][place.abscisse] = kTeleporteur;
+    }
+    for (unsigned i = 0; i < kNbBonusAleatoire && !libres.empty(); i = i + 1) {
+        position place = prendreAuHasard(libres);
+        laCarte.grille[place.ordonnee][place.abscisse] = kBonus;
+    }
+    for (unsigned i = 0; i < kNbGardesAleatoire && !libres.empty(); i = i + 1) {
+        laCarte.gardes.push_back(prendreAuHasard(libres));
+    }
+}
+
+// verifie que le drapeau est atteignable, en ouvrant les portes avec les cles trouvees
+static bool drapeauAccessible (matrice2D grille, const position & depart,
+                               const position & drapeau) {
+    unsigned nbOuvertes = 0;
+    while (true) {
+        vector<vector<int>> distances = calculerDistances(grille, depart);
+        if (distances[drapeau.ordonnee][drapeau.abscisse] != kInaccessible) {
+            return true;
+        }
+        unsigned nbCles = 0;
+        vector<position> portes; // portes touchant la zone atteinte
+        for (unsigned i = 0; i < grille.size(); i = i + 1) {
+            for (unsigned j = 0; j < grille[i].size(); j = j + 1) {
+                if (grille[i][j] == kCle && distances[i][j] != kInaccessible) {
+                    nbCles = nbCles + 1;
+                }
+                for (unsigned sens = 0; sens < kNbDirections && grille[i][j] == kPorte; sens = sens + 1) {
+                    int lig = static_cast<int>(i) + kDecalageLigne[sens];
+                    int col = static_cast<int>(j) + kDecalageColonne[sens];
+                    if (estLibre(grille, lig, col) && distances[lig][col] != kInaccessible) {
+                        portes.push_back({j, i});
+                        break;
+                    }
+                }
+            }
+        }
+        if (portes.empty() || nbCles <= nbOuvertes) {
+            return false;
+        }
+        grille[portes[0].ordonnee][portes[0].abscisse] = kVide;
+        nbOuvertes = nbOuvertes + 1;
+    }
+}
+
+// valeurs lues dans l'en-tete d'un niveau (-1 : absente)
+struct enTete {
     int nbLignes = -1;
     int nbColonnes = -1;
-    int ordJ = -1, absJ = -1, ordD = -1, absD = -1;
-    string section = "";
-    bool grilleTrouvee = false;
+    int ordonnee1 = -1, abscisse1 = -1;
+    int ordonnee2 = -1, abscisse2 = -1;
+    int ordonneeD = -1, abscisseD = -1;
+};
+
+// lit les lignes jusqu'a "grille:", renvoie true si cette ligne a ete trouvee
+static bool lireEnTete (ifstream & ifs, enTete & valeurs) {
+    string section;
     string ligneCourante;
-
-    // 1) en-tête du fichier, jusqu'à la ligne "grille:"
-    while (!grilleTrouvee && getline(ifs, ligneCourante)) {
+    while (getline(ifs, ligneCourante)) {
+        supprimerBOM(ligneCourante);
         size_t posSep = ligneCourante.find(kSeparateur);
-        if (posSep != string::npos) {
-            string cle = nettoyer(ligneCourante.substr(0, posSep));
-            string valeur = nettoyer(ligneCourante.substr(posSep + 1));
-
-            if (cle == kCleGrille) {
-                grilleTrouvee = true;
-            }
-            else if (cle == kCleJoueur || cle == kCleDrapeau) {
-                section = cle;
-            }
-            else if (estNombre(valeur)) {
-                int nombre = stoi(valeur);
-                if (cle == kCleNbLignes) nbLignes = nombre;
-                else if (cle == kCleNbColonnes) nbColonnes = nombre;
-                else if (cle == kCleOrdonnee && section == kCleJoueur) ordJ = nombre;
-                else if (cle == kCleAbscisse && section == kCleJoueur) absJ = nombre;
-                else if (cle == kCleOrdonnee && section == kCleDrapeau) ordD = nombre;
-                else if (cle == kCleAbscisse && section == kCleDrapeau) absD = nombre;
-            }
+        if (posSep == string::npos) {
+            continue;
+        }
+        string cle = nettoyer(ligneCourante.substr(0, posSep));
+        string valeur = nettoyer(ligneCourante.substr(posSep + 1));
+        if (cle == kCleGrille) {
+            return true;
+        }
+        if (cle == kCleJoueur || cle == kCleJoueur2 || cle == kCleDrapeau) {
+            section = cle;
+        }
+        else if (estNombre(valeur)) {
+            int nombre = stoi(valeur);
+            bool estY = cle == kCleOrdonnee;
+            bool estX = cle == kCleAbscisse;
+            if (cle == kCleNbLignes) valeurs.nbLignes = nombre;
+            else if (cle == kCleNbColonnes) valeurs.nbColonnes = nombre;
+            else if (estY && section == kCleJoueur) valeurs.ordonnee1 = nombre;
+            else if (estX && section == kCleJoueur) valeurs.abscisse1 = nombre;
+            else if (estY && section == kCleJoueur2) valeurs.ordonnee2 = nombre;
+            else if (estX && section == kCleJoueur2) valeurs.abscisse2 = nombre;
+            else if (estY && section == kCleDrapeau) valeurs.ordonneeD = nombre;
+            else if (estX && section == kCleDrapeau) valeurs.abscisseD = nombre;
         }
     }
+    return false;
+}
 
-    if (!grilleTrouvee || nbLignes <= 0 || nbColonnes <= 0
-        || ordJ < 0 || absJ < 0 || ordD < 0 || absD < 0) {
-        cout << "Erreur : en-tete du niveau incorrect dans " << nomFichier << endl;
-        return false;
-    }
-
-    // [IA]
-    if (nbLignes > static_cast<int>(kTailleMax) || nbColonnes > static_cast<int>(kTailleMax)) {
-        cout << "Erreur : grille trop grande (maximum " << kTailleMax << ")." << endl;
-        return false;
-    }
-
-    unsigned nbLig = nbLignes;
-    unsigned nbCol = nbColonnes;
-    position joueur = {static_cast<unsigned>(absJ), static_cast<unsigned>(ordJ)};
-    position drapeau = {static_cast<unsigned>(absD), static_cast<unsigned>(ordD)};
-
-    if (joueur.ordonnee >= nbLig || joueur.abscisse >= nbCol
-        || drapeau.ordonnee >= nbLig || drapeau.abscisse >= nbCol) {
-        cout << "Erreur : joueur ou drapeau hors de la grille." << endl;
-        return false;
-    }
-
-    // 2) lecture de la grille
-    matrice2D grille;
-    for (unsigned i = 0; i < nbLig; i = i + 1) {
+// lit la grille ; les gardes sont ranges a part
+static bool lireGrille (ifstream & ifs, unsigned nbLignes, unsigned nbColonnes, carte & laCarte) {
+    const string autorises = {kMur, kVide, kCle, kPorte, kTeleporteur, kBonus, kGarde};
+    string ligneCourante;
+    for (unsigned i = 0; i < nbLignes; i = i + 1) {
         if (!getline(ifs, ligneCourante)) {
             cout << "Erreur : la grille est incomplete." << endl;
             return false;
         }
         supprimerRetourChariot(ligneCourante);
-        if (ligneCourante.size() < kIndentationGrille) {
-            cout << "Erreur : ligne " << i << " de la grille trop courte." << endl;
-            return false;
-        }
-        // [IA] sinon les 2 premiers caracteres etaient supprimes sans verification
-        if (ligneCourante.substr(0, kIndentationGrille) != string(kIndentationGrille, kEspace)) {
+        if (ligneCourante.size() < kIndentationGrille
+            || ligneCourante.substr(0, kIndentationGrille) != string(kIndentationGrille, kEspace)) {
             cout << "Erreur : ligne " << i << " de la grille mal indentee." << endl;
             return false;
         }
         string contenu = ligneCourante.substr(kIndentationGrille);
-        if (contenu.size() != nbCol) {
-            cout << "Erreur : la ligne " << i << " n'a pas " << nbCol << " colonnes." << endl;
+        if (contenu.size() != nbColonnes) {
+            cout << "Erreur : la ligne " << i << " n'a pas " << nbColonnes << " colonnes." << endl;
             return false;
         }
-
-        ligne uneLigne;
+        if (contenu.find_first_not_of(autorises) != string::npos) {
+            cout << "Erreur : caractere inconnu dans la grille." << endl;
+            return false;
+        }
         for (unsigned j = 0; j < contenu.size(); j = j + 1) {
-            if (contenu[j] == kMur) {
-                uneLigne.push_back(params.symboleMur);
-            }
-            else if (contenu[j] == kVide) {
-                uneLigne.push_back(params.symboleVide);
-            }
-            else {
-                cout << "Erreur : caractere inconnu dans la grille." << endl;
-                return false;
+            if (contenu[j] == kGarde) {
+                laCarte.gardes.push_back({j, i});
+                contenu[j] = kVide;
             }
         }
-        grille.push_back(uneLigne);
+        laCarte.grille.push_back(ligne(contenu.begin(), contenu.end()));
     }
-    // [IA] apres la grille, seules des lignes vides sont acceptees
     while (getline(ifs, ligneCourante)) {
         if (!nettoyer(ligneCourante).empty()) {
-            cout << "Erreur : du texte suit la grille (nbLignes trop petit ?)." << endl;
+            cout << "Erreur : du texte suit la grille." << endl;
             return false;
         }
     }
+    return true;
+}
 
-    // 3) vérification de la cohérence
-    if (grille[joueur.ordonnee][joueur.abscisse] == params.symboleMur
-        || grille[drapeau.ordonnee][drapeau.abscisse] == params.symboleMur) {
-        cout << "Erreur : le joueur ou le drapeau est sur un mur." << endl;
+// la case est-elle dans la grille et vide ?
+static bool caseDeDepartValide (const matrice2D & grille, int lig, int col) {
+    return lig >= 0 && col >= 0 && lig < static_cast<int>(grille.size())
+           && col < static_cast<int>(grille[0].size()) && grille[lig][col] == kVide;
+}
+
+bool initJeuFichier (const string & nomFichier, carte & laCarte, const parametres & params) {
+    ifstream ifs(nomFichier);
+    if (!ifs.is_open()) {
+        cout << "Erreur : impossible d'ouvrir " << nomFichier << endl;
         return false;
     }
-    if (joueur.ordonnee == drapeau.ordonnee && joueur.abscisse == drapeau.abscisse) {
-        cout << "Erreur : le joueur et le drapeau sont sur la meme case." << endl;
+    enTete lu;
+    if (!lireEnTete(ifs, lu) || lu.nbLignes <= 0 || lu.nbColonnes <= 0
+        || lu.nbLignes > static_cast<int>(kTailleMax)
+        || lu.nbColonnes > static_cast<int>(kTailleMax)) {
+        cout << "Erreur : en-tete du niveau incorrect dans " << nomFichier << endl;
         return false;
     }
-
-    // [IA]
-    if (!drapeauAccessible(grille, joueur, drapeau, params)) {
+    carte lue;
+    if (!lireGrille(ifs, lu.nbLignes, lu.nbColonnes, lue)) {
+        return false;
+    }
+    if (lu.ordonnee2 < 0 || lu.abscisse2 < 0) { // pas de joueur2 : meme depart
+        lu.ordonnee2 = lu.ordonnee1;
+        lu.abscisse2 = lu.abscisse1;
+    }
+    if (!caseDeDepartValide(lue.grille, lu.ordonnee1, lu.abscisse1)
+        || !caseDeDepartValide(lue.grille, lu.ordonnee2, lu.abscisse2)
+        || !caseDeDepartValide(lue.grille, lu.ordonneeD, lu.abscisseD)) {
+        cout << "Erreur : depart ou drapeau absent, hors grille ou sur une case occupee." << endl;
+        return false;
+    }
+    lue.depart1 = {static_cast<unsigned>(lu.abscisse1), static_cast<unsigned>(lu.ordonnee1)};
+    lue.depart2 = {static_cast<unsigned>(lu.abscisse2), static_cast<unsigned>(lu.ordonnee2)};
+    lue.drapeau = {static_cast<unsigned>(lu.abscisseD), static_cast<unsigned>(lu.ordonneeD)};
+    if (memePosition(lue.depart1, lue.drapeau) || memePosition(lue.depart2, lue.drapeau)) {
+        cout << "Erreur : un joueur commence sur le drapeau." << endl;
+        return false;
+    }
+    if (!drapeauAccessible(lue.grille, lue.depart1, lue.drapeau)
+        || !drapeauAccessible(lue.grille, lue.depart2, lue.drapeau)) {
         cout << "Erreur : le drapeau est inaccessible." << endl;
         return false;
     }
-
-    grille[joueur.ordonnee][joueur.abscisse] = params.symboleJoueur;
-    grille[drapeau.ordonnee][drapeau.abscisse] = params.symboleDrapeau;
-
-    mat = grille;
-    posJoueur = joueur;
-    posDrapeau = drapeau;
+    lue.grille[lue.drapeau.ordonnee][lue.drapeau.abscisse] = params.symboleDrapeau;
+    laCarte = lue;
     return true;
 }

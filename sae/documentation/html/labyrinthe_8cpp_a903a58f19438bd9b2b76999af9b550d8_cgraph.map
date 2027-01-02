@@ -1,0 +1,9 @@
+<map id="lireEnTete" name="lireEnTete">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,55,92,80"/>
+<area shape="rect" id="Node000002" href="$yaml_8cpp.html#a9a62bf4c581b360eec0c62a70a8d5f53" title="Teste si un texte est un nombre entier positif." alt="" coords="152,5,247,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="87,52,146,33,147,38,89,57"/>
+<area shape="rect" id="Node000003" href="$yaml_8cpp.html#a132f399b87b483094510c1e0f988836d" title="Enleve les espaces au debut et a la fin d&#39;un texte." alt="" coords="161,55,238,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="92,65,147,65,147,70,92,70"/>
+<area shape="rect" id="Node000004" href="$yaml_8cpp.html#aaa992fe972e94656e986a49ab4beb341" title="[IA] Enleve la marque UTF&#45;8 (BOM) au debut d&#39;une ligne" alt="" coords="140,104,259,129"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="89,78,147,97,146,102,87,83"/>
+</map>

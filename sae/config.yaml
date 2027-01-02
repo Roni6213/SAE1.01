@@ -1,6 +1,11 @@
+# SOURCE : fichier modifie par une IA (Claude, Anthropic)
 toucheHaut: z
 toucheBas: s
 toucheGauche: a
 toucheDroite: e
+toucheHaut2: i
+toucheBas2: k
+toucheGauche2: j
+toucheDroite2: l
 symboleJoueur: X
 symboleDrapeau: O

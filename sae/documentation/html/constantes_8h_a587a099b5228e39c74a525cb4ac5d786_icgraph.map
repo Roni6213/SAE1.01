@@ -1,0 +1,15 @@
+<map id="KBleu" name="KBleu">
+<area shape="rect" id="Node000001" title=" " alt="" coords="684,55,744,80"/>
+<area shape="rect" id="Node000002" href="$affichage_8cpp.html#acc8f84c6be698cbdfed3765fdd0a0e6f" title=" " alt="" coords="491,55,636,80"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="670,70,636,70,636,65,670,65"/>
+<area shape="rect" id="Node000003" href="$affichage_8cpp.html#a17c4b9ffc324f9512c57f587803604c8" title="Affiche la grille, les joueurs et les gardes." alt="" coords="319,55,443,80"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="477,70,443,70,443,65,477,65"/>
+<area shape="rect" id="Node000004" href="$partie_8cpp.html#aadb333617ca8e7d952f58e9e5ae1ccdc" title="Joue une carte jusqu&#39;a la victoire ou l&#39;abandon, a tour de role." alt="" coords="179,55,271,80"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="305,70,271,70,271,65,305,65"/>
+<area shape="rect" id="Node000005" href="$menu_8cpp.html#a993eb6808f1aad2a23a8da25276e2aef" title=" " alt="" coords="11,5,125,31"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="170,53,109,33,110,28,172,48"/>
+<area shape="rect" id="Node000008" href="$menu_8cpp.html#aa9dba7c7ab23a78352690f1df0514368" title=" " alt="" coords="5,55,131,80"/>
+<area shape="poly" id="edge5_Node000004_Node000008" title=" " alt="" coords="165,70,131,70,131,65,165,65"/>
+<area shape="rect" id="Node000009" href="$menu_8cpp.html#a5586ac2d6009ffa967b40db713e44a75" title=" " alt="" coords="19,104,117,129"/>
+<area shape="poly" id="edge6_Node000004_Node000009" title=" " alt="" coords="172,87,110,106,109,101,170,82"/>
+</map>

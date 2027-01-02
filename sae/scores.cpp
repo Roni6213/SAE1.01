@@ -20,9 +20,9 @@ static void trierEtLimiter (vector<score> & listeScores) {
                 indiceMin = j;
             }
         }
-        score temp = listeScores[i];
+        score echange = listeScores[i];
         listeScores[i] = listeScores[indiceMin];
-        listeScores[indiceMin] = temp;
+        listeScores[indiceMin] = echange;
     }
 
     if (listeScores.size() > kNbMaxScores) {
@@ -42,6 +42,7 @@ vector<score> chargerScores (const string & nomFichier) {
     bool nbCoupsLu = false;
     string ligneCourante;
     while (getline(ifs, ligneCourante)) {
+        supprimerBOM(ligneCourante); // [IA]
         size_t posSep = ligneCourante.find(kSeparateur);
         if (posSep != string::npos) {
             string cle = nettoyer(ligneCourante.substr(0, posSep));
@@ -84,11 +85,11 @@ bool sauvegarderScores (const string & nomFichier, const vector<score> & listeSc
 
     ofs << kCleScores << kSeparateur << endl;
     for (unsigned i = 0; i < listeScores.size(); i = i + 1) {
-        ofs << "  " << kTiret << kEspace << kClePseudo << kSeparateur << kEspace
+        ofs << string(kIndentationListe, kEspace) << kTiret << kEspace << kClePseudo << kSeparateur << kEspace
             << listeScores[i].pseudo << endl;
-        ofs << "    " << kCleNbCoups << kSeparateur << kEspace
+        ofs << string(kIndentationChamp, kEspace) << kCleNbCoups << kSeparateur << kEspace
             << listeScores[i].nbCoups << endl;
-        ofs << "    " << kCleNiveau << kSeparateur << kEspace
+        ofs << string(kIndentationChamp, kEspace) << kCleNiveau << kSeparateur << kEspace
             << listeScores[i].niveau << endl;
     }
     return ofs.good(); // [IA] false aussi si l'ecriture a echoue (disque plein)

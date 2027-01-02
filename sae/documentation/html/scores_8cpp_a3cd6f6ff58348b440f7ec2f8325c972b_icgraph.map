@@ -1,0 +1,21 @@
+<map id="trierEtLimiter" name="trierEtLimiter">
+<area shape="rect" id="Node000001" title=" " alt="" coords="617,105,725,131"/>
+<area shape="rect" id="Node000002" href="$scores_8cpp.html#a8a3f69f7d6deecd20b12011ecded24cd" title="Ajoute un score, trie par nombre de coups croissant et garde les kNbMaxScores meilleurs." alt="" coords="460,80,564,105"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="603,110,564,104,565,98,604,105"/>
+<area shape="rect" id="Node000009" href="$scores_8cpp.html#a0490ac0797b841ff30a29f9259702cb1" title="Charge les scores depuis un fichier YAML." alt="" coords="455,129,569,155"/>
+<area shape="poly" id="edge9_Node000001_Node000009" title=" " alt="" coords="604,131,570,136,569,131,603,126"/>
+<area shape="rect" id="Node000003" href="$menu_8cpp.html#a31878128fc0f58772f9691665fa4e49c" title=" " alt="" coords="277,80,407,105"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="446,95,407,95,407,90,446,90"/>
+<area shape="rect" id="Node000004" href="$menu_8cpp.html#a993eb6808f1aad2a23a8da25276e2aef" title=" " alt="" coords="109,5,224,31"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="300,77,228,44,201,33,203,28,230,40,303,72"/>
+<area shape="rect" id="Node000007" href="$menu_8cpp.html#aa9dba7c7ab23a78352690f1df0514368" title=" " alt="" coords="104,55,229,80"/>
+<area shape="poly" id="edge5_Node000003_Node000007" title=" " alt="" coords="263,84,229,79,230,74,264,79"/>
+<area shape="rect" id="Node000008" href="$menu_8cpp.html#a5586ac2d6009ffa967b40db713e44a75" title=" " alt="" coords="117,104,216,129"/>
+<area shape="poly" id="edge7_Node000003_Node000008" title=" " alt="" coords="264,106,217,113,216,107,263,101"/>
+<area shape="rect" id="Node000005" href="$menu_8cpp.html#aeb20a78f27f5e86fee264aab32ceaa15" title="Boucle principale : affiche le menu et lance l&#39;action choisie." alt="" coords="5,80,56,105"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="117,38,105,44,49,82,46,78,103,40,115,34"/>
+<area shape="poly" id="edge6_Node000007_Node000005" title=" " alt="" coords="91,84,57,91,56,85,90,79"/>
+<area shape="poly" id="edge8_Node000008_Node000005" title=" " alt="" coords="103,108,56,100,57,94,104,103"/>
+<area shape="poly" id="edge10_Node000009_Node000003" title=" " alt="" coords="454,128,386,108,388,103,455,123"/>
+<area shape="poly" id="edge11_Node000009_Node000005" title=" " alt="" coords="442,157,370,165,284,168,193,163,147,156,103,145,70,128,44,108,47,104,73,123,105,139,148,151,194,158,285,163,370,160,441,152"/>
+</map>

@@ -1,0 +1,36 @@
+CAPTURE THE FLAG - La Flamme de Lumen
+
+L'HISTOIRE
+La cité de Lumen vivait à la lumière de son étendard, la Flamme. Une nuit,
+les Gardes d'ombre l'ont emportée au fond de leurs labyrinthes. Tu dois
+traverser cinq d'entre eux pour la ramener, avant que Lumen ne s'éteigne.
+
+BUT DU JEU
+Atteindre le drapeau (O) avec le moins de coups possible.
+
+TOUCHES (modifiables dans config.yaml)
+Joueur 1 (X) : z haut, s bas, a gauche, e droite
+Joueur 2 (Y) : i haut, k bas, j gauche, l droite
+Ctrl+C : abandonner la partie
+
+LES CASES
+#  mur
+M  garde d'ombre
+K  clé : elle se ramasse en marchant dessus
+D  porte : elle demande une clé, qui est alors utilisée
+T  téléporteur : envoie au T suivant, seulement le jour (t la nuit)
+B  bonus : retire 5 coups
+.  brouillard : case trop loin pour être vue
+
+RÈGLES
+- Un mur, une porte fermée ou une mauvaise touche ne comptent pas.
+- Le jour et la nuit alternent tous les 10 tours. On voit à 3 cases le jour
+  et à 1 case la nuit. La nuit, les téléporteurs sont coupés.
+- Un garde poursuit un joueur s'il le voit en ligne droite, à 4 cases au plus,
+  sans mur ni porte entre eux. Sinon il se déplace au hasard.
+- Toucher un garde : +5 coups et retour au départ.
+- À 2 joueurs, on joue chacun son tour. Le premier au drapeau gagne.
+- Campagne (1 joueur) : 5 niveaux, le score est le total des coups.
+- Les scores sont enregistrés seulement en solo.
+
+SOURCE : texte écrit par une IA (Claude, Anthropic).

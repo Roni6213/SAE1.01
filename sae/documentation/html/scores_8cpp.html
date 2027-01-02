@@ -1,0 +1,384 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="fr">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Capture The Flag: Référence du fichier scores.cpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Capture The Flag
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Généré par Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Recherche');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Chargement...</div>
+<div class="SRStatus" id="Searching">Recherche...</div>
+<div class="SRStatus" id="NoMatches">Aucune correspondance</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#func-members">Fonctions</a>  </div>
+  <div class="headertitle"><div class="title">Référence du fichier scores.cpp</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Sauvegarde et chargement du classement Top 10 (YAML)  
+<a href="#details">Plus de détails...</a></p>
+<div class="textblock"><code>#include &lt;fstream&gt;</code><br />
+<code>#include &quot;<a class="el" href="scores_8h_source.html">scores.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="yaml_8h_source.html">yaml.h</a>&quot;</code><br />
+</div><div class="textblock"><div class="dynheader">
+Graphe des dépendances par inclusion de scores.cpp:</div>
+<div class="dyncontent">
+<div class="center"><img src="scores_8cpp__incl.png" border="0" usemap="#ascores_8cpp" alt=""/></div>
+<map name="ascores_8cpp" id="ascores_8cpp">
+<area shape="rect" title="Sauvegarde et chargement du classement Top 10 (YAML)" alt="" coords="117,5,207,31"/>
+<area shape="rect" title=" " alt="" coords="27,79,100,104"/>
+<area shape="poly" title=" " alt="" coords="148,33,92,73,89,68,145,29"/>
+<area shape="rect" href="scores_8h.html" title="Sauvegarde et chargement du classement Top 10 (YAML)" alt="" coords="124,79,200,104"/>
+<area shape="poly" title=" " alt="" coords="165,31,165,65,159,65,159,31"/>
+<area shape="rect" href="yaml_8h.html" title="Petites fonctions communes a la lecture des fichiers YAML." alt="" coords="306,152,373,177"/>
+<area shape="poly" title=" " alt="" coords="178,29,316,141,313,145,175,33"/>
+<area shape="rect" title=" " alt="" coords="214,299,273,324"/>
+<area shape="poly" title=" " alt="" coords="170,103,194,155,222,224,240,284,235,286,217,226,189,157,165,105"/>
+<area shape="rect" title=" " alt="" coords="5,299,68,324"/>
+<area shape="poly" title=" " alt="" coords="148,106,95,154,68,188,47,226,40,256,38,285,33,285,35,256,42,224,64,185,92,150,145,102"/>
+<area shape="rect" href="type_8h.html" title="Types et structures de donnees du jeu." alt="" coords="113,152,176,177"/>
+<area shape="poly" title=" " alt="" coords="162,105,153,140,148,138,157,104"/>
+<area shape="poly" title=" " alt="" coords="156,176,194,224,232,285,228,288,189,227,152,179"/>
+<area shape="poly" title=" " alt="" coords="122,180,92,199,64,227,50,256,42,286,37,285,45,254,60,224,89,195,120,175"/>
+<area shape="rect" href="constantes_8h.html" title="Toutes les constantes du jeu Capture The Flag." alt="" coords="75,225,180,251"/>
+<area shape="poly" title=" " alt="" coords="144,178,136,213,131,212,139,177"/>
+<area shape="poly" title=" " alt="" coords="147,248,214,289,211,294,145,253"/>
+<area shape="poly" title=" " alt="" coords="114,253,64,292,61,288,111,249"/>
+<area shape="rect" title=" " alt="" coords="102,299,153,324"/>
+<area shape="poly" title=" " alt="" coords="130,251,130,285,125,285,125,251"/>
+<area shape="poly" title=" " alt="" coords="335,179,290,252,263,289,258,286,285,249,330,176"/>
+</map>
+</div>
+</div><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
+Fonctions</h2></td></tr>
+<tr class="memitem:a3cd6f6ff58348b440f7ec2f8325c972b" id="r_a3cd6f6ff58348b440f7ec2f8325c972b"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scores_8cpp.html#a3cd6f6ff58348b440f7ec2f8325c972b">trierEtLimiter</a> (vector&lt; <a class="el" href="structscore.html">score</a> &gt; &amp;listeScores)</td></tr>
+<tr class="separator:a3cd6f6ff58348b440f7ec2f8325c972b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0490ac0797b841ff30a29f9259702cb1" id="r_a0490ac0797b841ff30a29f9259702cb1"><td class="memItemLeft" align="right" valign="top">vector&lt; <a class="el" href="structscore.html">score</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scores_8cpp.html#a0490ac0797b841ff30a29f9259702cb1">chargerScores</a> (const string &amp;nomFichier)</td></tr>
+<tr class="memdesc:a0490ac0797b841ff30a29f9259702cb1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Charge les scores depuis un fichier YAML.  <br /></td></tr>
+<tr class="separator:a0490ac0797b841ff30a29f9259702cb1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8a3f69f7d6deecd20b12011ecded24cd" id="r_a8a3f69f7d6deecd20b12011ecded24cd"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scores_8cpp.html#a8a3f69f7d6deecd20b12011ecded24cd">ajouterScore</a> (vector&lt; <a class="el" href="structscore.html">score</a> &gt; &amp;listeScores, const <a class="el" href="structscore.html">score</a> &amp;nouveauScore)</td></tr>
+<tr class="memdesc:a8a3f69f7d6deecd20b12011ecded24cd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Ajoute un score, trie par nombre de coups croissant et garde les kNbMaxScores meilleurs.  <br /></td></tr>
+<tr class="separator:a8a3f69f7d6deecd20b12011ecded24cd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a489e73da3a02d8d4fa0a08ddf805bbc3" id="r_a489e73da3a02d8d4fa0a08ddf805bbc3"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scores_8cpp.html#a489e73da3a02d8d4fa0a08ddf805bbc3">sauvegarderScores</a> (const string &amp;nomFichier, const vector&lt; <a class="el" href="structscore.html">score</a> &gt; &amp;listeScores)</td></tr>
+<tr class="memdesc:a489e73da3a02d8d4fa0a08ddf805bbc3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Écrit le classement dans un fichier YAML.  <br /></td></tr>
+<tr class="separator:a489e73da3a02d8d4fa0a08ddf805bbc3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">Description détaillée</h2>
+<div class="textblock"><p>Sauvegarde et chargement du classement Top 10 (YAML) </p>
+<p>SOURCE : code de l'equipe, modifie par une IA (Claude, Anthropic). Les parties ecrites ou corrigees par l'IA sont signalees par [IA]. </p>
+</div><h2 class="groupheader">Documentation des fonctions</h2>
+<a id="a8a3f69f7d6deecd20b12011ecded24cd" name="a8a3f69f7d6deecd20b12011ecded24cd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8a3f69f7d6deecd20b12011ecded24cd">&#9670;&#160;</a></span>ajouterScore()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ajouterScore </td>
+          <td>(</td>
+          <td class="paramtype">vector&lt; <a class="el" href="structscore.html">score</a> &gt; &amp;&#160;</td>
+          <td class="paramname"><em>listeScores</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structscore.html">score</a> &amp;&#160;</td>
+          <td class="paramname"><em>nouveauScore</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Ajoute un score, trie par nombre de coups croissant et garde les kNbMaxScores meilleurs. </p>
+<dl class="params"><dt>Paramètres</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">listeScores</td><td>: le classement (modifié) </td></tr>
+    <tr><td class="paramname">nouveauScore</td><td>: le score à ajouter </td></tr>
+  </table>
+  </dd>
+</dl>
+<div class="dynheader">
+Voici le graphe d'appel pour cette fonction :</div>
+<div class="dyncontent">
+<div class="center"><img src="scores_8cpp_a8a3f69f7d6deecd20b12011ecded24cd_cgraph.png" border="0" usemap="#ascores_8cpp_a8a3f69f7d6deecd20b12011ecded24cd_cgraph" alt=""/></div>
+<map name="ascores_8cpp_a8a3f69f7d6deecd20b12011ecded24cd_cgraph" id="ascores_8cpp_a8a3f69f7d6deecd20b12011ecded24cd_cgraph">
+<area shape="rect" title="Ajoute un score, trie par nombre de coups croissant et garde les kNbMaxScores meilleurs." alt="" coords="5,5,109,31"/>
+<area shape="rect" href="scores_8cpp.html#a3cd6f6ff58348b440f7ec2f8325c972b" title=" " alt="" coords="157,5,265,31"/>
+<area shape="poly" title=" " alt="" coords="109,15,143,15,143,21,109,21"/>
+</map>
+</div>
+<div class="dynheader">
+Voici le graphe des appelants de cette fonction :</div>
+<div class="dyncontent">
+<div class="center"><img src="scores_8cpp_a8a3f69f7d6deecd20b12011ecded24cd_icgraph.png" border="0" usemap="#ascores_8cpp_a8a3f69f7d6deecd20b12011ecded24cd_icgraph" alt=""/></div>
+<map name="ascores_8cpp_a8a3f69f7d6deecd20b12011ecded24cd_icgraph" id="ascores_8cpp_a8a3f69f7d6deecd20b12011ecded24cd_icgraph">
+<area shape="rect" title="Ajoute un score, trie par nombre de coups croissant et garde les kNbMaxScores meilleurs." alt="" coords="557,55,661,80"/>
+<area shape="rect" href="menu_8cpp.html#a31878128fc0f58772f9691665fa4e49c" title=" " alt="" coords="380,55,509,80"/>
+<area shape="poly" title=" " alt="" coords="544,70,510,70,510,65,544,65"/>
+<area shape="rect" href="menu_8cpp.html#a993eb6808f1aad2a23a8da25276e2aef" title=" " alt="" coords="212,5,327,31"/>
+<area shape="poly" title=" " alt="" coords="385,53,315,33,316,28,387,48"/>
+<area shape="rect" href="menu_8cpp.html#aa9dba7c7ab23a78352690f1df0514368" title=" " alt="" coords="207,55,332,80"/>
+<area shape="poly" title=" " alt="" coords="366,70,332,70,332,65,366,65"/>
+<area shape="rect" href="menu_8cpp.html#a5586ac2d6009ffa967b40db713e44a75" title=" " alt="" coords="220,104,319,129"/>
+<area shape="poly" title=" " alt="" coords="387,86,316,106,315,101,385,81"/>
+<area shape="rect" href="menu_8cpp.html#aeb20a78f27f5e86fee264aab32ceaa15" title="Boucle principale : affiche le menu et lance l&#39;action choisie." alt="" coords="108,55,159,80"/>
+<area shape="poly" title=" " alt="" coords="222,38,160,61,158,56,220,33"/>
+<area shape="rect" href="main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title="Initialise le hasard et la console, puis lance le menu." alt="" coords="5,55,60,80"/>
+<area shape="poly" title=" " alt="" coords="94,70,60,70,60,65,94,65"/>
+<area shape="poly" title=" " alt="" coords="193,70,159,70,159,65,193,65"/>
+<area shape="poly" title=" " alt="" coords="220,102,158,79,160,74,222,97"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a0490ac0797b841ff30a29f9259702cb1" name="a0490ac0797b841ff30a29f9259702cb1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0490ac0797b841ff30a29f9259702cb1">&#9670;&#160;</a></span>chargerScores()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">vector&lt; <a class="el" href="structscore.html">score</a> &gt; chargerScores </td>
+          <td>(</td>
+          <td class="paramtype">const string &amp;&#160;</td>
+          <td class="paramname"><em>nomFichier</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Charge les scores depuis un fichier YAML. </p>
+<dl class="params"><dt>Paramètres</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">nomFichier</td><td>: le fichier de scores </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Renvoie</dt><dd>les scores lus (vecteur vide si le fichier n'existe pas) </dd></dl>
+<div class="dynheader">
+Voici le graphe d'appel pour cette fonction :</div>
+<div class="dyncontent">
+<div class="center"><img src="scores_8cpp_a0490ac0797b841ff30a29f9259702cb1_cgraph.png" border="0" usemap="#ascores_8cpp_a0490ac0797b841ff30a29f9259702cb1_cgraph" alt=""/></div>
+<map name="ascores_8cpp_a0490ac0797b841ff30a29f9259702cb1_cgraph" id="ascores_8cpp_a0490ac0797b841ff30a29f9259702cb1_cgraph">
+<area shape="rect" title="Charge les scores depuis un fichier YAML." alt="" coords="5,80,120,105"/>
+<area shape="rect" href="yaml_8cpp.html#a9a62bf4c581b360eec0c62a70a8d5f53" title="Teste si un texte est un nombre entier positif." alt="" coords="180,5,275,31"/>
+<area shape="poly" title=" " alt="" coords="88,78,167,40,180,34,182,39,169,44,90,82"/>
+<area shape="rect" href="yaml_8cpp.html#a132f399b87b483094510c1e0f988836d" title="Enleve les espaces au debut et a la fin d&#39;un texte." alt="" coords="189,55,266,80"/>
+<area shape="poly" title=" " alt="" coords="120,81,174,73,175,78,121,87"/>
+<area shape="rect" href="yaml_8cpp.html#aaa992fe972e94656e986a49ab4beb341" title="[IA] Enleve la marque UTF&#45;8 (BOM) au debut d&#39;une ligne" alt="" coords="168,104,287,129"/>
+<area shape="poly" title=" " alt="" coords="121,98,155,103,154,109,120,104"/>
+<area shape="rect" href="scores_8cpp.html#a3cd6f6ff58348b440f7ec2f8325c972b" title=" " alt="" coords="173,153,281,179"/>
+<area shape="poly" title=" " alt="" coords="92,103,169,138,185,145,183,150,167,143,90,108"/>
+</map>
+</div>
+<div class="dynheader">
+Voici le graphe des appelants de cette fonction :</div>
+<div class="dyncontent">
+<div class="center"><img src="scores_8cpp_a0490ac0797b841ff30a29f9259702cb1_icgraph.png" border="0" usemap="#ascores_8cpp_a0490ac0797b841ff30a29f9259702cb1_icgraph" alt=""/></div>
+<map name="ascores_8cpp_a0490ac0797b841ff30a29f9259702cb1_icgraph" id="ascores_8cpp_a0490ac0797b841ff30a29f9259702cb1_icgraph">
+<area shape="rect" title="Charge les scores depuis un fichier YAML." alt="" coords="557,129,672,155"/>
+<area shape="rect" href="menu_8cpp.html#a31878128fc0f58772f9691665fa4e49c" title=" " alt="" coords="380,80,509,105"/>
+<area shape="poly" title=" " alt="" coords="556,128,489,108,490,103,558,123"/>
+<area shape="rect" href="menu_8cpp.html#aeb20a78f27f5e86fee264aab32ceaa15" title="Boucle principale : affiche le menu et lance l&#39;action choisie." alt="" coords="108,80,159,105"/>
+<area shape="poly" title=" " alt="" coords="544,157,473,165,387,168,296,163,250,156,206,145,173,128,147,108,150,104,175,123,208,139,251,151,296,158,387,163,472,160,544,152"/>
+<area shape="rect" href="menu_8cpp.html#a993eb6808f1aad2a23a8da25276e2aef" title=" " alt="" coords="212,5,327,31"/>
+<area shape="poly" title=" " alt="" coords="403,77,331,44,304,33,306,28,333,40,405,72"/>
+<area shape="rect" href="menu_8cpp.html#aa9dba7c7ab23a78352690f1df0514368" title=" " alt="" coords="207,55,332,80"/>
+<area shape="poly" title=" " alt="" coords="366,84,332,79,333,74,366,79"/>
+<area shape="rect" href="menu_8cpp.html#a5586ac2d6009ffa967b40db713e44a75" title=" " alt="" coords="220,104,319,129"/>
+<area shape="poly" title=" " alt="" coords="367,106,319,113,319,107,366,101"/>
+<area shape="poly" title=" " alt="" coords="220,38,208,44,152,82,149,78,205,40,217,34"/>
+<area shape="rect" href="main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title="Initialise le hasard et la console, puis lance le menu." alt="" coords="5,80,60,105"/>
+<area shape="poly" title=" " alt="" coords="94,95,60,95,60,90,94,90"/>
+<area shape="poly" title=" " alt="" coords="194,84,159,91,158,85,193,79"/>
+<area shape="poly" title=" " alt="" coords="206,108,158,100,159,94,207,103"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a489e73da3a02d8d4fa0a08ddf805bbc3" name="a489e73da3a02d8d4fa0a08ddf805bbc3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a489e73da3a02d8d4fa0a08ddf805bbc3">&#9670;&#160;</a></span>sauvegarderScores()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool sauvegarderScores </td>
+          <td>(</td>
+          <td class="paramtype">const string &amp;&#160;</td>
+          <td class="paramname"><em>nomFichier</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const vector&lt; <a class="el" href="structscore.html">score</a> &gt; &amp;&#160;</td>
+          <td class="paramname"><em>listeScores</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Écrit le classement dans un fichier YAML. </p>
+<dl class="params"><dt>Paramètres</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">nomFichier</td><td>: le fichier à écrire </td></tr>
+    <tr><td class="paramname">listeScores</td><td>: le classement </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Renvoie</dt><dd>true si l'écriture a réussi </dd></dl>
+<div class="dynheader">
+Voici le graphe des appelants de cette fonction :</div>
+<div class="dyncontent">
+<div class="center"><img src="scores_8cpp_a489e73da3a02d8d4fa0a08ddf805bbc3_icgraph.png" border="0" usemap="#ascores_8cpp_a489e73da3a02d8d4fa0a08ddf805bbc3_icgraph" alt=""/></div>
+<map name="ascores_8cpp_a489e73da3a02d8d4fa0a08ddf805bbc3_icgraph" id="ascores_8cpp_a489e73da3a02d8d4fa0a08ddf805bbc3_icgraph">
+<area shape="rect" title="Écrit le classement dans un fichier YAML." alt="" coords="557,55,704,80"/>
+<area shape="rect" href="menu_8cpp.html#a31878128fc0f58772f9691665fa4e49c" title=" " alt="" coords="380,55,509,80"/>
+<area shape="poly" title=" " alt="" coords="543,70,510,70,510,65,543,65"/>
+<area shape="rect" href="menu_8cpp.html#a993eb6808f1aad2a23a8da25276e2aef" title=" " alt="" coords="212,5,327,31"/>
+<area shape="poly" title=" " alt="" coords="385,53,315,33,316,28,387,48"/>
+<area shape="rect" href="menu_8cpp.html#aa9dba7c7ab23a78352690f1df0514368" title=" " alt="" coords="207,55,332,80"/>
+<area shape="poly" title=" " alt="" coords="366,70,332,70,332,65,366,65"/>
+<area shape="rect" href="menu_8cpp.html#a5586ac2d6009ffa967b40db713e44a75" title=" " alt="" coords="220,104,319,129"/>
+<area shape="poly" title=" " alt="" coords="387,86,316,106,315,101,385,81"/>
+<area shape="rect" href="menu_8cpp.html#aeb20a78f27f5e86fee264aab32ceaa15" title="Boucle principale : affiche le menu et lance l&#39;action choisie." alt="" coords="108,55,159,80"/>
+<area shape="poly" title=" " alt="" coords="222,38,160,61,158,56,220,33"/>
+<area shape="rect" href="main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title="Initialise le hasard et la console, puis lance le menu." alt="" coords="5,55,60,80"/>
+<area shape="poly" title=" " alt="" coords="94,70,60,70,60,65,94,65"/>
+<area shape="poly" title=" " alt="" coords="193,70,159,70,159,65,193,65"/>
+<area shape="poly" title=" " alt="" coords="220,102,158,79,160,74,222,97"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a3cd6f6ff58348b440f7ec2f8325c972b" name="a3cd6f6ff58348b440f7ec2f8325c972b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3cd6f6ff58348b440f7ec2f8325c972b">&#9670;&#160;</a></span>trierEtLimiter()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void trierEtLimiter </td>
+          <td>(</td>
+          <td class="paramtype">vector&lt; <a class="el" href="structscore.html">score</a> &gt; &amp;&#160;</td>
+          <td class="paramname"><em>listeScores</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+Voici le graphe des appelants de cette fonction :</div>
+<div class="dyncontent">
+<div class="center"><img src="scores_8cpp_a3cd6f6ff58348b440f7ec2f8325c972b_icgraph.png" border="0" usemap="#ascores_8cpp_a3cd6f6ff58348b440f7ec2f8325c972b_icgraph" alt=""/></div>
+<map name="ascores_8cpp_a3cd6f6ff58348b440f7ec2f8325c972b_icgraph" id="ascores_8cpp_a3cd6f6ff58348b440f7ec2f8325c972b_icgraph">
+<area shape="rect" title=" " alt="" coords="617,105,725,131"/>
+<area shape="rect" href="scores_8cpp.html#a8a3f69f7d6deecd20b12011ecded24cd" title="Ajoute un score, trie par nombre de coups croissant et garde les kNbMaxScores meilleurs." alt="" coords="460,80,564,105"/>
+<area shape="poly" title=" " alt="" coords="603,110,564,104,565,98,604,105"/>
+<area shape="rect" href="scores_8cpp.html#a0490ac0797b841ff30a29f9259702cb1" title="Charge les scores depuis un fichier YAML." alt="" coords="455,129,569,155"/>
+<area shape="poly" title=" " alt="" coords="604,131,570,136,569,131,603,126"/>
+<area shape="rect" href="menu_8cpp.html#a31878128fc0f58772f9691665fa4e49c" title=" " alt="" coords="277,80,407,105"/>
+<area shape="poly" title=" " alt="" coords="446,95,407,95,407,90,446,90"/>
+<area shape="rect" href="menu_8cpp.html#a993eb6808f1aad2a23a8da25276e2aef" title=" " alt="" coords="109,5,224,31"/>
+<area shape="poly" title=" " alt="" coords="300,77,228,44,201,33,203,28,230,40,303,72"/>
+<area shape="rect" href="menu_8cpp.html#aa9dba7c7ab23a78352690f1df0514368" title=" " alt="" coords="104,55,229,80"/>
+<area shape="poly" title=" " alt="" coords="263,84,229,79,230,74,264,79"/>
+<area shape="rect" href="menu_8cpp.html#a5586ac2d6009ffa967b40db713e44a75" title=" " alt="" coords="117,104,216,129"/>
+<area shape="poly" title=" " alt="" coords="264,106,217,113,216,107,263,101"/>
+<area shape="rect" href="menu_8cpp.html#aeb20a78f27f5e86fee264aab32ceaa15" title="Boucle principale : affiche le menu et lance l&#39;action choisie." alt="" coords="5,80,56,105"/>
+<area shape="poly" title=" " alt="" coords="117,38,105,44,49,82,46,78,103,40,115,34"/>
+<area shape="poly" title=" " alt="" coords="91,84,57,91,56,85,90,79"/>
+<area shape="poly" title=" " alt="" coords="103,108,56,100,57,94,104,103"/>
+<area shape="poly" title=" " alt="" coords="454,128,386,108,388,103,455,123"/>
+<area shape="poly" title=" " alt="" coords="442,157,370,165,284,168,193,163,147,156,103,145,70,128,44,108,47,104,73,123,105,139,148,151,194,158,285,163,370,160,441,152"/>
+</map>
+</div>
+
+</div>
+</div>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Généré par&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+</small></address>
+</body>
+</html>

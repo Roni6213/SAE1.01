@@ -1,0 +1,9 @@
+<map id="afficherTop10" name="afficherTop10">
+<area shape="rect" id="Node000001" title="Affiche le classement." alt="" coords="5,55,115,80"/>
+<area shape="rect" id="Node000002" href="$affichage_8cpp.html#ae241cf89d39423f89bb8e65688e4c031" title="Change la couleur d&#39;ecriture." alt="" coords="163,5,233,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="95,52,149,33,150,38,97,57"/>
+<area shape="rect" id="Node000003" href="$constantes_8h.html#a1b010b9694f3acc35b02b0a667d99094" title=" " alt="" coords="165,55,231,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="115,65,151,65,151,70,115,70"/>
+<area shape="rect" id="Node000004" href="$constantes_8h.html#a63a18a31ab7815ab0d4eb5c133e5d1a5" title=" " alt="" coords="164,104,232,129"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="97,78,152,98,150,103,95,83"/>
+</map>

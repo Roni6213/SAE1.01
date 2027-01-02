@@ -1,0 +1,1266 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="fr">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Capture The Flag: Référence du fichier menu.cpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Capture The Flag
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Généré par Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Recherche');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Chargement...</div>
+<div class="SRStatus" id="Searching">Recherche...</div>
+<div class="SRStatus" id="NoMatches">Aucune correspondance</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#func-members">Fonctions</a>  </div>
+  <div class="headertitle"><div class="title">Référence du fichier menu.cpp</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Menu principal et saisies.  
+<a href="#details">Plus de détails...</a></p>
+<div class="textblock"><code>#include &lt;fstream&gt;</code><br />
+<code>#include &lt;iostream&gt;</code><br />
+<code>#include &lt;string&gt;</code><br />
+<code>#include &quot;<a class="el" href="affichage_8h_source.html">affichage.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="jeu_8h_source.html">jeu.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="labyrinthe_8h_source.html">labyrinthe.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="menu_8h_source.html">menu.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="partie_8h_source.html">partie.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="scores_8h_source.html">scores.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="yaml_8h_source.html">yaml.h</a>&quot;</code><br />
+</div><div class="textblock"><div class="dynheader">
+Graphe des dépendances par inclusion de menu.cpp:</div>
+<div class="dyncontent">
+<div class="center"><img src="menu_8cpp__incl.png" border="0" usemap="#amenu_8cpp" alt=""/></div>
+<map name="amenu_8cpp" id="amenu_8cpp">
+<area shape="rect" title="Menu principal et saisies." alt="" coords="376,5,463,31"/>
+<area shape="rect" title=" " alt="" coords="5,79,79,104"/>
+<area shape="poly" title=" " alt="" coords="376,29,93,81,92,76,375,24"/>
+<area shape="rect" title=" " alt="" coords="103,79,183,104"/>
+<area shape="poly" title=" " alt="" coords="376,33,198,79,196,74,375,28"/>
+<area shape="rect" title=" " alt="" coords="409,299,467,324"/>
+<area shape="poly" title=" " alt="" coords="377,32,329,51,305,64,284,81,262,103,247,125,242,148,249,176,260,198,275,218,314,252,357,277,397,294,395,299,354,281,311,256,272,222,256,201,243,178,237,148,242,123,258,100,280,77,302,60,327,46,375,27"/>
+<area shape="rect" href="affichage_8h.html" title="Affichage dans le terminal (VT100)" alt="" coords="433,79,528,104"/>
+<area shape="poly" title=" " alt="" coords="431,29,464,66,460,70,427,33"/>
+<area shape="rect" href="jeu_8h.html" title="Clavier, configuration et regles de deplacement." alt="" coords="652,79,707,104"/>
+<area shape="poly" title=" " alt="" coords="463,28,639,76,638,81,462,33"/>
+<area shape="rect" href="labyrinthe_8h.html" title="Generation et chargement des labyrinthes." alt="" coords="309,79,409,104"/>
+<area shape="poly" title=" " alt="" coords="411,33,380,70,376,66,407,29"/>
+<area shape="rect" href="menu_8h.html" title="Menu principal et saisies." alt="" coords="828,79,899,104"/>
+<area shape="poly" title=" " alt="" coords="463,22,615,43,815,76,814,81,614,48,463,27"/>
+<area shape="rect" href="partie_8h.html" title="Deroulement d&#39;une partie." alt="" coords="731,79,803,104"/>
+<area shape="poly" title=" " alt="" coords="464,25,718,76,717,81,463,30"/>
+<area shape="rect" href="scores_8h.html" title="Sauvegarde et chargement du classement Top 10 (YAML)" alt="" coords="552,79,628,104"/>
+<area shape="poly" title=" " alt="" coords="448,28,551,71,549,76,446,33"/>
+<area shape="rect" href="yaml_8h.html" title="Petites fonctions communes a la lecture des fichiers YAML." alt="" coords="258,152,325,177"/>
+<area shape="poly" title=" " alt="" coords="377,31,335,50,316,63,300,80,290,109,290,138,284,138,285,108,296,77,312,59,332,45,375,27"/>
+<area shape="poly" title=" " alt="" coords="474,106,459,127,447,153,440,188,437,224,438,285,433,285,431,224,434,187,442,151,454,124,469,103"/>
+<area shape="rect" title=" " alt="" coords="635,299,697,324"/>
+<area shape="poly" title=" " alt="" coords="492,103,613,249,648,287,644,290,609,252,488,106"/>
+<area shape="rect" href="type_8h.html" title="Types et structures de donnees du jeu." alt="" coords="609,152,672,177"/>
+<area shape="poly" title=" " alt="" coords="507,102,603,144,601,149,505,106"/>
+<area shape="poly" title=" " alt="" coords="626,180,467,293,464,288,623,175"/>
+<area shape="poly" title=" " alt="" coords="645,177,664,285,659,285,640,178"/>
+<area shape="rect" href="constantes_8h.html" title="Toutes les constantes du jeu Capture The Flag." alt="" coords="755,225,860,251"/>
+<area shape="poly" title=" " alt="" coords="668,175,769,217,767,222,666,180"/>
+<area shape="poly" title=" " alt="" coords="755,252,482,304,481,299,754,247"/>
+<area shape="poly" title=" " alt="" coords="786,253,702,295,700,290,783,248"/>
+<area shape="rect" title=" " alt="" coords="853,299,903,324"/>
+<area shape="poly" title=" " alt="" coords="821,249,859,287,855,291,817,253"/>
+<area shape="poly" title=" " alt="" coords="687,104,694,139,694,159,687,179,668,205,644,228,589,265,532,289,481,304,480,299,530,284,587,260,641,224,664,202,682,176,688,158,689,139,681,105"/>
+<area shape="poly" title=" " alt="" coords="675,106,656,141,651,139,671,103"/>
+<area shape="poly" title=" " alt="" coords="708,100,747,117,794,143,839,179,859,200,875,224,884,255,885,285,879,285,879,256,870,226,855,204,835,183,791,148,745,122,706,105"/>
+<area shape="poly" title=" " alt="" coords="366,103,432,285,427,287,361,105"/>
+<area shape="poly" title=" " alt="" coords="405,101,597,150,595,155,404,107"/>
+<area shape="poly" title=" " alt="" coords="787,102,823,129,861,166,875,187,884,209,885,231,875,252,848,271,806,286,712,306,710,301,804,281,846,266,871,249,879,230,879,210,871,189,857,169,820,133,784,106"/>
+<area shape="poly" title=" " alt="" coords="748,106,675,147,672,143,746,102"/>
+<area shape="poly" title=" " alt="" coords="584,106,456,288,452,285,580,103"/>
+<area shape="poly" title=" " alt="" coords="592,104,594,137,601,177,625,237,653,286,649,289,620,239,595,178,588,138,587,105"/>
+<area shape="poly" title=" " alt="" coords="601,103,627,139,622,142,596,106"/>
+<area shape="poly" title=" " alt="" coords="299,176,317,211,345,249,373,272,402,290,400,294,370,276,341,253,312,214,294,179"/>
+</map>
+</div>
+</div><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
+Fonctions</h2></td></tr>
+<tr class="memitem:a651f733b5fe64b9eb4c87efe5d35bc81" id="r_a651f733b5fe64b9eb4c87efe5d35bc81"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="menu_8cpp.html#a651f733b5fe64b9eb4c87efe5d35bc81">lireReponse</a> (const string &amp;question, string &amp;reponse)</td></tr>
+<tr class="separator:a651f733b5fe64b9eb4c87efe5d35bc81"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6d0943a47ccba84f86762105f0bbc1e4" id="r_a6d0943a47ccba84f86762105f0bbc1e4"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="menu_8cpp.html#a6d0943a47ccba84f86762105f0bbc1e4">lireNombre</a> (const string &amp;question, unsigned &amp;nombre)</td></tr>
+<tr class="separator:a6d0943a47ccba84f86762105f0bbc1e4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7b947e624ff5e2c82ed0405d4f2e8b87" id="r_a7b947e624ff5e2c82ed0405d4f2e8b87"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="menu_8cpp.html#a7b947e624ff5e2c82ed0405d4f2e8b87">lireNbJoueurs</a> (unsigned &amp;nbJoueurs)</td></tr>
+<tr class="separator:a7b947e624ff5e2c82ed0405d4f2e8b87"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab546fe5e5deb9e6db796fa5ea7a1dc36" id="r_ab546fe5e5deb9e6db796fa5ea7a1dc36"><td class="memItemLeft" align="right" valign="top">static string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="menu_8cpp.html#ab546fe5e5deb9e6db796fa5ea7a1dc36">trouverDossierProjet</a> ()</td></tr>
+<tr class="separator:ab546fe5e5deb9e6db796fa5ea7a1dc36"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a31878128fc0f58772f9691665fa4e49c" id="r_a31878128fc0f58772f9691665fa4e49c"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="menu_8cpp.html#a31878128fc0f58772f9691665fa4e49c">enregistrerScore</a> (unsigned nbCoups, const string &amp;niveau, const string &amp;dossier)</td></tr>
+<tr class="separator:a31878128fc0f58772f9691665fa4e49c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a993eb6808f1aad2a23a8da25276e2aef" id="r_a993eb6808f1aad2a23a8da25276e2aef"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="menu_8cpp.html#a993eb6808f1aad2a23a8da25276e2aef">jouerAleatoire</a> (const <a class="el" href="structparametres.html">parametres</a> &amp;params, const string &amp;dossier)</td></tr>
+<tr class="separator:a993eb6808f1aad2a23a8da25276e2aef"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5586ac2d6009ffa967b40db713e44a75" id="r_a5586ac2d6009ffa967b40db713e44a75"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="menu_8cpp.html#a5586ac2d6009ffa967b40db713e44a75">jouerFichier</a> (const <a class="el" href="structparametres.html">parametres</a> &amp;params, const string &amp;dossier)</td></tr>
+<tr class="separator:a5586ac2d6009ffa967b40db713e44a75"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa9dba7c7ab23a78352690f1df0514368" id="r_aa9dba7c7ab23a78352690f1df0514368"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="menu_8cpp.html#aa9dba7c7ab23a78352690f1df0514368">jouerCampagne</a> (const <a class="el" href="structparametres.html">parametres</a> &amp;params, const string &amp;dossier)</td></tr>
+<tr class="separator:aa9dba7c7ab23a78352690f1df0514368"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a43df76888ee2912d2257797d2f1c4493" id="r_a43df76888ee2912d2257797d2f1c4493"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="menu_8cpp.html#a43df76888ee2912d2257797d2f1c4493">choisirCouleur</a> (<a class="el" href="structparametres.html">parametres</a> &amp;params)</td></tr>
+<tr class="separator:a43df76888ee2912d2257797d2f1c4493"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aeb20a78f27f5e86fee264aab32ceaa15" id="r_aeb20a78f27f5e86fee264aab32ceaa15"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="menu_8cpp.html#aeb20a78f27f5e86fee264aab32ceaa15">ppal</a> ()</td></tr>
+<tr class="memdesc:aeb20a78f27f5e86fee264aab32ceaa15"><td class="mdescLeft">&#160;</td><td class="mdescRight">Boucle principale : affiche le menu et lance l'action choisie.  <br /></td></tr>
+<tr class="separator:aeb20a78f27f5e86fee264aab32ceaa15"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">Description détaillée</h2>
+<div class="textblock"><p>Menu principal et saisies. </p>
+<p>SOURCE : code ecrit par une IA (Claude, Anthropic). </p>
+</div><h2 class="groupheader">Documentation des fonctions</h2>
+<a id="a43df76888ee2912d2257797d2f1c4493" name="a43df76888ee2912d2257797d2f1c4493"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a43df76888ee2912d2257797d2f1c4493">&#9670;&#160;</a></span>choisirCouleur()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void choisirCouleur </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structparametres.html">parametres</a> &amp;&#160;</td>
+          <td class="paramname"><em>params</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+Voici le graphe d'appel pour cette fonction :</div>
+<div class="dyncontent">
+<div class="center"><img src="menu_8cpp_a43df76888ee2912d2257797d2f1c4493_cgraph.png" border="0" usemap="#amenu_8cpp_a43df76888ee2912d2257797d2f1c4493_cgraph" alt=""/></div>
+<map name="amenu_8cpp_a43df76888ee2912d2257797d2f1c4493_cgraph" id="amenu_8cpp_a43df76888ee2912d2257797d2f1c4493_cgraph">
+<area shape="rect" title=" " alt="" coords="5,55,120,80"/>
+<area shape="rect" href="affichage_8cpp.html#ae241cf89d39423f89bb8e65688e4c031" title="Change la couleur d&#39;ecriture." alt="" coords="180,5,251,31"/>
+<area shape="poly" title=" " alt="" coords="102,52,166,31,167,36,103,57"/>
+<area shape="rect" href="constantes_8h.html#a63a18a31ab7815ab0d4eb5c133e5d1a5" title=" " alt="" coords="181,55,249,80"/>
+<area shape="poly" title=" " alt="" coords="120,65,167,65,167,70,120,70"/>
+<area shape="rect" href="menu_8cpp.html#a6d0943a47ccba84f86762105f0bbc1e4" title=" " alt="" coords="168,104,263,129"/>
+<area shape="poly" title=" " alt="" coords="103,78,163,97,161,102,102,83"/>
+<area shape="rect" href="yaml_8cpp.html#a9a62bf4c581b360eec0c62a70a8d5f53" title="Teste si un texte est un nombre entier positif." alt="" coords="313,79,407,104"/>
+<area shape="poly" title=" " alt="" coords="262,106,298,99,299,105,263,111"/>
+<area shape="rect" href="menu_8cpp.html#a651f733b5fe64b9eb4c87efe5d35bc81" title=" " alt="" coords="311,128,409,153"/>
+<area shape="poly" title=" " alt="" coords="263,122,298,128,297,133,262,127"/>
+<area shape="rect" href="yaml_8cpp.html#a132f399b87b483094510c1e0f988836d" title="Enleve les espaces au debut et a la fin d&#39;un texte." alt="" coords="457,128,535,153"/>
+<area shape="poly" title=" " alt="" coords="409,138,443,138,443,143,409,143"/>
+</map>
+</div>
+<div class="dynheader">
+Voici le graphe des appelants de cette fonction :</div>
+<div class="dyncontent">
+<div class="center"><img src="menu_8cpp_a43df76888ee2912d2257797d2f1c4493_icgraph.png" border="0" usemap="#amenu_8cpp_a43df76888ee2912d2257797d2f1c4493_icgraph" alt=""/></div>
+<map name="amenu_8cpp_a43df76888ee2912d2257797d2f1c4493_icgraph" id="amenu_8cpp_a43df76888ee2912d2257797d2f1c4493_icgraph">
+<area shape="rect" title=" " alt="" coords="207,5,321,31"/>
+<area shape="rect" href="menu_8cpp.html#aeb20a78f27f5e86fee264aab32ceaa15" title="Boucle principale : affiche le menu et lance l&#39;action choisie." alt="" coords="108,5,159,31"/>
+<area shape="poly" title=" " alt="" coords="193,21,159,21,159,15,193,15"/>
+<area shape="rect" href="main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title="Initialise le hasard et la console, puis lance le menu." alt="" coords="5,5,60,31"/>
+<area shape="poly" title=" " alt="" coords="94,21,60,21,60,15,94,15"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a31878128fc0f58772f9691665fa4e49c" name="a31878128fc0f58772f9691665fa4e49c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a31878128fc0f58772f9691665fa4e49c">&#9670;&#160;</a></span>enregistrerScore()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void enregistrerScore </td>
+          <td>(</td>
+          <td class="paramtype">unsigned&#160;</td>
+          <td class="paramname"><em>nbCoups</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const string &amp;&#160;</td>
+          <td class="paramname"><em>niveau</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const string &amp;&#160;</td>
+          <td class="paramname"><em>dossier</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+Voici le graphe d'appel pour cette fonction :</div>
+<div class="dyncontent">
+<div class="center"><img src="menu_8cpp_a31878128fc0f58772f9691665fa4e49c_cgraph.png" border="0" usemap="#amenu_8cpp_a31878128fc0f58772f9691665fa4e49c_cgraph" alt=""/></div>
+<map name="amenu_8cpp_a31878128fc0f58772f9691665fa4e49c_cgraph" id="amenu_8cpp_a31878128fc0f58772f9691665fa4e49c_cgraph">
+<area shape="rect" title=" " alt="" coords="5,203,135,228"/>
+<area shape="rect" href="affichage_8cpp.html#a22652578a517e77aa4a632d02788137b" title="Affiche le classement." alt="" coords="201,80,311,105"/>
+<area shape="poly" title=" " alt="" coords="89,200,181,138,222,111,225,116,184,143,92,205"/>
+<area shape="rect" href="scores_8cpp.html#a8a3f69f7d6deecd20b12011ecded24cd" title="Ajoute un score, trie par nombre de coups croissant et garde les kNbMaxScores meilleurs." alt="" coords="204,153,308,179"/>
+<area shape="poly" title=" " alt="" coords="118,200,193,180,194,185,119,205"/>
+<area shape="rect" href="scores_8cpp.html#a0490ac0797b841ff30a29f9259702cb1" title="Charge les scores depuis un fichier YAML." alt="" coords="199,203,313,228"/>
+<area shape="poly" title=" " alt="" coords="135,213,185,213,185,218,135,218"/>
+<area shape="rect" href="menu_8cpp.html#a651f733b5fe64b9eb4c87efe5d35bc81" title=" " alt="" coords="207,252,305,277"/>
+<area shape="poly" title=" " alt="" coords="119,225,194,246,193,251,118,231"/>
+<area shape="rect" href="scores_8cpp.html#a489e73da3a02d8d4fa0a08ddf805bbc3" title="Écrit le classement dans un fichier YAML." alt="" coords="183,301,329,327"/>
+<area shape="poly" title=" " alt="" coords="89,226,131,255,184,286,201,294,199,299,181,291,128,260,86,230"/>
+<area shape="rect" href="affichage_8cpp.html#ae241cf89d39423f89bb8e65688e4c031" title="Change la couleur d&#39;ecriture." alt="" coords="401,5,472,31"/>
+<area shape="poly" title=" " alt="" coords="286,77,376,40,390,34,393,39,378,44,288,82"/>
+<area shape="rect" href="constantes_8h.html#a1b010b9694f3acc35b02b0a667d99094" title=" " alt="" coords="403,55,470,80"/>
+<area shape="poly" title=" " alt="" coords="310,82,389,71,390,76,311,88"/>
+<area shape="rect" href="constantes_8h.html#a63a18a31ab7815ab0d4eb5c133e5d1a5" title=" " alt="" coords="403,104,471,129"/>
+<area shape="poly" title=" " alt="" coords="311,97,390,108,389,113,310,103"/>
+<area shape="rect" href="scores_8cpp.html#a3cd6f6ff58348b440f7ec2f8325c972b" title=" " alt="" coords="383,153,491,179"/>
+<area shape="poly" title=" " alt="" coords="308,163,369,163,369,169,308,169"/>
+<area shape="poly" title=" " alt="" coords="302,200,375,180,376,185,304,205"/>
+<area shape="rect" href="yaml_8cpp.html#a9a62bf4c581b360eec0c62a70a8d5f53" title="Teste si un texte est un nombre entier positif." alt="" coords="389,203,484,228"/>
+<area shape="poly" title=" " alt="" coords="314,213,375,213,375,218,314,218"/>
+<area shape="rect" href="yaml_8cpp.html#a132f399b87b483094510c1e0f988836d" title="Enleve les espaces au debut et a la fin d&#39;un texte." alt="" coords="398,301,475,327"/>
+<area shape="poly" title=" " alt="" coords="307,226,331,237,346,250,356,262,365,274,379,287,389,293,386,297,376,291,361,278,351,265,342,253,328,242,305,230"/>
+<area shape="rect" href="yaml_8cpp.html#aaa992fe972e94656e986a49ab4beb341" title="[IA] Enleve la marque UTF&#45;8 (BOM) au debut d&#39;une ligne" alt="" coords="377,252,496,277"/>
+<area shape="poly" title=" " alt="" coords="304,225,376,246,375,251,302,231"/>
+<area shape="poly" title=" " alt="" coords="304,275,385,297,384,303,302,280"/>
+</map>
+</div>
+<div class="dynheader">
+Voici le graphe des appelants de cette fonction :</div>
+<div class="dyncontent">
+<div class="center"><img src="menu_8cpp_a31878128fc0f58772f9691665fa4e49c_icgraph.png" border="0" usemap="#amenu_8cpp_a31878128fc0f58772f9691665fa4e49c_icgraph" alt=""/></div>
+<map name="amenu_8cpp_a31878128fc0f58772f9691665fa4e49c_icgraph" id="amenu_8cpp_a31878128fc0f58772f9691665fa4e49c_icgraph">
+<area shape="rect" title=" " alt="" coords="380,55,509,80"/>
+<area shape="rect" href="menu_8cpp.html#a993eb6808f1aad2a23a8da25276e2aef" title=" " alt="" coords="212,5,327,31"/>
+<area shape="poly" title=" " alt="" coords="385,53,315,33,316,28,387,48"/>
+<area shape="rect" href="menu_8cpp.html#aa9dba7c7ab23a78352690f1df0514368" title=" " alt="" coords="207,55,332,80"/>
+<area shape="poly" title=" " alt="" coords="366,70,332,70,332,65,366,65"/>
+<area shape="rect" href="menu_8cpp.html#a5586ac2d6009ffa967b40db713e44a75" title=" " alt="" coords="220,104,319,129"/>
+<area shape="poly" title=" " alt="" coords="387,86,316,106,315,101,385,81"/>
+<area shape="rect" href="menu_8cpp.html#aeb20a78f27f5e86fee264aab32ceaa15" title="Boucle principale : affiche le menu et lance l&#39;action choisie." alt="" coords="108,55,159,80"/>
+<area shape="poly" title=" " alt="" coords="222,38,160,61,158,56,220,33"/>
+<area shape="rect" href="main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title="Initialise le hasard et la console, puis lance le menu." alt="" coords="5,55,60,80"/>
+<area shape="poly" title=" " alt="" coords="94,70,60,70,60,65,94,65"/>
+<area shape="poly" title=" " alt="" coords="193,70,159,70,159,65,193,65"/>
+<area shape="poly" title=" " alt="" coords="220,102,158,79,160,74,222,97"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a993eb6808f1aad2a23a8da25276e2aef" name="a993eb6808f1aad2a23a8da25276e2aef"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a993eb6808f1aad2a23a8da25276e2aef">&#9670;&#160;</a></span>jouerAleatoire()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void jouerAleatoire </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structparametres.html">parametres</a> &amp;&#160;</td>
+          <td class="paramname"><em>params</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const string &amp;&#160;</td>
+          <td class="paramname"><em>dossier</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+Voici le graphe d'appel pour cette fonction :</div>
+<div class="dyncontent">
+<div class="center"><img src="menu_8cpp_a993eb6808f1aad2a23a8da25276e2aef_cgraph.png" border="0" usemap="#amenu_8cpp_a993eb6808f1aad2a23a8da25276e2aef_cgraph" alt=""/></div>
+<map name="amenu_8cpp_a993eb6808f1aad2a23a8da25276e2aef_cgraph" id="amenu_8cpp_a993eb6808f1aad2a23a8da25276e2aef_cgraph">
+<area shape="rect" title=" " alt="" coords="5,255,120,280"/>
+<area shape="rect" href="menu_8cpp.html#a31878128fc0f58772f9691665fa4e49c" title=" " alt="" coords="361,129,490,155"/>
+<area shape="poly" title=" " alt="" coords="76,252,115,220,167,189,212,172,259,160,346,145,347,151,260,165,213,178,169,194,118,224,79,256"/>
+<area shape="rect" href="labyrinthe_8cpp.html#a23cf0ab2a67f308a017047c5da3566e6" title="Genere un labyrinthe aleatoire avec gardes, bonus et teleporteurs." alt="" coords="168,480,309,505"/>
+<area shape="poly" title=" " alt="" coords="76,278,221,467,217,470,72,282"/>
+<area shape="rect" href="partie_8cpp.html#aadb333617ca8e7d952f58e9e5ae1ccdc" title="Joue une carte jusqu&#39;a la victoire ou l&#39;abandon, a tour de role." alt="" coords="193,928,285,953"/>
+<area shape="poly" title=" " alt="" coords="70,280,233,914,228,915,65,281"/>
+<area shape="rect" href="menu_8cpp.html#a7b947e624ff5e2c82ed0405d4f2e8b87" title=" " alt="" coords="184,204,293,229"/>
+<area shape="poly" title=" " alt="" coords="107,252,179,231,181,236,108,257"/>
+<area shape="rect" href="menu_8cpp.html#a6d0943a47ccba84f86762105f0bbc1e4" title=" " alt="" coords="378,204,473,229"/>
+<area shape="poly" title=" " alt="" coords="120,260,309,238,364,228,365,233,310,243,121,265"/>
+<area shape="rect" href="affichage_8cpp.html#a22652578a517e77aa4a632d02788137b" title="Affiche le classement." alt="" coords="560,305,669,331"/>
+<area shape="poly" title=" " alt="" coords="448,153,495,189,551,244,596,293,592,297,547,248,492,193,444,157"/>
+<area shape="rect" href="scores_8cpp.html#a8a3f69f7d6deecd20b12011ecded24cd" title="Ajoute un score, trie par nombre de coups croissant et garde les kNbMaxScores meilleurs." alt="" coords="563,5,667,31"/>
+<area shape="poly" title=" " alt="" coords="436,127,479,85,508,61,540,40,552,34,555,38,543,44,512,65,483,89,440,131"/>
+<area shape="rect" href="scores_8cpp.html#a0490ac0797b841ff30a29f9259702cb1" title="Charge les scores depuis un fichier YAML." alt="" coords="557,104,672,129"/>
+<area shape="poly" title=" " alt="" coords="490,131,543,124,544,129,491,136"/>
+<area shape="rect" href="menu_8cpp.html#a651f733b5fe64b9eb4c87efe5d35bc81" title=" " alt="" coords="565,153,664,179"/>
+<area shape="poly" title=" " alt="" coords="491,148,552,155,552,161,490,153"/>
+<area shape="rect" href="scores_8cpp.html#a489e73da3a02d8d4fa0a08ddf805bbc3" title="Écrit le classement dans un fichier YAML." alt="" coords="541,55,688,80"/>
+<area shape="poly" title=" " alt="" coords="453,127,540,89,559,82,561,87,542,94,455,132"/>
+<area shape="rect" href="affichage_8cpp.html#ae241cf89d39423f89bb8e65688e4c031" title="Change la couleur d&#39;ecriture." alt="" coords="760,280,831,305"/>
+<area shape="poly" title=" " alt="" coords="669,308,746,297,747,302,670,313"/>
+<area shape="rect" href="constantes_8h.html#a1b010b9694f3acc35b02b0a667d99094" title=" " alt="" coords="762,355,829,380"/>
+<area shape="poly" title=" " alt="" coords="663,328,749,352,748,357,661,333"/>
+<area shape="rect" href="constantes_8h.html#a63a18a31ab7815ab0d4eb5c133e5d1a5" title=" " alt="" coords="761,455,829,480"/>
+<area shape="poly" title=" " alt="" coords="665,328,690,341,733,385,778,442,774,445,729,389,686,345,662,333"/>
+<area shape="rect" href="scores_8cpp.html#a3cd6f6ff58348b440f7ec2f8325c972b" title=" " alt="" coords="741,31,849,56"/>
+<area shape="poly" title=" " alt="" coords="667,23,728,31,727,37,667,28"/>
+<area shape="poly" title=" " alt="" coords="653,102,687,89,754,59,756,64,689,94,655,106"/>
+<area shape="rect" href="yaml_8cpp.html#a9a62bf4c581b360eec0c62a70a8d5f53" title="Teste si un texte est un nombre entier positif." alt="" coords="748,204,843,229"/>
+<area shape="poly" title=" " alt="" coords="666,127,689,138,705,151,714,163,724,175,738,188,750,195,747,200,734,192,720,179,710,166,701,155,687,143,664,132"/>
+<area shape="rect" href="yaml_8cpp.html#a132f399b87b483094510c1e0f988836d" title="Enleve les espaces au debut et a la fin d&#39;un texte." alt="" coords="757,153,834,179"/>
+<area shape="poly" title=" " alt="" coords="663,127,744,149,743,155,661,132"/>
+<area shape="rect" href="yaml_8cpp.html#aaa992fe972e94656e986a49ab4beb341" title="[IA] Enleve la marque UTF&#45;8 (BOM) au debut d&#39;une ligne" alt="" coords="736,104,855,129"/>
+<area shape="poly" title=" " alt="" coords="672,114,722,114,722,119,672,119"/>
+<area shape="poly" title=" " alt="" coords="664,163,743,163,743,169,664,169"/>
+<area shape="rect" href="labyrinthe_8cpp.html#ab00ba3ab5963dffefb6c4a60cc6167b0" title=" " alt="" coords="360,752,491,777"/>
+<area shape="poly" title=" " alt="" coords="245,505,256,549,277,612,311,679,333,711,359,739,364,743,361,747,356,743,329,714,307,682,272,614,251,551,240,506"/>
+<area shape="rect" href="labyrinthe_8cpp.html#a8f8d3f7a88313a1d996deaa4df863cf8" title=" " alt="" coords="372,455,479,480"/>
+<area shape="poly" title=" " alt="" coords="309,480,358,474,358,479,310,486"/>
+<area shape="rect" href="labyrinthe_8cpp.html#a10e21cd2a6504beb31c251b1f5df1726" title=" " alt="" coords="390,404,461,429"/>
+<area shape="poly" title=" " alt="" coords="269,477,356,441,378,432,380,437,358,446,271,482"/>
+<area shape="rect" href="labyrinthe_8cpp.html#aa8f191488f0f1d8208bced2d06b76eac" title=" " alt="" coords="357,703,493,728"/>
+<area shape="poly" title=" " alt="" coords="247,504,260,541,283,590,316,643,336,668,359,689,365,694,362,698,356,693,333,671,312,646,279,593,255,543,242,506"/>
+<area shape="rect" href="labyrinthe_8cpp.html#a9b69f5c4bbf0d31599ac6ce989540826" title=" " alt="" coords="358,504,493,529"/>
+<area shape="poly" title=" " alt="" coords="310,499,345,504,344,509,309,504"/>
+<area shape="rect" href="chemin_8cpp.html#af368f01ed581fe305c4167ba02e0cd50" title="Calcule la distance a pied de chaque case (parcours en largeur)" alt="" coords="546,752,683,777"/>
+<area shape="poly" title=" " alt="" coords="491,762,532,762,532,767,491,767"/>
+<area shape="rect" href="chemin_8cpp.html#ae9e0c0cc387c9c2e2037b56a45ec0435" title="Teste si une case est dans la grille et n&#39;est ni un mur ni une porte." alt="" coords="758,979,833,1004"/>
+<area shape="poly" title=" " alt="" coords="628,776,778,966,774,970,624,779"/>
+<area shape="poly" title=" " alt="" coords="394,405,388,396,391,386,404,380,425,377,451,381,462,390,458,394,449,386,425,383,406,385,395,389,393,395,399,402"/>
+<area shape="rect" href="labyrinthe_8cpp.html#a869aab2d2b73528abe6dd4e9b53c0c32" title="Teste si une case peut etre creusee (interieur de la grille et encore un mur)" alt="" coords="573,355,656,380"/>
+<area shape="poly" title=" " alt="" coords="460,405,559,379,561,384,462,410"/>
+<area shape="rect" href="labyrinthe_8cpp.html#ad0164c6aa8a06e94637cdc9f6166e933" title=" " alt="" coords="573,404,657,429"/>
+<area shape="poly" title=" " alt="" coords="461,414,559,414,559,419,461,419"/>
+<area shape="poly" title=" " alt="" coords="475,725,552,746,551,751,474,731"/>
+<area shape="rect" href="affichage_8cpp.html#a8e77c0b960136ca85c198f178d0e9d38" title="Affiche le bilan d&#39;une partie gagnee." alt="" coords="362,1004,489,1029"/>
+<area shape="poly" title=" " alt="" coords="272,951,381,996,379,1001,270,956"/>
+<area shape="rect" href="affichage_8cpp.html#a77590881c160e52a46e7fc838793e58f" title="Affiche le tour, le jour ou la nuit, les compteurs et les touches." alt="" coords="375,903,476,928"/>
+<area shape="poly" title=" " alt="" coords="285,932,360,921,361,927,285,937"/>
+<area shape="rect" href="jeu_8cpp.html#ad73d48f98a92e2a0459c8fc82031e8d0" title="Dit s&#39;il fait nuit." alt="" coords="580,929,649,955"/>
+<area shape="poly" title=" " alt="" coords="285,938,566,939,566,944,285,943"/>
+<area shape="rect" href="affichage_8cpp.html#a9d7e8af417b6d543da691e9c0e2f6f9f" title="Efface le terminal." alt="" coords="376,1053,475,1079"/>
+<area shape="poly" title=" " alt="" coords="254,952,298,994,327,1018,359,1040,370,1046,368,1050,356,1044,324,1023,294,998,250,956"/>
+<area shape="rect" href="partie_8cpp.html#a1182cc34634ddc26f3f49e657376097a" title=" " alt="" coords="377,1152,473,1177"/>
+<area shape="poly" title=" " alt="" coords="247,953,260,989,283,1039,316,1092,336,1117,359,1139,367,1144,363,1148,356,1143,332,1121,312,1095,279,1041,255,991,242,954"/>
+<area shape="rect" href="chemin_8cpp.html#ad6e46ae7ed6d80b3472ec2365e99ebf8" title="Deplace chaque garde : vers un joueur qu&#39;il voit, sinon au hasard." alt="" coords="363,1103,487,1128"/>
+<area shape="poly" title=" " alt="" coords="249,952,290,1017,322,1056,359,1089,367,1094,364,1099,356,1093,318,1059,286,1020,244,955"/>
+<area shape="rect" href="jeu_8cpp.html#a92d651087e88823543c2ea8644c48d3e" title="Teste si deux positions sont identiques." alt="" coords="737,803,853,828"/>
+<area shape="poly" title=" " alt="" coords="264,926,307,907,357,889,455,864,555,844,723,820,724,825,556,849,456,869,358,894,309,912,267,930"/>
+<area shape="rect" href="jeu_8cpp.html#af3facad10e05defa48d45b46eb9ebe7e" title="Lit une touche sans attendre la touche Entree." alt="" coords="396,1201,455,1227"/>
+<area shape="poly" title=" " alt="" coords="245,953,256,997,277,1060,311,1129,333,1160,359,1188,384,1202,381,1207,356,1192,329,1164,306,1131,272,1062,251,999,240,954"/>
+<area shape="rect" href="jeu_8cpp.html#a1765401f4aec72dca3d2d51dab0c1ad6" title="Deplace un joueur d&#39;une case et applique l&#39;effet de la case." alt="" coords="377,653,473,679"/>
+<area shape="poly" title=" " alt="" coords="240,927,251,883,273,819,307,750,329,718,356,689,364,683,367,687,359,693,333,721,311,753,278,821,256,884,245,928"/>
+<area shape="rect" href="affichage_8cpp.html#a17c4b9ffc324f9512c57f587803604c8" title="Affiche la grille, les joueurs et les gardes." alt="" coords="363,555,487,580"/>
+<area shape="poly" title=" " alt="" coords="241,927,278,806,312,723,355,641,376,612,398,588,402,592,380,616,360,643,317,725,283,808,246,929"/>
+<area shape="rect" href="jeu_8cpp.html#aee96725284f8ab6cfa0ed737c4af3bcf" title="Applique la penalite si un garde est sur le joueur." alt="" coords="366,801,485,827"/>
+<area shape="poly" title=" " alt="" coords="252,926,297,887,356,844,380,831,382,835,359,848,300,891,255,930"/>
+<area shape="poly" title=" " alt="" coords="477,920,567,933,566,938,476,925"/>
+<area shape="rect" href="chemin_8cpp.html#a4e0cb104f616603391bf53a488a73abe" title=" " alt="" coords="561,979,669,1004"/>
+<area shape="poly" title=" " alt="" coords="470,1100,492,1089,507,1078,516,1066,540,1040,580,1010,583,1014,543,1044,520,1070,510,1081,495,1094,472,1105"/>
+<area shape="rect" href="chemin_8cpp.html#aefe35f0ba2402f226ee5d9b9bae6be84" title=" " alt="" coords="578,1053,651,1079"/>
+<area shape="poly" title=" " alt="" coords="474,1100,564,1076,565,1081,475,1105"/>
+<area shape="rect" href="chemin_8cpp.html#a74cc0fec2fb15f0e981569fa403a3231" title="Teste si un garde voit un joueur : meme ligne ou colonne, assez pres, sans obstacle." alt="" coords="571,1103,659,1128"/>
+<area shape="poly" title=" " alt="" coords="488,1113,557,1113,557,1118,488,1118"/>
+<area shape="poly" title=" " alt="" coords="669,989,744,989,744,994,669,994"/>
+<area shape="poly" title=" " alt="" coords="667,976,686,965,718,936,744,902,781,839,785,842,749,905,722,940,690,969,669,981"/>
+<area shape="poly" title=" " alt="" coords="658,1102,687,1089,735,1052,773,1013,776,1017,739,1056,689,1094,660,1107"/>
+<area shape="rect" href="jeu_8cpp.html#a209d31bbbc1a88ed7783d0357b7e588b" title=" " alt="" coords="549,1201,680,1227"/>
+<area shape="poly" title=" " alt="" coords="455,1211,536,1211,536,1217,455,1217"/>
+<area shape="rect" href="jeu_8cpp.html#a7a2a05e3501ba6c6d36703c743233b2c" title=" " alt="" coords="742,1201,849,1227"/>
+<area shape="poly" title=" " alt="" coords="680,1211,728,1211,728,1217,680,1217"/>
+<area shape="rect" href="jeu_8cpp.html#ab2a1ae00b817afc9546e2d9047e645c5" title=" " alt="" coords="563,703,667,728"/>
+<area shape="poly" title=" " alt="" coords="474,676,553,697,551,702,473,681"/>
+<area shape="rect" href="jeu_8cpp.html#add4c592c0ab4e05fd2facf0874ce2fa9" title=" " alt="" coords="543,653,686,679"/>
+<area shape="poly" title=" " alt="" coords="474,663,530,663,530,669,474,669"/>
+<area shape="poly" title=" " alt="" coords="665,676,689,689,718,712,743,739,781,790,777,793,739,743,714,716,687,694,662,681"/>
+<area shape="poly" title=" " alt="" coords="476,552,491,540,510,509,517,477,515,445,509,413,505,382,505,350,515,320,540,292,563,277,589,267,616,261,645,259,699,264,747,274,746,279,699,269,644,264,617,266,590,272,566,281,543,296,520,323,510,351,510,381,515,412,520,444,522,477,515,511,495,544,479,557"/>
+<area shape="poly" title=" " alt="" coords="467,552,492,540,506,528,514,515,524,503,540,492,593,473,649,463,702,460,747,461,747,466,702,465,650,468,595,478,543,496,528,507,519,518,510,531,495,544,470,557"/>
+<area shape="rect" href="affichage_8cpp.html#acc8f84c6be698cbdfed3765fdd0a0e6f" title=" " alt="" coords="542,505,687,531"/>
+<area shape="poly" title=" " alt="" coords="474,552,551,532,552,537,475,557"/>
+<area shape="rect" href="affichage_8cpp.html#a168328f09182eb90748d993547bd8afb" title=" " alt="" coords="571,604,658,629"/>
+<area shape="poly" title=" " alt="" coords="475,577,559,600,558,605,474,583"/>
+<area shape="rect" href="affichage_8cpp.html#a6b44b1b4f0f9bd944afd7c68da627508" title=" " alt="" coords="553,555,676,580"/>
+<area shape="poly" title=" " alt="" coords="488,565,539,565,539,570,488,570"/>
+<area shape="poly" title=" " alt="" coords="629,503,767,387,770,391,633,507"/>
+<area shape="poly" title=" " alt="" coords="660,503,747,478,749,483,662,508"/>
+<area shape="rect" href="constantes_8h.html#a587a099b5228e39c74a525cb4ac5d786" title=" " alt="" coords="765,505,825,531"/>
+<area shape="poly" title=" " alt="" coords="687,515,751,515,751,521,687,521"/>
+<area shape="rect" href="constantes_8h.html#aed31d4db92c112edda1291acad69dd00" title=" " alt="" coords="764,555,827,580"/>
+<area shape="poly" title=" " alt="" coords="663,528,752,553,750,558,661,533"/>
+<area shape="poly" title=" " alt="" coords="670,578,690,591,711,613,730,638,759,693,779,746,791,788,786,790,774,747,754,695,725,641,707,617,686,595,667,582"/>
+<area shape="poly" title=" " alt="" coords="485,812,724,812,724,818,485,817"/>
+<area shape="poly" title=" " alt="" coords="294,214,364,214,364,219,294,219"/>
+<area shape="poly" title=" " alt="" coords="473,214,734,214,734,219,473,219"/>
+<area shape="poly" title=" " alt="" coords="472,202,553,180,554,185,474,207"/>
+</map>
+</div>
+<div class="dynheader">
+Voici le graphe des appelants de cette fonction :</div>
+<div class="dyncontent">
+<div class="center"><img src="menu_8cpp_a993eb6808f1aad2a23a8da25276e2aef_icgraph.png" border="0" usemap="#amenu_8cpp_a993eb6808f1aad2a23a8da25276e2aef_icgraph" alt=""/></div>
+<map name="amenu_8cpp_a993eb6808f1aad2a23a8da25276e2aef_icgraph" id="amenu_8cpp_a993eb6808f1aad2a23a8da25276e2aef_icgraph">
+<area shape="rect" title=" " alt="" coords="207,5,321,31"/>
+<area shape="rect" href="menu_8cpp.html#aeb20a78f27f5e86fee264aab32ceaa15" title="Boucle principale : affiche le menu et lance l&#39;action choisie." alt="" coords="108,5,159,31"/>
+<area shape="poly" title=" " alt="" coords="193,21,159,21,159,15,193,15"/>
+<area shape="rect" href="main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title="Initialise le hasard et la console, puis lance le menu." alt="" coords="5,5,60,31"/>
+<area shape="poly" title=" " alt="" coords="94,21,60,21,60,15,94,15"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="aa9dba7c7ab23a78352690f1df0514368" name="aa9dba7c7ab23a78352690f1df0514368"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa9dba7c7ab23a78352690f1df0514368">&#9670;&#160;</a></span>jouerCampagne()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void jouerCampagne </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structparametres.html">parametres</a> &amp;&#160;</td>
+          <td class="paramname"><em>params</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const string &amp;&#160;</td>
+          <td class="paramname"><em>dossier</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+Voici le graphe d'appel pour cette fonction :</div>
+<div class="dyncontent">
+<div class="center"><img src="menu_8cpp_aa9dba7c7ab23a78352690f1df0514368_cgraph.png" border="0" usemap="#amenu_8cpp_aa9dba7c7ab23a78352690f1df0514368_cgraph" alt=""/></div>
+<map name="amenu_8cpp_aa9dba7c7ab23a78352690f1df0514368_cgraph" id="amenu_8cpp_aa9dba7c7ab23a78352690f1df0514368_cgraph">
+<area shape="rect" title=" " alt="" coords="5,1121,131,1147"/>
+<area shape="rect" href="menu_8cpp.html#a31878128fc0f58772f9691665fa4e49c" title=" " alt="" coords="179,1221,308,1247"/>
+<area shape="poly" title=" " alt="" coords="93,1145,209,1212,207,1217,90,1149"/>
+<area shape="rect" href="menu_8cpp.html#a651f733b5fe64b9eb4c87efe5d35bc81" title=" " alt="" coords="384,1159,483,1184"/>
+<area shape="poly" title=" " alt="" coords="131,1138,370,1162,370,1168,131,1143"/>
+<area shape="rect" href="labyrinthe_8cpp.html#a7976c63df2d8de8e1c4369961190877d" title="Charge un niveau depuis un fichier YAML." alt="" coords="190,1072,297,1097"/>
+<area shape="poly" title=" " alt="" coords="113,1119,183,1099,185,1104,115,1124"/>
+<area shape="rect" href="partie_8cpp.html#aadb333617ca8e7d952f58e9e5ae1ccdc" title="Joue une carte jusqu&#39;a la victoire ou l&#39;abandon, a tour de role." alt="" coords="197,281,289,307"/>
+<area shape="poly" title=" " alt="" coords="69,1121,234,320,239,321,75,1122"/>
+<area shape="rect" href="affichage_8cpp.html#a22652578a517e77aa4a632d02788137b" title="Affiche le classement." alt="" coords="379,961,488,987"/>
+<area shape="poly" title=" " alt="" coords="249,1220,306,1108,317,1075,323,1048,333,1022,354,996,365,988,368,993,358,1000,337,1025,328,1049,322,1077,310,1110,254,1223"/>
+<area shape="rect" href="scores_8cpp.html#a8a3f69f7d6deecd20b12011ecded24cd" title="Ajoute un score, trie par nombre de coups croissant et garde les kNbMaxScores meilleurs." alt="" coords="381,1356,485,1381"/>
+<area shape="poly" title=" " alt="" coords="256,1245,297,1293,326,1319,357,1342,370,1349,367,1354,355,1347,322,1323,293,1296,252,1249"/>
+<area shape="rect" href="scores_8cpp.html#a0490ac0797b841ff30a29f9259702cb1" title="Charge les scores depuis un fichier YAML." alt="" coords="376,1307,491,1332"/>
+<area shape="poly" title=" " alt="" coords="266,1244,308,1268,357,1293,374,1300,372,1305,355,1298,305,1273,264,1249"/>
+<area shape="poly" title=" " alt="" coords="280,1219,355,1193,377,1186,379,1191,357,1198,282,1224"/>
+<area shape="rect" href="scores_8cpp.html#a489e73da3a02d8d4fa0a08ddf805bbc3" title="Écrit le classement dans un fichier YAML." alt="" coords="360,1257,507,1283"/>
+<area shape="poly" title=" " alt="" coords="309,1244,353,1252,352,1257,308,1249"/>
+<area shape="rect" href="affichage_8cpp.html#ae241cf89d39423f89bb8e65688e4c031" title="Change la couleur d&#39;ecriture." alt="" coords="613,957,683,983"/>
+<area shape="poly" title=" " alt="" coords="488,970,599,968,599,974,488,976"/>
+<area shape="rect" href="constantes_8h.html#a1b010b9694f3acc35b02b0a667d99094" title=" " alt="" coords="810,1044,877,1069"/>
+<area shape="poly" title=" " alt="" coords="487,984,559,1001,797,1046,796,1051,558,1006,486,989"/>
+<area shape="rect" href="constantes_8h.html#a63a18a31ab7815ab0d4eb5c133e5d1a5" title=" " alt="" coords="809,980,877,1005"/>
+<area shape="poly" title=" " alt="" coords="489,982,559,991,648,994,737,991,795,991,795,996,737,997,648,999,558,997,488,987"/>
+<area shape="rect" href="scores_8cpp.html#a3cd6f6ff58348b440f7ec2f8325c972b" title=" " alt="" coords="594,1356,702,1381"/>
+<area shape="poly" title=" " alt="" coords="485,1366,580,1366,580,1371,485,1371"/>
+<area shape="poly" title=" " alt="" coords="490,1329,581,1351,580,1356,489,1335"/>
+<area shape="rect" href="yaml_8cpp.html#a9a62bf4c581b360eec0c62a70a8d5f53" title="Teste si un texte est un nombre entier positif." alt="" coords="601,1257,695,1283"/>
+<area shape="poly" title=" " alt="" coords="489,1304,587,1281,588,1286,490,1309"/>
+<area shape="rect" href="yaml_8cpp.html#a132f399b87b483094510c1e0f988836d" title="Enleve les espaces au debut et a la fin d&#39;un texte." alt="" coords="609,1208,687,1233"/>
+<area shape="poly" title=" " alt="" coords="486,1304,509,1293,524,1281,532,1269,542,1256,557,1244,595,1228,597,1233,560,1248,546,1260,537,1272,527,1285,512,1298,488,1309"/>
+<area shape="rect" href="yaml_8cpp.html#aaa992fe972e94656e986a49ab4beb341" title="[IA] Enleve la marque UTF&#45;8 (BOM) au debut d&#39;une ligne" alt="" coords="589,1307,707,1332"/>
+<area shape="poly" title=" " alt="" coords="491,1317,575,1317,575,1322,491,1322"/>
+<area shape="poly" title=" " alt="" coords="483,1180,597,1206,596,1212,482,1185"/>
+<area shape="rect" href="labyrinthe_8cpp.html#aae43378629f35194f489b13c8584dd9e" title=" " alt="" coords="356,1109,511,1135"/>
+<area shape="poly" title=" " alt="" coords="297,1092,356,1104,355,1109,296,1098"/>
+<area shape="rect" href="labyrinthe_8cpp.html#a922a78ede70e06aa143ac0f7eb48253e" title=" " alt="" coords="361,707,505,732"/>
+<area shape="poly" title=" " alt="" coords="246,1071,285,964,316,890,354,817,381,776,409,741,413,744,386,779,358,819,321,892,290,966,251,1073"/>
+<area shape="rect" href="labyrinthe_8cpp.html#a903a58f19438bd9b2b76999af9b550d8" title=" " alt="" coords="390,1208,477,1233"/>
+<area shape="poly" title=" " alt="" coords="256,1096,297,1143,326,1170,357,1193,378,1203,376,1208,355,1198,322,1174,293,1147,252,1099"/>
+<area shape="rect" href="labyrinthe_8cpp.html#ad4433cbd7daf82fc9f3f521d1af93ec5" title=" " alt="" coords="394,1060,473,1085"/>
+<area shape="poly" title=" " alt="" coords="297,1079,380,1073,381,1079,297,1084"/>
+<area shape="rect" href="jeu_8cpp.html#a92d651087e88823543c2ea8644c48d3e" title="Teste si deux positions sont identiques." alt="" coords="785,432,901,457"/>
+<area shape="poly" title=" " alt="" coords="243,1072,250,964,268,796,283,709,301,628,325,562,339,536,354,517,385,498,428,482,481,470,540,460,664,448,772,443,772,449,665,454,541,466,482,475,429,487,387,503,358,521,343,539,330,564,307,629,288,710,273,797,255,965,248,1072"/>
+<area shape="rect" href="chemin_8cpp.html#af368f01ed581fe305c4167ba02e0cd50" title="Calcule la distance a pied de chaque case (parcours en largeur)" alt="" coords="579,656,717,681"/>
+<area shape="poly" title=" " alt="" coords="488,704,580,682,581,687,489,709"/>
+<area shape="rect" href="chemin_8cpp.html#ae9e0c0cc387c9c2e2037b56a45ec0435" title="Teste si une case est dans la grille et n&#39;est ni un mur ni une porte." alt="" coords="806,632,881,657"/>
+<area shape="poly" title=" " alt="" coords="505,717,615,711,677,703,737,690,773,677,807,662,809,666,775,682,738,695,678,708,616,716,506,723"/>
+<area shape="poly" title=" " alt="" coords="716,658,792,648,792,654,717,663"/>
+<area shape="poly" title=" " alt="" coords="478,1228,587,1253,586,1259,476,1233"/>
+<area shape="poly" title=" " alt="" coords="477,1218,596,1218,596,1223,477,1223"/>
+<area shape="poly" title=" " alt="" coords="478,1228,512,1244,527,1257,537,1269,546,1282,560,1293,577,1301,574,1306,557,1298,542,1285,532,1273,523,1260,509,1248,476,1233"/>
+<area shape="poly" title=" " alt="" coords="474,1076,494,1083,512,1095,524,1107,531,1120,537,1146,543,1170,550,1182,560,1193,578,1204,597,1211,595,1216,575,1209,557,1197,545,1185,538,1172,532,1147,526,1122,520,1110,509,1099,492,1088,472,1081"/>
+<area shape="rect" href="yaml_8cpp.html#aed07c97d6c875cb4ae57167486e9c552" title="Enleve le retour chariot final d&#39;une ligne (fichiers crees sous Windows)" alt="" coords="559,1159,737,1184"/>
+<area shape="poly" title=" " alt="" coords="474,1078,512,1094,527,1107,537,1120,546,1132,560,1144,575,1151,573,1156,557,1148,542,1136,532,1123,524,1111,509,1099,472,1083"/>
+<area shape="poly" title=" " alt="" coords="290,292,393,296,524,304,649,319,700,330,738,342,765,358,790,378,827,419,823,422,786,382,762,363,736,347,699,335,648,325,523,310,393,301,289,298"/>
+<area shape="rect" href="affichage_8cpp.html#a8e77c0b960136ca85c198f178d0e9d38" title="Affiche le bilan d&#39;une partie gagnee." alt="" coords="370,5,497,31"/>
+<area shape="poly" title=" " alt="" coords="245,280,255,237,276,175,308,108,329,76,354,48,373,35,376,39,358,52,333,80,313,111,281,177,260,238,250,282"/>
+<area shape="rect" href="affichage_8cpp.html#a77590881c160e52a46e7fc838793e58f" title="Affiche le tour, le jour ou la nuit, les compteurs et les touches." alt="" coords="383,107,484,132"/>
+<area shape="poly" title=" " alt="" coords="248,280,287,214,317,175,354,141,369,133,371,138,358,145,321,179,291,217,253,282"/>
+<area shape="rect" href="jeu_8cpp.html#ad73d48f98a92e2a0459c8fc82031e8d0" title="Dit s&#39;il fait nuit." alt="" coords="613,81,683,107"/>
+<area shape="poly" title=" " alt="" coords="245,280,255,241,275,188,308,134,329,111,355,92,385,78,417,68,484,62,547,67,600,78,599,83,546,73,484,68,418,74,387,83,357,96,333,115,312,137,280,191,260,243,250,282"/>
+<area shape="rect" href="affichage_8cpp.html#a9d7e8af417b6d543da691e9c0e2f6f9f" title="Efface le terminal." alt="" coords="384,156,483,181"/>
+<area shape="poly" title=" " alt="" coords="253,279,295,236,323,212,355,190,370,183,372,188,357,195,327,216,299,240,257,283"/>
+<area shape="rect" href="partie_8cpp.html#a1182cc34634ddc26f3f49e657376097a" title=" " alt="" coords="385,205,481,231"/>
+<area shape="poly" title=" " alt="" coords="275,279,387,233,389,238,277,284"/>
+<area shape="rect" href="chemin_8cpp.html#ad6e46ae7ed6d80b3472ec2365e99ebf8" title="Deplace chaque garde : vers un joueur qu&#39;il voit, sinon au hasard." alt="" coords="371,532,495,557"/>
+<area shape="poly" title=" " alt="" coords="256,305,416,519,412,522,252,308"/>
+<area shape="rect" href="jeu_8cpp.html#af3facad10e05defa48d45b46eb9ebe7e" title="Lit une touche sans attendre la touche Entree." alt="" coords="404,1011,463,1036"/>
+<area shape="poly" title=" " alt="" coords="248,307,253,435,269,643,283,753,302,855,327,939,342,972,358,996,373,1008,392,1016,390,1021,370,1013,354,1000,337,974,322,941,297,856,278,754,264,644,247,436,242,307"/>
+<area shape="rect" href="jeu_8cpp.html#a1765401f4aec72dca3d2d51dab0c1ad6" title="Deplace un joueur d&#39;une case et applique l&#39;effet de la case." alt="" coords="385,357,481,383"/>
+<area shape="poly" title=" " alt="" coords="277,304,389,350,387,355,275,309"/>
+<area shape="rect" href="affichage_8cpp.html#a17c4b9ffc324f9512c57f587803604c8" title="Affiche la grille, les joueurs et les gardes." alt="" coords="371,831,495,856"/>
+<area shape="poly" title=" " alt="" coords="249,306,257,375,277,485,310,614,332,680,358,742,384,784,412,818,408,822,380,787,354,745,327,681,304,616,272,486,252,376,243,307"/>
+<area shape="rect" href="jeu_8cpp.html#aee96725284f8ab6cfa0ed737c4af3bcf" title="Applique la penalite si un garde est sur le joueur." alt="" coords="589,256,707,281"/>
+<area shape="poly" title=" " alt="" coords="289,289,575,271,575,276,290,294"/>
+<area shape="poly" title=" " alt="" coords="484,111,599,97,600,102,485,116"/>
+<area shape="rect" href="chemin_8cpp.html#a4e0cb104f616603391bf53a488a73abe" title=" " alt="" coords="594,557,702,583"/>
+<area shape="poly" title=" " alt="" coords="496,549,581,559,580,565,495,555"/>
+<area shape="rect" href="chemin_8cpp.html#aefe35f0ba2402f226ee5d9b9bae6be84" title=" " alt="" coords="611,508,685,533"/>
+<area shape="poly" title=" " alt="" coords="495,535,597,524,598,529,496,540"/>
+<area shape="rect" href="chemin_8cpp.html#a74cc0fec2fb15f0e981569fa403a3231" title="Teste si un garde voit un joueur : meme ligne ou colonne, assez pres, sans obstacle." alt="" coords="604,607,692,632"/>
+<area shape="poly" title=" " alt="" coords="465,555,560,591,592,602,590,607,558,597,463,560"/>
+<area shape="poly" title=" " alt="" coords="703,580,738,592,808,623,806,628,736,596,702,585"/>
+<area shape="poly" title=" " alt="" coords="701,557,736,542,784,505,821,466,825,470,788,509,739,547,703,562"/>
+<area shape="poly" title=" " alt="" coords="692,622,793,635,792,641,692,628"/>
+<area shape="rect" href="jeu_8cpp.html#a209d31bbbc1a88ed7783d0357b7e588b" title=" " alt="" coords="583,1109,713,1135"/>
+<area shape="poly" title=" " alt="" coords="464,1027,512,1045,527,1056,537,1067,546,1077,560,1088,590,1102,588,1107,557,1092,543,1081,533,1070,523,1060,509,1050,462,1032"/>
+<area shape="rect" href="jeu_8cpp.html#a7a2a05e3501ba6c6d36703c743233b2c" title=" " alt="" coords="790,1109,897,1135"/>
+<area shape="poly" title=" " alt="" coords="713,1119,776,1119,776,1125,713,1125"/>
+<area shape="rect" href="jeu_8cpp.html#ab2a1ae00b817afc9546e2d9047e645c5" title=" " alt="" coords="596,357,700,383"/>
+<area shape="poly" title=" " alt="" coords="482,367,582,367,582,373,482,373"/>
+<area shape="rect" href="jeu_8cpp.html#add4c592c0ab4e05fd2facf0874ce2fa9" title=" " alt="" coords="577,407,719,432"/>
+<area shape="poly" title=" " alt="" coords="482,378,579,401,578,406,481,384"/>
+<area shape="poly" title=" " alt="" coords="720,426,772,433,771,438,719,431"/>
+<area shape="poly" title=" " alt="" coords="450,854,497,894,560,936,601,954,599,958,557,940,494,898,447,858"/>
+<area shape="poly" title=" " alt="" coords="465,854,560,890,649,915,689,925,738,942,786,965,802,972,799,977,784,970,736,947,687,931,648,920,558,895,463,859"/>
+<area shape="rect" href="affichage_8cpp.html#acc8f84c6be698cbdfed3765fdd0a0e6f" title=" " alt="" coords="575,856,721,881"/>
+<area shape="poly" title=" " alt="" coords="496,848,562,856,561,861,495,853"/>
+<area shape="rect" href="affichage_8cpp.html#a168328f09182eb90748d993547bd8afb" title=" " alt="" coords="605,807,691,832"/>
+<area shape="poly" title=" " alt="" coords="495,834,590,823,591,828,496,839"/>
+<area shape="rect" href="affichage_8cpp.html#a6b44b1b4f0f9bd944afd7c68da627508" title=" " alt="" coords="587,757,709,783"/>
+<area shape="poly" title=" " alt="" coords="463,828,558,791,582,784,584,789,560,797,465,833"/>
+<area shape="poly" title=" " alt="" coords="668,879,703,907,739,943,754,963,763,980,772,996,787,1015,810,1034,807,1038,783,1019,768,999,758,982,750,966,735,946,699,911,665,884"/>
+<area shape="poly" title=" " alt="" coords="702,879,739,899,755,916,764,932,772,949,787,965,799,973,796,978,784,969,768,952,759,935,751,919,736,903,699,884"/>
+<area shape="rect" href="constantes_8h.html#a587a099b5228e39c74a525cb4ac5d786" title=" " alt="" coords="813,881,873,907"/>
+<area shape="poly" title=" " alt="" coords="721,875,800,886,799,891,721,881"/>
+<area shape="rect" href="constantes_8h.html#aed31d4db92c112edda1291acad69dd00" title=" " alt="" coords="812,931,875,956"/>
+<area shape="poly" title=" " alt="" coords="686,879,738,898,800,923,798,928,736,903,684,884"/>
+<area shape="rect" href="constantes_8h.html#a72fc9faf461c582bffc7491eb12ddb9a" title=" " alt="" coords="799,733,887,759"/>
+<area shape="poly" title=" " alt="" coords="713,854,736,841,752,824,759,806,767,787,783,768,789,764,793,768,787,772,772,790,764,808,756,827,739,845,715,858"/>
+<area shape="rect" href="constantes_8h.html#a87aab004c1c22814beb8db1ddaa9f628" title=" " alt="" coords="807,783,879,808"/>
+<area shape="poly" title=" " alt="" coords="699,853,736,841,784,817,797,811,799,816,786,822,738,846,701,858"/>
+<area shape="rect" href="constantes_8h.html#a72260f87613d24d0cd1e7c8f646ca5f5" title=" " alt="" coords="815,832,872,857"/>
+<area shape="poly" title=" " alt="" coords="721,857,801,847,801,852,721,862"/>
+<area shape="poly" title=" " alt="" coords="667,755,701,728,735,691,770,633,798,572,833,470,838,472,803,574,775,636,739,694,705,732,670,759"/>
+<area shape="poly" title=" " alt="" coords="702,279,739,298,770,327,796,359,832,418,828,421,791,362,766,330,736,303,699,284"/>
+</map>
+</div>
+<div class="dynheader">
+Voici le graphe des appelants de cette fonction :</div>
+<div class="dyncontent">
+<div class="center"><img src="menu_8cpp_aa9dba7c7ab23a78352690f1df0514368_icgraph.png" border="0" usemap="#amenu_8cpp_aa9dba7c7ab23a78352690f1df0514368_icgraph" alt=""/></div>
+<map name="amenu_8cpp_aa9dba7c7ab23a78352690f1df0514368_icgraph" id="amenu_8cpp_aa9dba7c7ab23a78352690f1df0514368_icgraph">
+<area shape="rect" title=" " alt="" coords="207,5,332,31"/>
+<area shape="rect" href="menu_8cpp.html#aeb20a78f27f5e86fee264aab32ceaa15" title="Boucle principale : affiche le menu et lance l&#39;action choisie." alt="" coords="108,5,159,31"/>
+<area shape="poly" title=" " alt="" coords="193,21,159,21,159,15,193,15"/>
+<area shape="rect" href="main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title="Initialise le hasard et la console, puis lance le menu." alt="" coords="5,5,60,31"/>
+<area shape="poly" title=" " alt="" coords="94,21,60,21,60,15,94,15"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a5586ac2d6009ffa967b40db713e44a75" name="a5586ac2d6009ffa967b40db713e44a75"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5586ac2d6009ffa967b40db713e44a75">&#9670;&#160;</a></span>jouerFichier()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void jouerFichier </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structparametres.html">parametres</a> &amp;&#160;</td>
+          <td class="paramname"><em>params</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const string &amp;&#160;</td>
+          <td class="paramname"><em>dossier</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+Voici le graphe d'appel pour cette fonction :</div>
+<div class="dyncontent">
+<div class="center"><img src="menu_8cpp_a5586ac2d6009ffa967b40db713e44a75_cgraph.png" border="0" usemap="#amenu_8cpp_a5586ac2d6009ffa967b40db713e44a75_cgraph" alt=""/></div>
+<map name="amenu_8cpp_a5586ac2d6009ffa967b40db713e44a75_cgraph" id="amenu_8cpp_a5586ac2d6009ffa967b40db713e44a75_cgraph">
+<area shape="rect" title=" " alt="" coords="5,249,104,275"/>
+<area shape="rect" href="menu_8cpp.html#a31878128fc0f58772f9691665fa4e49c" title=" " alt="" coords="309,111,439,136"/>
+<area shape="poly" title=" " alt="" coords="67,247,103,216,151,185,224,155,295,136,296,141,225,160,153,190,106,220,71,251"/>
+<area shape="rect" href="menu_8cpp.html#a651f733b5fe64b9eb4c87efe5d35bc81" title=" " alt="" coords="515,205,613,231"/>
+<area shape="poly" title=" " alt="" coords="104,257,254,249,438,234,501,226,501,231,439,239,254,255,105,263"/>
+<area shape="rect" href="labyrinthe_8cpp.html#a7976c63df2d8de8e1c4369961190877d" title="Charge un niveau depuis un fichier YAML." alt="" coords="321,323,427,348"/>
+<area shape="poly" title=" " alt="" coords="105,271,308,318,307,323,103,276"/>
+<area shape="rect" href="partie_8cpp.html#aadb333617ca8e7d952f58e9e5ae1ccdc" title="Joue une carte jusqu&#39;a la victoire ou l&#39;abandon, a tour de role." alt="" coords="161,929,253,955"/>
+<area shape="poly" title=" " alt="" coords="61,274,202,915,197,916,56,276"/>
+<area shape="rect" href="menu_8cpp.html#a7b947e624ff5e2c82ed0405d4f2e8b87" title=" " alt="" coords="152,199,261,224"/>
+<area shape="poly" title=" " alt="" coords="93,247,154,226,156,231,95,252"/>
+<area shape="rect" href="affichage_8cpp.html#a22652578a517e77aa4a632d02788137b" title="Affiche le classement." alt="" coords="509,604,619,629"/>
+<area shape="poly" title=" " alt="" coords="395,134,420,157,441,186,459,229,468,267,471,303,471,336,471,406,476,445,489,489,517,545,547,591,542,594,512,548,484,491,471,446,466,406,466,336,466,303,463,268,454,231,436,189,416,160,392,138"/>
+<area shape="rect" href="scores_8cpp.html#a8a3f69f7d6deecd20b12011ecded24cd" title="Ajoute un score, trie par nombre de coups croissant et garde les kNbMaxScores meilleurs." alt="" coords="512,55,616,80"/>
+<area shape="poly" title=" " alt="" coords="417,108,506,82,507,87,419,113"/>
+<area shape="rect" href="scores_8cpp.html#a0490ac0797b841ff30a29f9259702cb1" title="Charge les scores depuis un fichier YAML." alt="" coords="507,104,621,129"/>
+<area shape="poly" title=" " alt="" coords="439,118,492,117,493,122,439,124"/>
+<area shape="poly" title=" " alt="" coords="402,134,526,197,524,201,399,138"/>
+<area shape="rect" href="scores_8cpp.html#a489e73da3a02d8d4fa0a08ddf805bbc3" title="Écrit le classement dans un fichier YAML." alt="" coords="491,5,637,31"/>
+<area shape="poly" title=" " alt="" coords="388,109,430,76,485,41,503,33,506,38,488,46,433,80,392,113"/>
+<area shape="rect" href="affichage_8cpp.html#ae241cf89d39423f89bb8e65688e4c031" title="Change la couleur d&#39;ecriture." alt="" coords="743,553,814,579"/>
+<area shape="poly" title=" " alt="" coords="618,601,729,575,730,580,619,606"/>
+<area shape="rect" href="constantes_8h.html#a1b010b9694f3acc35b02b0a667d99094" title=" " alt="" coords="745,604,812,629"/>
+<area shape="poly" title=" " alt="" coords="619,614,732,614,732,619,619,619"/>
+<area shape="rect" href="constantes_8h.html#a63a18a31ab7815ab0d4eb5c133e5d1a5" title=" " alt="" coords="745,653,813,679"/>
+<area shape="poly" title=" " alt="" coords="619,627,732,653,730,658,618,632"/>
+<area shape="rect" href="scores_8cpp.html#a3cd6f6ff58348b440f7ec2f8325c972b" title=" " alt="" coords="725,56,833,81"/>
+<area shape="poly" title=" " alt="" coords="616,65,711,66,711,71,616,70"/>
+<area shape="poly" title=" " alt="" coords="621,101,711,81,712,86,622,107"/>
+<area shape="rect" href="yaml_8cpp.html#a9a62bf4c581b360eec0c62a70a8d5f53" title="Teste si un texte est un nombre entier positif." alt="" coords="731,155,826,180"/>
+<area shape="poly" title=" " alt="" coords="619,127,718,150,717,156,618,132"/>
+<area shape="rect" href="yaml_8cpp.html#a132f399b87b483094510c1e0f988836d" title="Enleve les espaces au debut et a la fin d&#39;un texte." alt="" coords="740,229,817,255"/>
+<area shape="poly" title=" " alt="" coords="587,127,691,190,744,220,741,225,688,195,584,132"/>
+<area shape="rect" href="yaml_8cpp.html#aaa992fe972e94656e986a49ab4beb341" title="[IA] Enleve la marque UTF&#45;8 (BOM) au debut d&#39;une ligne" alt="" coords="719,105,838,131"/>
+<area shape="poly" title=" " alt="" coords="622,114,705,115,705,120,622,120"/>
+<area shape="poly" title=" " alt="" coords="614,221,727,234,726,239,613,226"/>
+<area shape="rect" href="labyrinthe_8cpp.html#aae43378629f35194f489b13c8584dd9e" title=" " alt="" coords="487,353,641,379"/>
+<area shape="poly" title=" " alt="" coords="428,341,473,349,473,354,427,347"/>
+<area shape="rect" href="labyrinthe_8cpp.html#a922a78ede70e06aa143ac0f7eb48253e" title=" " alt="" coords="492,403,636,428"/>
+<area shape="poly" title=" " alt="" coords="399,346,488,389,506,396,504,401,486,394,397,350"/>
+<area shape="rect" href="labyrinthe_8cpp.html#a903a58f19438bd9b2b76999af9b550d8" title=" " alt="" coords="521,255,607,280"/>
+<area shape="poly" title=" " alt="" coords="406,320,486,290,509,282,511,287,488,295,408,325"/>
+<area shape="rect" href="labyrinthe_8cpp.html#ad4433cbd7daf82fc9f3f521d1af93ec5" title=" " alt="" coords="525,304,603,329"/>
+<area shape="poly" title=" " alt="" coords="427,327,511,319,511,324,428,333"/>
+<area shape="rect" href="jeu_8cpp.html#a92d651087e88823543c2ea8644c48d3e" title="Teste si deux positions sont identiques." alt="" coords="721,1004,837,1029"/>
+<area shape="poly" title=" " alt="" coords="383,347,409,426,441,535,448,575,450,611,447,673,448,702,453,730,466,760,489,791,506,807,523,815,560,821,599,824,621,830,643,843,670,869,703,909,763,991,759,994,699,912,666,872,640,847,619,835,598,829,559,826,522,821,503,811,485,794,462,762,448,732,443,703,442,673,445,611,443,575,436,536,404,428,378,349"/>
+<area shape="rect" href="chemin_8cpp.html#af368f01ed581fe305c4167ba02e0cd50" title="Calcule la distance a pied de chaque case (parcours en largeur)" alt="" coords="710,353,847,379"/>
+<area shape="poly" title=" " alt="" coords="619,400,709,379,710,384,621,405"/>
+<area shape="rect" href="chemin_8cpp.html#ae9e0c0cc387c9c2e2037b56a45ec0435" title="Teste si une case est dans la grille et n&#39;est ni un mur ni une porte." alt="" coords="916,455,991,480"/>
+<area shape="poly" title=" " alt="" coords="636,415,746,424,868,441,904,449,902,454,868,446,745,429,636,421"/>
+<area shape="poly" title=" " alt="" coords="825,376,869,396,903,419,931,443,928,447,900,423,867,400,823,381"/>
+<area shape="poly" title=" " alt="" coords="607,253,640,241,742,185,745,189,642,246,609,258"/>
+<area shape="poly" title=" " alt="" coords="607,260,726,245,727,251,608,265"/>
+<area shape="poly" title=" " alt="" coords="607,258,624,251,640,241,650,230,657,218,663,193,669,167,676,154,688,141,705,130,708,135,691,145,680,157,674,169,668,194,662,219,655,233,643,245,627,256,608,263"/>
+<area shape="poly" title=" " alt="" coords="603,303,640,290,731,257,733,262,642,295,604,308"/>
+<area shape="rect" href="yaml_8cpp.html#aed07c97d6c875cb4ae57167486e9c552" title="Enleve le retour chariot final d&#39;une ligne (fichiers crees sous Windows)" alt="" coords="689,304,868,329"/>
+<area shape="poly" title=" " alt="" coords="604,314,676,314,676,319,604,319"/>
+<area shape="poly" title=" " alt="" coords="211,955,216,1002,231,1068,244,1103,261,1136,283,1166,311,1191,355,1217,395,1234,434,1243,471,1245,510,1240,550,1229,640,1190,663,1177,684,1160,719,1119,746,1077,764,1041,769,1044,751,1080,723,1123,687,1164,666,1181,643,1195,552,1234,511,1246,472,1251,433,1249,393,1239,352,1221,308,1195,279,1170,256,1139,239,1105,226,1069,211,1003,206,955"/>
+<area shape="rect" href="affichage_8cpp.html#a8e77c0b960136ca85c198f178d0e9d38" title="Affiche le bilan d&#39;une partie gagnee." alt="" coords="311,905,437,931"/>
+<area shape="poly" title=" " alt="" coords="253,933,296,926,297,932,253,938"/>
+<area shape="rect" href="affichage_8cpp.html#a77590881c160e52a46e7fc838793e58f" title="Affiche le tour, le jour ou la nuit, les compteurs et les touches." alt="" coords="323,1155,425,1180"/>
+<area shape="poly" title=" " alt="" coords="214,954,224,991,243,1041,272,1094,290,1119,311,1141,317,1146,313,1150,308,1145,286,1123,267,1097,238,1043,219,992,208,956"/>
+<area shape="rect" href="jeu_8cpp.html#ad73d48f98a92e2a0459c8fc82031e8d0" title="Dit s&#39;il fait nuit." alt="" coords="529,1155,599,1180"/>
+<area shape="poly" title=" " alt="" coords="233,952,310,990,347,1004,378,1011,407,1021,440,1043,457,1060,466,1078,474,1095,489,1113,530,1145,526,1150,485,1117,470,1098,461,1080,453,1064,437,1047,405,1026,376,1016,346,1009,308,995,231,957"/>
+<area shape="rect" href="affichage_8cpp.html#a9d7e8af417b6d543da691e9c0e2f6f9f" title="Efface le terminal." alt="" coords="325,1056,423,1081"/>
+<area shape="poly" title=" " alt="" coords="221,953,259,992,311,1034,332,1047,330,1052,308,1039,256,996,218,957"/>
+<area shape="rect" href="partie_8cpp.html#a1182cc34634ddc26f3f49e657376097a" title=" " alt="" coords="326,1105,422,1131"/>
+<area shape="poly" title=" " alt="" coords="216,954,250,1019,277,1058,311,1092,317,1096,314,1101,308,1096,273,1061,245,1022,211,956"/>
+<area shape="rect" href="chemin_8cpp.html#ad6e46ae7ed6d80b3472ec2365e99ebf8" title="Deplace chaque garde : vers un joueur qu&#39;il voit, sinon au hasard." alt="" coords="312,692,436,717"/>
+<area shape="poly" title=" " alt="" coords="212,928,249,858,307,768,346,725,350,729,311,772,254,861,217,931"/>
+<area shape="rect" href="jeu_8cpp.html#af3facad10e05defa48d45b46eb9ebe7e" title="Lit une touche sans attendre la touche Entree." alt="" coords="345,547,403,572"/>
+<area shape="poly" title=" " alt="" coords="210,928,247,825,307,680,356,583,361,585,312,682,252,827,215,930"/>
+<area shape="rect" href="jeu_8cpp.html#a1765401f4aec72dca3d2d51dab0c1ad6" title="Deplace un joueur d&#39;une case et applique l&#39;effet de la case." alt="" coords="326,856,422,881"/>
+<area shape="poly" title=" " alt="" coords="232,927,308,892,326,884,328,889,310,896,235,932"/>
+<area shape="rect" href="affichage_8cpp.html#a17c4b9ffc324f9512c57f587803604c8" title="Affiche la grille, les joueurs et les gardes." alt="" coords="312,781,436,807"/>
+<area shape="poly" title=" " alt="" coords="219,927,308,843,343,813,347,817,311,847,223,931"/>
+<area shape="rect" href="jeu_8cpp.html#aee96725284f8ab6cfa0ed737c4af3bcf" title="Applique la penalite si un garde est sur le joueur." alt="" coords="315,955,433,980"/>
+<area shape="poly" title=" " alt="" coords="253,946,301,954,300,959,253,952"/>
+<area shape="poly" title=" " alt="" coords="425,1165,516,1165,516,1170,425,1170"/>
+<area shape="rect" href="chemin_8cpp.html#a4e0cb104f616603391bf53a488a73abe" title=" " alt="" coords="510,856,618,881"/>
+<area shape="poly" title=" " alt="" coords="391,716,441,768,463,804,472,819,488,835,510,848,507,853,485,839,468,822,458,807,437,772,387,719"/>
+<area shape="rect" href="chemin_8cpp.html#aefe35f0ba2402f226ee5d9b9bae6be84" title=" " alt="" coords="527,653,601,679"/>
+<area shape="poly" title=" " alt="" coords="436,690,513,673,514,679,437,695"/>
+<area shape="rect" href="chemin_8cpp.html#a74cc0fec2fb15f0e981569fa403a3231" title="Teste si un garde voit un joueur : meme ligne ou colonne, assez pres, sans obstacle." alt="" coords="735,504,823,529"/>
+<area shape="poly" title=" " alt="" coords="378,691,391,660,414,619,445,578,464,560,485,545,514,531,544,520,608,508,669,505,721,507,721,512,669,510,608,513,546,525,516,536,488,550,467,564,449,582,418,622,396,662,383,693"/>
+<area shape="poly" title=" " alt="" coords="619,878,685,890,758,899,824,900,849,895,866,887,887,859,904,817,918,763,928,704,942,584,948,494,954,494,948,584,934,704,923,764,909,818,891,862,870,891,851,900,824,905,758,905,684,895,618,883"/>
+<area shape="poly" title=" " alt="" coords="615,879,643,892,691,932,755,992,752,996,687,936,640,896,613,884"/>
+<area shape="poly" title=" " alt="" coords="822,503,867,490,902,480,903,485,869,495,824,508"/>
+<area shape="rect" href="jeu_8cpp.html#a209d31bbbc1a88ed7783d0357b7e588b" title=" " alt="" coords="499,452,629,477"/>
+<area shape="poly" title=" " alt="" coords="395,544,485,494,516,480,519,485,488,499,398,549"/>
+<area shape="rect" href="jeu_8cpp.html#a7a2a05e3501ba6c6d36703c743233b2c" title=" " alt="" coords="725,455,832,480"/>
+<area shape="poly" title=" " alt="" coords="630,463,711,464,711,469,629,468"/>
+<area shape="rect" href="jeu_8cpp.html#ab2a1ae00b817afc9546e2d9047e645c5" title=" " alt="" coords="512,1004,616,1029"/>
+<area shape="poly" title=" " alt="" coords="422,879,441,892,458,918,465,943,471,967,489,991,501,999,498,1004,485,995,466,970,460,944,454,920,437,896,419,884"/>
+<area shape="rect" href="jeu_8cpp.html#add4c592c0ab4e05fd2facf0874ce2fa9" title=" " alt="" coords="493,1053,635,1079"/>
+<area shape="poly" title=" " alt="" coords="423,879,441,892,455,912,462,931,465,968,468,1005,475,1022,489,1040,493,1044,489,1048,485,1044,470,1025,463,1006,459,969,457,932,450,914,437,896,420,884"/>
+<area shape="poly" title=" " alt="" coords="619,1051,709,1030,710,1035,621,1056"/>
+<area shape="poly" title=" " alt="" coords="390,779,414,757,436,729,446,709,451,691,454,655,460,622,469,606,485,591,513,573,545,560,577,552,611,547,675,547,730,553,729,559,675,552,611,553,578,557,546,565,516,577,488,595,473,609,465,624,459,656,456,691,451,711,441,731,418,760,394,783"/>
+<area shape="poly" title=" " alt="" coords="399,779,486,741,618,700,731,673,732,678,620,706,488,746,401,784"/>
+<area shape="rect" href="affichage_8cpp.html#acc8f84c6be698cbdfed3765fdd0a0e6f" title=" " alt="" coords="491,755,637,780"/>
+<area shape="poly" title=" " alt="" coords="436,783,477,777,478,782,437,788"/>
+<area shape="rect" href="affichage_8cpp.html#a168328f09182eb90748d993547bd8afb" title=" " alt="" coords="521,905,607,931"/>
+<area shape="poly" title=" " alt="" coords="394,805,441,843,463,869,473,880,488,892,509,902,506,907,485,896,470,884,459,873,437,847,391,809"/>
+<area shape="rect" href="affichage_8cpp.html#a6b44b1b4f0f9bd944afd7c68da627508" title=" " alt="" coords="503,955,625,980"/>
+<area shape="poly" title=" " alt="" coords="397,805,419,821,441,843,456,871,463,896,470,919,489,941,494,946,491,950,485,945,466,921,458,897,451,873,437,846,416,825,394,809"/>
+<area shape="poly" title=" " alt="" coords="576,753,639,690,662,663,672,651,688,640,731,622,733,627,691,644,676,655,666,666,643,693,580,756"/>
+<area shape="poly" title=" " alt="" coords="601,752,640,733,654,722,663,711,673,700,688,689,731,672,732,677,691,694,676,704,667,715,657,726,643,738,604,757"/>
+<area shape="rect" href="constantes_8h.html#a587a099b5228e39c74a525cb4ac5d786" title=" " alt="" coords="749,801,809,827"/>
+<area shape="poly" title=" " alt="" coords="624,777,735,802,734,807,623,783"/>
+<area shape="rect" href="constantes_8h.html#aed31d4db92c112edda1291acad69dd00" title=" " alt="" coords="747,851,810,876"/>
+<area shape="poly" title=" " alt="" coords="603,778,643,797,667,818,691,837,735,853,733,858,688,842,663,822,640,802,600,782"/>
+<area shape="rect" href="constantes_8h.html#a72fc9faf461c582bffc7491eb12ddb9a" title=" " alt="" coords="735,703,823,728"/>
+<area shape="poly" title=" " alt="" coords="617,752,721,726,722,732,618,757"/>
+<area shape="rect" href="constantes_8h.html#a87aab004c1c22814beb8db1ddaa9f628" title=" " alt="" coords="743,752,815,777"/>
+<area shape="poly" title=" " alt="" coords="637,764,729,763,729,768,637,769"/>
+<area shape="poly" title=" " alt="" coords="621,977,710,998,709,1003,619,983"/>
+<area shape="poly" title=" " alt="" coords="412,978,441,997,457,1023,463,1048,470,1070,477,1080,488,1089,521,1103,556,1107,593,1104,629,1095,696,1066,748,1035,751,1040,698,1071,631,1100,594,1110,556,1113,520,1108,485,1094,473,1084,465,1073,458,1049,452,1025,437,1001,409,982"/>
+<area shape="rect" href="menu_8cpp.html#a6d0943a47ccba84f86762105f0bbc1e4" title=" " alt="" coords="327,199,421,224"/>
+<area shape="poly" title=" " alt="" coords="261,209,313,209,313,214,261,214"/>
+<area shape="poly" title=" " alt="" coords="421,201,486,191,717,169,718,174,487,197,422,206"/>
+<area shape="poly" title=" " alt="" coords="422,210,501,213,501,218,422,216"/>
+</map>
+</div>
+<div class="dynheader">
+Voici le graphe des appelants de cette fonction :</div>
+<div class="dyncontent">
+<div class="center"><img src="menu_8cpp_a5586ac2d6009ffa967b40db713e44a75_icgraph.png" border="0" usemap="#amenu_8cpp_a5586ac2d6009ffa967b40db713e44a75_icgraph" alt=""/></div>
+<map name="amenu_8cpp_a5586ac2d6009ffa967b40db713e44a75_icgraph" id="amenu_8cpp_a5586ac2d6009ffa967b40db713e44a75_icgraph">
+<area shape="rect" title=" " alt="" coords="207,5,305,31"/>
+<area shape="rect" href="menu_8cpp.html#aeb20a78f27f5e86fee264aab32ceaa15" title="Boucle principale : affiche le menu et lance l&#39;action choisie." alt="" coords="108,5,159,31"/>
+<area shape="poly" title=" " alt="" coords="193,21,159,21,159,15,193,15"/>
+<area shape="rect" href="main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title="Initialise le hasard et la console, puis lance le menu." alt="" coords="5,5,60,31"/>
+<area shape="poly" title=" " alt="" coords="94,21,60,21,60,15,94,15"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a7b947e624ff5e2c82ed0405d4f2e8b87" name="a7b947e624ff5e2c82ed0405d4f2e8b87"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7b947e624ff5e2c82ed0405d4f2e8b87">&#9670;&#160;</a></span>lireNbJoueurs()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static bool lireNbJoueurs </td>
+          <td>(</td>
+          <td class="paramtype">unsigned &amp;&#160;</td>
+          <td class="paramname"><em>nbJoueurs</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+Voici le graphe d'appel pour cette fonction :</div>
+<div class="dyncontent">
+<div class="center"><img src="menu_8cpp_a7b947e624ff5e2c82ed0405d4f2e8b87_cgraph.png" border="0" usemap="#amenu_8cpp_a7b947e624ff5e2c82ed0405d4f2e8b87_cgraph" alt=""/></div>
+<map name="amenu_8cpp_a7b947e624ff5e2c82ed0405d4f2e8b87_cgraph" id="amenu_8cpp_a7b947e624ff5e2c82ed0405d4f2e8b87_cgraph">
+<area shape="rect" title=" " alt="" coords="5,31,115,56"/>
+<area shape="rect" href="menu_8cpp.html#a6d0943a47ccba84f86762105f0bbc1e4" title=" " alt="" coords="163,31,257,56"/>
+<area shape="poly" title=" " alt="" coords="115,41,149,41,149,46,115,46"/>
+<area shape="rect" href="yaml_8cpp.html#a9a62bf4c581b360eec0c62a70a8d5f53" title="Teste si un texte est un nombre entier positif." alt="" coords="307,5,402,31"/>
+<area shape="poly" title=" " alt="" coords="257,32,293,26,294,31,258,38"/>
+<area shape="rect" href="menu_8cpp.html#a651f733b5fe64b9eb4c87efe5d35bc81" title=" " alt="" coords="305,55,404,80"/>
+<area shape="poly" title=" " alt="" coords="258,48,292,54,291,60,257,54"/>
+<area shape="rect" href="yaml_8cpp.html#a132f399b87b483094510c1e0f988836d" title="Enleve les espaces au debut et a la fin d&#39;un texte." alt="" coords="452,55,529,80"/>
+<area shape="poly" title=" " alt="" coords="404,65,438,65,438,70,404,70"/>
+</map>
+</div>
+<div class="dynheader">
+Voici le graphe des appelants de cette fonction :</div>
+<div class="dyncontent">
+<div class="center"><img src="menu_8cpp_a7b947e624ff5e2c82ed0405d4f2e8b87_icgraph.png" border="0" usemap="#amenu_8cpp_a7b947e624ff5e2c82ed0405d4f2e8b87_icgraph" alt=""/></div>
+<map name="amenu_8cpp_a7b947e624ff5e2c82ed0405d4f2e8b87_icgraph" id="amenu_8cpp_a7b947e624ff5e2c82ed0405d4f2e8b87_icgraph">
+<area shape="rect" title=" " alt="" coords="369,31,479,56"/>
+<area shape="rect" href="menu_8cpp.html#a993eb6808f1aad2a23a8da25276e2aef" title=" " alt="" coords="207,5,321,31"/>
+<area shape="poly" title=" " alt="" coords="355,35,321,30,322,24,356,30"/>
+<area shape="rect" href="menu_8cpp.html#a5586ac2d6009ffa967b40db713e44a75" title=" " alt="" coords="215,55,313,80"/>
+<area shape="poly" title=" " alt="" coords="356,56,314,63,313,57,355,51"/>
+<area shape="rect" href="menu_8cpp.html#aeb20a78f27f5e86fee264aab32ceaa15" title="Boucle principale : affiche le menu et lance l&#39;action choisie." alt="" coords="108,31,159,56"/>
+<area shape="poly" title=" " alt="" coords="194,34,160,41,158,36,193,29"/>
+<area shape="rect" href="main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title="Initialise le hasard et la console, puis lance le menu." alt="" coords="5,31,60,56"/>
+<area shape="poly" title=" " alt="" coords="94,46,60,46,60,41,94,41"/>
+<area shape="poly" title=" " alt="" coords="201,58,158,50,159,45,202,53"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a6d0943a47ccba84f86762105f0bbc1e4" name="a6d0943a47ccba84f86762105f0bbc1e4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6d0943a47ccba84f86762105f0bbc1e4">&#9670;&#160;</a></span>lireNombre()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static bool lireNombre </td>
+          <td>(</td>
+          <td class="paramtype">const string &amp;&#160;</td>
+          <td class="paramname"><em>question</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">unsigned &amp;&#160;</td>
+          <td class="paramname"><em>nombre</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+Voici le graphe d'appel pour cette fonction :</div>
+<div class="dyncontent">
+<div class="center"><img src="menu_8cpp_a6d0943a47ccba84f86762105f0bbc1e4_cgraph.png" border="0" usemap="#amenu_8cpp_a6d0943a47ccba84f86762105f0bbc1e4_cgraph" alt=""/></div>
+<map name="amenu_8cpp_a6d0943a47ccba84f86762105f0bbc1e4_cgraph" id="amenu_8cpp_a6d0943a47ccba84f86762105f0bbc1e4_cgraph">
+<area shape="rect" title=" " alt="" coords="5,31,100,56"/>
+<area shape="rect" href="yaml_8cpp.html#a9a62bf4c581b360eec0c62a70a8d5f53" title="Teste si un texte est un nombre entier positif." alt="" coords="150,5,245,31"/>
+<area shape="poly" title=" " alt="" coords="100,32,136,26,137,31,101,38"/>
+<area shape="rect" href="menu_8cpp.html#a651f733b5fe64b9eb4c87efe5d35bc81" title=" " alt="" coords="148,55,247,80"/>
+<area shape="poly" title=" " alt="" coords="101,48,135,54,134,60,100,54"/>
+<area shape="rect" href="yaml_8cpp.html#a132f399b87b483094510c1e0f988836d" title="Enleve les espaces au debut et a la fin d&#39;un texte." alt="" coords="295,55,372,80"/>
+<area shape="poly" title=" " alt="" coords="247,65,281,65,281,70,247,70"/>
+</map>
+</div>
+<div class="dynheader">
+Voici le graphe des appelants de cette fonction :</div>
+<div class="dyncontent">
+<div class="center"><img src="menu_8cpp_a6d0943a47ccba84f86762105f0bbc1e4_icgraph.png" border="0" usemap="#amenu_8cpp_a6d0943a47ccba84f86762105f0bbc1e4_icgraph" alt=""/></div>
+<map name="amenu_8cpp_a6d0943a47ccba84f86762105f0bbc1e4_icgraph" id="amenu_8cpp_a6d0943a47ccba84f86762105f0bbc1e4_icgraph">
+<area shape="rect" title=" " alt="" coords="532,81,627,107"/>
+<area shape="rect" href="menu_8cpp.html#a43df76888ee2912d2257797d2f1c4493" title=" " alt="" coords="369,5,484,31"/>
+<area shape="poly" title=" " alt="" coords="539,77,452,33,454,28,542,73"/>
+<area shape="rect" href="menu_8cpp.html#aeb20a78f27f5e86fee264aab32ceaa15" title="Boucle principale : affiche le menu et lance l&#39;action choisie." alt="" coords="108,81,159,107"/>
+<area shape="poly" title=" " alt="" coords="518,93,484,91,297,91,159,96,159,90,297,86,484,86,518,87"/>
+<area shape="rect" href="menu_8cpp.html#a993eb6808f1aad2a23a8da25276e2aef" title=" " alt="" coords="207,107,321,132"/>
+<area shape="poly" title=" " alt="" coords="519,101,322,117,322,112,518,96"/>
+<area shape="rect" href="menu_8cpp.html#a7b947e624ff5e2c82ed0405d4f2e8b87" title=" " alt="" coords="372,157,481,183"/>
+<area shape="poly" title=" " alt="" coords="542,115,454,160,452,155,539,111"/>
+<area shape="poly" title=" " alt="" coords="356,24,283,33,208,53,178,67,153,83,150,79,175,62,206,47,282,28,355,18"/>
+<area shape="rect" href="main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title="Initialise le hasard et la console, puis lance le menu." alt="" coords="5,81,60,107"/>
+<area shape="poly" title=" " alt="" coords="94,97,60,97,60,91,94,91"/>
+<area shape="poly" title=" " alt="" coords="193,108,158,101,160,96,194,103"/>
+<area shape="poly" title=" " alt="" coords="371,156,305,135,307,130,373,151"/>
+<area shape="rect" href="menu_8cpp.html#a5586ac2d6009ffa967b40db713e44a75" title=" " alt="" coords="215,156,313,181"/>
+<area shape="poly" title=" " alt="" coords="358,172,314,172,314,166,358,167"/>
+<area shape="poly" title=" " alt="" coords="216,153,205,147,149,109,152,104,208,142,218,148"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a651f733b5fe64b9eb4c87efe5d35bc81" name="a651f733b5fe64b9eb4c87efe5d35bc81"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a651f733b5fe64b9eb4c87efe5d35bc81">&#9670;&#160;</a></span>lireReponse()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static bool lireReponse </td>
+          <td>(</td>
+          <td class="paramtype">const string &amp;&#160;</td>
+          <td class="paramname"><em>question</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">string &amp;&#160;</td>
+          <td class="paramname"><em>reponse</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+Voici le graphe d'appel pour cette fonction :</div>
+<div class="dyncontent">
+<div class="center"><img src="menu_8cpp_a651f733b5fe64b9eb4c87efe5d35bc81_cgraph.png" border="0" usemap="#amenu_8cpp_a651f733b5fe64b9eb4c87efe5d35bc81_cgraph" alt=""/></div>
+<map name="amenu_8cpp_a651f733b5fe64b9eb4c87efe5d35bc81_cgraph" id="amenu_8cpp_a651f733b5fe64b9eb4c87efe5d35bc81_cgraph">
+<area shape="rect" title=" " alt="" coords="5,5,104,31"/>
+<area shape="rect" href="yaml_8cpp.html#a132f399b87b483094510c1e0f988836d" title="Enleve les espaces au debut et a la fin d&#39;un texte." alt="" coords="152,5,229,31"/>
+<area shape="poly" title=" " alt="" coords="104,15,138,15,138,21,104,21"/>
+</map>
+</div>
+<div class="dynheader">
+Voici le graphe des appelants de cette fonction :</div>
+<div class="dyncontent">
+<div class="center"><img src="menu_8cpp_a651f733b5fe64b9eb4c87efe5d35bc81_icgraph.png" border="0" usemap="#amenu_8cpp_a651f733b5fe64b9eb4c87efe5d35bc81_icgraph" alt=""/></div>
+<map name="amenu_8cpp_a651f733b5fe64b9eb4c87efe5d35bc81_icgraph" id="amenu_8cpp_a651f733b5fe64b9eb4c87efe5d35bc81_icgraph">
+<area shape="rect" title=" " alt="" coords="700,205,799,231"/>
+<area shape="rect" href="menu_8cpp.html#a31878128fc0f58772f9691665fa4e49c" title=" " alt="" coords="380,231,509,256"/>
+<area shape="poly" title=" " alt="" coords="686,226,510,241,510,235,686,221"/>
+<area shape="rect" href="menu_8cpp.html#aa9dba7c7ab23a78352690f1df0514368" title=" " alt="" coords="207,231,332,256"/>
+<area shape="poly" title=" " alt="" coords="690,237,605,256,510,271,445,276,380,271,314,259,315,253,380,266,445,271,509,266,604,251,689,231"/>
+<area shape="rect" href="menu_8cpp.html#a5586ac2d6009ffa967b40db713e44a75" title=" " alt="" coords="220,180,319,205"/>
+<area shape="poly" title=" " alt="" coords="686,216,652,214,319,197,319,192,652,209,686,211"/>
+<area shape="rect" href="menu_8cpp.html#a6d0943a47ccba84f86762105f0bbc1e4" title=" " alt="" coords="557,79,652,104"/>
+<area shape="poly" title=" " alt="" coords="722,198,619,106,622,102,725,194"/>
+<area shape="rect" href="menu_8cpp.html#a993eb6808f1aad2a23a8da25276e2aef" title=" " alt="" coords="212,129,327,155"/>
+<area shape="poly" title=" " alt="" coords="414,225,331,171,302,157,304,152,333,166,417,220"/>
+<area shape="poly" title=" " alt="" coords="366,246,332,246,332,241,366,241"/>
+<area shape="poly" title=" " alt="" coords="386,229,313,208,315,203,387,224"/>
+<area shape="rect" href="menu_8cpp.html#aeb20a78f27f5e86fee264aab32ceaa15" title="Boucle principale : affiche le menu et lance l&#39;action choisie." alt="" coords="108,129,159,155"/>
+<area shape="poly" title=" " alt="" coords="198,145,159,145,159,139,198,139"/>
+<area shape="rect" href="main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title="Initialise le hasard et la console, puis lance le menu." alt="" coords="5,129,60,155"/>
+<area shape="poly" title=" " alt="" coords="94,145,60,145,60,139,94,139"/>
+<area shape="poly" title=" " alt="" coords="216,227,205,220,168,188,142,157,146,153,172,184,208,216,219,222"/>
+<area shape="poly" title=" " alt="" coords="221,178,158,154,160,149,223,173"/>
+<area shape="poly" title=" " alt="" coords="544,100,380,121,324,132,323,127,380,115,543,94"/>
+<area shape="poly" title=" " alt="" coords="581,70,549,42,508,19,474,10,446,9,380,19,329,29,290,39,253,55,208,80,174,106,148,131,144,127,171,101,205,76,251,50,289,34,328,24,380,14,445,3,475,5,510,14,552,37,585,66"/>
+<area shape="rect" href="menu_8cpp.html#a43df76888ee2912d2257797d2f1c4493" title=" " alt="" coords="387,28,502,53"/>
+<area shape="poly" title=" " alt="" coords="550,77,485,56,487,51,552,72"/>
+<area shape="rect" href="menu_8cpp.html#a7b947e624ff5e2c82ed0405d4f2e8b87" title=" " alt="" coords="390,129,499,155"/>
+<area shape="poly" title=" " alt="" coords="552,111,487,132,485,127,550,106"/>
+<area shape="poly" title=" " alt="" coords="392,60,208,121,160,136,158,131,206,115,390,55"/>
+<area shape="poly" title=" " alt="" coords="376,145,327,145,327,139,376,139"/>
+<area shape="poly" title=" " alt="" coords="387,161,315,182,313,177,386,156"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="aeb20a78f27f5e86fee264aab32ceaa15" name="aeb20a78f27f5e86fee264aab32ceaa15"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aeb20a78f27f5e86fee264aab32ceaa15">&#9670;&#160;</a></span>ppal()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ppal </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Boucle principale : affiche le menu et lance l'action choisie. </p>
+<div class="dynheader">
+Voici le graphe d'appel pour cette fonction :</div>
+<div class="dyncontent">
+<div class="center"><img src="menu_8cpp_aeb20a78f27f5e86fee264aab32ceaa15_cgraph.png" border="0" usemap="#amenu_8cpp_aeb20a78f27f5e86fee264aab32ceaa15_cgraph" alt=""/></div>
+<map name="amenu_8cpp_aeb20a78f27f5e86fee264aab32ceaa15_cgraph" id="amenu_8cpp_aeb20a78f27f5e86fee264aab32ceaa15_cgraph">
+<area shape="rect" title="Boucle principale : affiche le menu et lance l&#39;action choisie." alt="" coords="5,644,56,669"/>
+<area shape="rect" href="affichage_8cpp.html#ab4ce73efb37dd498fc93d1b6f709fe00" title="Affiche le menu principal." alt="" coords="129,147,235,172"/>
+<area shape="poly" title=" " alt="" coords="30,644,33,553,43,415,52,343,64,276,81,220,102,182,115,171,118,175,106,185,86,222,69,277,57,343,48,416,38,554,35,644"/>
+<area shape="rect" href="affichage_8cpp.html#a694299c3de7554d79a3b179757520fb6" title="Affiche le fichier des regles." alt="" coords="125,196,239,221"/>
+<area shape="poly" title=" " alt="" coords="30,644,35,589,47,506,68,409,83,360,102,313,128,268,157,230,161,234,132,270,106,315,88,362,73,411,52,507,40,590,35,644"/>
+<area shape="rect" href="affichage_8cpp.html#a22652578a517e77aa4a632d02788137b" title="Affiche le classement." alt="" coords="557,843,667,868"/>
+<area shape="poly" title=" " alt="" coords="40,668,65,711,84,735,106,756,157,789,214,814,274,833,334,846,449,858,544,858,544,863,449,863,333,851,272,838,212,819,155,794,102,760,80,739,61,714,36,671"/>
+<area shape="rect" href="scores_8cpp.html#a0490ac0797b841ff30a29f9259702cb1" title="Charge les scores depuis un fichier YAML." alt="" coords="555,493,669,519"/>
+<area shape="poly" title=" " alt="" coords="46,642,72,623,103,606,220,566,340,538,451,520,541,509,541,514,452,525,341,543,222,572,105,611,75,628,49,646"/>
+<area shape="rect" href="menu_8cpp.html#a43df76888ee2912d2257797d2f1c4493" title=" " alt="" coords="340,593,455,619"/>
+<area shape="poly" title=" " alt="" coords="56,647,103,636,221,618,326,608,327,614,221,624,105,641,57,652"/>
+<area shape="rect" href="menu_8cpp.html#a6d0943a47ccba84f86762105f0bbc1e4" title=" " alt="" coords="565,645,659,671"/>
+<area shape="poly" title=" " alt="" coords="56,654,551,655,551,661,56,660"/>
+<area shape="rect" href="jeu_8cpp.html#ae64de15868ef908a32d7c3cfd73db125" title="Remplit les parametres a partir du fichier de configuration." alt="" coords="352,149,443,175"/>
+<area shape="poly" title=" " alt="" coords="35,643,61,584,102,510,173,410,250,317,372,183,375,187,254,320,178,413,106,513,66,586,40,645"/>
+<area shape="rect" href="menu_8cpp.html#a993eb6808f1aad2a23a8da25276e2aef" title=" " alt="" coords="125,720,239,745"/>
+<area shape="poly" title=" " alt="" coords="58,667,145,711,142,716,55,672"/>
+<area shape="rect" href="menu_8cpp.html#aa9dba7c7ab23a78352690f1df0514368" title=" " alt="" coords="119,1056,245,1081"/>
+<area shape="poly" title=" " alt="" coords="36,670,41,720,53,796,74,884,106,970,132,1011,160,1044,156,1048,127,1014,102,973,69,886,48,797,36,721,30,670"/>
+<area shape="rect" href="menu_8cpp.html#a5586ac2d6009ffa967b40db713e44a75" title=" " alt="" coords="133,933,231,959"/>
+<area shape="poly" title=" " alt="" coords="36,669,56,760,77,819,106,875,128,902,153,923,149,927,124,905,102,878,72,821,51,761,31,670"/>
+<area shape="rect" href="menu_8cpp.html#ab546fe5e5deb9e6db796fa5ea7a1dc36" title=" " alt="" coords="104,1105,260,1131"/>
+<area shape="poly" title=" " alt="" coords="35,670,39,754,50,882,59,948,72,1009,87,1059,106,1093,109,1096,105,1099,102,1096,82,1061,66,1010,54,949,45,882,34,755,30,670"/>
+<area shape="rect" href="yaml_8cpp.html#aaa992fe972e94656e986a49ab4beb341" title="[IA] Enleve la marque UTF&#45;8 (BOM) au debut d&#39;une ligne" alt="" coords="737,25,856,51"/>
+<area shape="poly" title=" " alt="" coords="238,194,258,181,275,159,281,135,288,110,306,86,361,47,411,28,466,19,534,10,612,3,690,10,740,20,739,25,689,15,612,8,535,15,467,24,413,33,364,51,310,89,293,112,287,136,280,161,262,185,241,198"/>
+<area shape="rect" href="yaml_8cpp.html#aed07c97d6c875cb4ae57167486e9c552" title="Enleve le retour chariot final d&#39;une ligne (fichiers crees sous Windows)" alt="" coords="308,100,487,125"/>
+<area shape="poly" title=" " alt="" coords="232,194,259,181,273,170,282,158,291,146,307,135,320,128,323,133,309,139,295,150,286,162,276,174,261,186,234,198"/>
+<area shape="rect" href="affichage_8cpp.html#ae241cf89d39423f89bb8e65688e4c031" title="Change la couleur d&#39;ecriture." alt="" coords="761,892,832,917"/>
+<area shape="poly" title=" " alt="" coords="661,866,749,889,747,895,660,871"/>
+<area shape="rect" href="constantes_8h.html#a1b010b9694f3acc35b02b0a667d99094" title=" " alt="" coords="763,793,830,819"/>
+<area shape="poly" title=" " alt="" coords="660,840,749,816,751,821,661,845"/>
+<area shape="rect" href="constantes_8h.html#a63a18a31ab7815ab0d4eb5c133e5d1a5" title=" " alt="" coords="763,843,831,868"/>
+<area shape="poly" title=" " alt="" coords="667,853,749,853,749,858,667,858"/>
+<area shape="poly" title=" " alt="" coords="668,494,687,481,732,305,787,64,792,65,737,306,692,484,671,498"/>
+<area shape="rect" href="yaml_8cpp.html#a9a62bf4c581b360eec0c62a70a8d5f53" title="Teste si un texte est un nombre entier positif." alt="" coords="749,569,844,595"/>
+<area shape="poly" title=" " alt="" coords="645,516,753,562,751,567,643,521"/>
+<area shape="rect" href="yaml_8cpp.html#a132f399b87b483094510c1e0f988836d" title="Enleve les espaces au debut et a la fin d&#39;un texte." alt="" coords="904,493,981,519"/>
+<area shape="poly" title=" " alt="" coords="669,503,890,503,890,509,669,509"/>
+<area shape="rect" href="scores_8cpp.html#a3cd6f6ff58348b440f7ec2f8325c972b" title=" " alt="" coords="743,669,851,695"/>
+<area shape="poly" title=" " alt="" coords="656,516,691,536,708,553,718,569,740,606,779,657,774,660,735,609,714,572,704,556,688,540,654,521"/>
+<area shape="poly" title=" " alt="" coords="455,601,519,601,588,604,650,614,674,622,691,632,715,661,724,692,725,723,720,754,716,785,714,816,721,847,739,879,751,889,747,893,735,882,716,849,709,817,710,784,715,753,720,722,719,693,710,664,688,636,672,627,649,619,588,610,519,606,455,607"/>
+<area shape="poly" title=" " alt="" coords="426,591,480,571,550,556,587,554,624,557,659,568,691,587,715,614,725,644,726,674,722,705,717,736,715,767,721,799,739,830,752,840,748,844,735,833,716,800,710,768,711,735,716,704,721,674,720,645,711,617,688,591,657,572,623,562,587,559,551,561,481,576,427,596"/>
+<area shape="poly" title=" " alt="" coords="451,616,552,641,551,646,450,621"/>
+<area shape="poly" title=" " alt="" coords="643,643,751,598,753,603,645,648"/>
+<area shape="rect" href="menu_8cpp.html#a651f733b5fe64b9eb4c87efe5d35bc81" title=" " alt="" coords="747,1043,846,1068"/>
+<area shape="poly" title=" " alt="" coords="661,662,677,670,691,682,708,704,719,727,728,771,726,814,718,857,709,899,706,942,715,985,724,1007,739,1030,741,1032,737,1036,735,1033,720,1010,709,987,701,942,704,898,712,856,721,813,723,771,714,729,703,707,687,685,674,674,659,667"/>
+<area shape="poly" title=" " alt="" coords="841,1040,854,1030,875,990,892,933,906,864,917,788,932,640,938,533,943,533,937,640,923,789,912,865,898,934,880,992,858,1033,845,1045"/>
+<area shape="rect" href="jeu_8cpp.html#adb198392209d076240097620e3443ae3" title="Lit un fichier de configuration YAML (une paire cle: valeur par ligne)" alt="" coords="539,25,685,51"/>
+<area shape="poly" title=" " alt="" coords="442,153,464,146,485,135,501,117,508,99,516,79,533,60,541,55,544,59,536,64,521,82,513,101,505,120,488,139,467,151,443,158"/>
+<area shape="rect" href="jeu_8cpp.html#a1733bb782b7365eb4b6fff56cdf9bbea" title=" " alt="" coords="549,173,675,199"/>
+<area shape="poly" title=" " alt="" coords="443,165,536,175,535,180,443,170"/>
+<area shape="rect" href="jeu_8cpp.html#abf166d10b45a56a192a29d26ac3d676b" title=" " alt="" coords="553,124,671,149"/>
+<area shape="poly" title=" " alt="" coords="443,154,539,143,540,148,443,159"/>
+<area shape="rect" href="jeu_8cpp.html#adad34a0fb3e208cae8d229f3e5b74df3" title=" " alt="" coords="552,75,672,100"/>
+<area shape="poly" title=" " alt="" coords="442,149,486,134,534,109,552,102,554,107,536,114,488,139,444,154"/>
+<area shape="poly" title=" " alt="" coords="686,35,723,35,723,41,686,41"/>
+<area shape="poly" title=" " alt="" coords="670,48,691,60,752,113,791,164,858,294,905,395,936,479,931,481,900,397,854,297,786,166,748,116,688,64,667,53"/>
+<area shape="rect" href="jeu_8cpp.html#ab2a1ae00b817afc9546e2d9047e645c5" title=" " alt="" coords="745,308,849,333"/>
+<area shape="poly" title=" " alt="" coords="667,197,691,208,718,228,742,251,780,295,776,299,739,255,714,232,688,212,665,201"/>
+<area shape="poly" title=" " alt="" coords="239,720,550,666,551,671,240,726"/>
+<area shape="rect" href="menu_8cpp.html#a31878128fc0f58772f9691665fa4e49c" title=" " alt="" coords="333,795,462,820"/>
+<area shape="poly" title=" " alt="" coords="213,743,309,781,333,789,332,794,307,786,211,748"/>
+<area shape="rect" href="labyrinthe_8cpp.html#a23cf0ab2a67f308a017047c5da3566e6" title="Genere un labyrinthe aleatoire avec gardes, bonus et teleporteurs." alt="" coords="327,371,468,396"/>
+<area shape="poly" title=" " alt="" coords="189,719,379,407,383,409,193,721"/>
+<area shape="rect" href="partie_8cpp.html#aadb333617ca8e7d952f58e9e5ae1ccdc" title="Joue une carte jusqu&#39;a la victoire ou l&#39;abandon, a tour de role." alt="" coords="351,1076,443,1101"/>
+<area shape="poly" title=" " alt="" coords="193,744,384,1063,379,1065,189,747"/>
+<area shape="rect" href="menu_8cpp.html#a7b947e624ff5e2c82ed0405d4f2e8b87" title=" " alt="" coords="343,745,452,771"/>
+<area shape="poly" title=" " alt="" coords="240,737,330,748,329,753,239,742"/>
+<area shape="poly" title=" " alt="" coords="456,818,544,838,543,843,454,823"/>
+<area shape="poly" title=" " alt="" coords="461,796,485,781,500,764,509,748,516,714,520,677,532,633,562,576,592,529,596,532,567,579,537,635,525,678,521,715,514,750,504,767,488,785,464,801"/>
+<area shape="poly" title=" " alt="" coords="412,819,462,871,497,901,536,928,577,946,613,953,649,960,691,980,706,992,716,1005,725,1017,739,1029,747,1034,744,1039,736,1034,721,1021,711,1008,702,996,688,984,647,965,612,958,576,951,533,932,494,906,459,875,408,822"/>
+<area shape="rect" href="scores_8cpp.html#a8a3f69f7d6deecd20b12011ecded24cd" title="Ajoute un score, trie par nombre de coups croissant et garde les kNbMaxScores meilleurs." alt="" coords="560,695,664,720"/>
+<area shape="poly" title=" " alt="" coords="461,792,485,781,500,769,509,757,518,744,533,731,547,723,549,728,536,735,522,747,513,760,504,773,488,786,463,797"/>
+<area shape="rect" href="scores_8cpp.html#a489e73da3a02d8d4fa0a08ddf805bbc3" title="Écrit le classement dans un fichier YAML." alt="" coords="539,744,685,769"/>
+<area shape="poly" title=" " alt="" coords="452,792,544,770,545,775,453,797"/>
+<area shape="poly" title=" " alt="" coords="664,698,728,689,729,694,664,703"/>
+<area shape="rect" href="labyrinthe_8cpp.html#ab00ba3ab5963dffefb6c4a60cc6167b0" title=" " alt="" coords="547,223,677,248"/>
+<area shape="poly" title=" " alt="" coords="407,369,458,315,494,284,533,257,546,251,548,256,536,262,497,288,462,319,411,372"/>
+<area shape="rect" href="labyrinthe_8cpp.html#a8f8d3f7a88313a1d996deaa4df863cf8" title=" " alt="" coords="559,272,665,297"/>
+<area shape="poly" title=" " alt="" coords="417,368,469,338,534,306,551,300,553,304,536,311,472,343,420,373"/>
+<area shape="rect" href="labyrinthe_8cpp.html#a10e21cd2a6504beb31c251b1f5df1726" title=" " alt="" coords="577,345,647,371"/>
+<area shape="poly" title=" " alt="" coords="468,373,562,361,563,366,468,378"/>
+<area shape="rect" href="labyrinthe_8cpp.html#aa8f191488f0f1d8208bced2d06b76eac" title=" " alt="" coords="544,395,680,420"/>
+<area shape="poly" title=" " alt="" coords="468,389,531,396,530,401,468,394"/>
+<area shape="rect" href="labyrinthe_8cpp.html#a9b69f5c4bbf0d31599ac6ce989540826" title=" " alt="" coords="545,444,679,469"/>
+<area shape="poly" title=" " alt="" coords="434,394,536,430,557,437,555,442,534,435,432,399"/>
+<area shape="poly" title=" " alt="" coords="581,347,575,337,578,327,591,321,612,319,637,322,648,331,645,335,635,327,612,324,593,326,582,331,580,336,586,344"/>
+<area shape="rect" href="affichage_8cpp.html#a8e77c0b960136ca85c198f178d0e9d38" title="Affiche le bilan d&#39;une partie gagnee." alt="" coords="549,1292,675,1317"/>
+<area shape="poly" title=" " alt="" coords="407,1101,424,1136,452,1184,490,1235,536,1279,545,1284,542,1289,533,1283,486,1238,447,1187,419,1138,402,1103"/>
+<area shape="rect" href="affichage_8cpp.html#a77590881c160e52a46e7fc838793e58f" title="Affiche le tour, le jour ou la nuit, les compteurs et les touches." alt="" coords="561,993,663,1019"/>
+<area shape="poly" title=" " alt="" coords="430,1074,564,1021,566,1026,432,1079"/>
+<area shape="rect" href="jeu_8cpp.html#ad73d48f98a92e2a0459c8fc82031e8d0" title="Dit s&#39;il fait nuit." alt="" coords="762,993,831,1019"/>
+<area shape="poly" title=" " alt="" coords="443,1078,689,1029,748,1015,749,1020,690,1034,444,1083"/>
+<area shape="rect" href="affichage_8cpp.html#a9d7e8af417b6d543da691e9c0e2f6f9f" title="Efface le terminal." alt="" coords="563,1095,661,1120"/>
+<area shape="poly" title=" " alt="" coords="444,1090,549,1099,549,1105,443,1095"/>
+<area shape="rect" href="partie_8cpp.html#a1182cc34634ddc26f3f49e657376097a" title=" " alt="" coords="564,1144,660,1169"/>
+<area shape="poly" title=" " alt="" coords="439,1099,535,1130,558,1137,556,1142,534,1135,437,1104"/>
+<area shape="rect" href="chemin_8cpp.html#ad6e46ae7ed6d80b3472ec2365e99ebf8" title="Deplace chaque garde : vers un joueur qu&#39;il voit, sinon au hasard." alt="" coords="550,1193,674,1219"/>
+<area shape="poly" title=" " alt="" coords="416,1099,467,1138,536,1180,551,1186,549,1191,533,1184,464,1143,412,1104"/>
+<area shape="rect" href="jeu_8cpp.html#af3facad10e05defa48d45b46eb9ebe7e" title="Lit une touche sans attendre la touche Entree." alt="" coords="583,1243,641,1268"/>
+<area shape="poly" title=" " alt="" coords="409,1100,459,1162,495,1198,536,1229,571,1244,569,1249,533,1234,491,1202,455,1165,405,1103"/>
+<area shape="rect" href="jeu_8cpp.html#a92d651087e88823543c2ea8644c48d3e" title="Teste si deux positions sont identiques." alt="" coords="739,1393,855,1419"/>
+<area shape="poly" title=" " alt="" coords="405,1101,419,1144,445,1206,484,1272,508,1302,536,1328,563,1340,612,1355,732,1387,730,1393,611,1360,561,1345,533,1332,504,1305,480,1275,440,1208,414,1146,400,1102"/>
+<area shape="rect" href="jeu_8cpp.html#a1765401f4aec72dca3d2d51dab0c1ad6" title="Deplace un joueur d&#39;une case et applique l&#39;effet de la case." alt="" coords="564,793,660,819"/>
+<area shape="poly" title=" " alt="" coords="399,1075,413,1029,439,963,478,892,504,859,533,829,550,819,553,823,536,834,508,862,483,895,444,965,418,1031,404,1077"/>
+<area shape="rect" href="affichage_8cpp.html#a17c4b9ffc324f9512c57f587803604c8" title="Affiche la grille, les joueurs et les gardes." alt="" coords="550,892,674,917"/>
+<area shape="poly" title=" " alt="" coords="412,1074,584,924,588,928,415,1078"/>
+<area shape="rect" href="jeu_8cpp.html#aee96725284f8ab6cfa0ed737c4af3bcf" title="Applique la penalite si un garde est sur le joueur." alt="" coords="553,1393,671,1419"/>
+<area shape="poly" title=" " alt="" coords="404,1101,417,1150,442,1223,481,1302,507,1339,536,1372,555,1385,552,1390,533,1376,503,1342,477,1305,437,1225,412,1152,399,1102"/>
+<area shape="poly" title=" " alt="" coords="663,1003,748,1003,748,1009,663,1009"/>
+<area shape="poly" title=" " alt="" coords="659,797,675,790,687,780,708,754,720,728,726,704,728,679,727,624,729,593,735,558,786,346,791,348,740,559,734,593,733,624,733,679,731,705,725,730,712,756,691,784,677,795,661,802"/>
+<area shape="poly" title=" " alt="" coords="674,902,747,902,747,907,674,907"/>
+<area shape="poly" title=" " alt="" coords="660,890,749,865,750,871,661,895"/>
+<area shape="poly" title=" " alt="" coords="671,1403,725,1403,725,1409,671,1409"/>
+<area shape="poly" title=" " alt="" coords="443,743,485,724,499,713,509,703,518,692,533,681,550,673,553,678,536,686,522,696,513,706,503,717,488,728,445,748"/>
+<area shape="poly" title=" " alt="" coords="246,1079,262,1092,279,1118,290,1143,296,1168,298,1194,292,1243,279,1293,268,1340,264,1387,268,1409,276,1431,290,1452,310,1473,341,1491,386,1504,439,1511,497,1513,556,1510,610,1503,655,1490,688,1473,700,1454,714,1415,743,1302,788,1081,793,1082,749,1303,719,1417,705,1456,691,1477,657,1495,611,1508,556,1516,497,1519,439,1516,384,1509,339,1496,306,1478,285,1456,271,1433,263,1410,259,1387,262,1340,274,1291,286,1242,293,1193,291,1169,285,1145,275,1120,258,1096,243,1084"/>
+<area shape="poly" title=" " alt="" coords="192,1054,375,829,379,833,196,1058"/>
+<area shape="poly" title=" " alt="" coords="245,1072,338,1081,337,1086,245,1077"/>
+<area shape="rect" href="labyrinthe_8cpp.html#a7976c63df2d8de8e1c4369961190877d" title="Charge un niveau depuis un fichier YAML." alt="" coords="344,1545,451,1571"/>
+<area shape="poly" title=" " alt="" coords="247,1080,262,1092,282,1121,295,1149,302,1176,305,1204,300,1257,287,1310,275,1363,270,1416,272,1442,279,1469,291,1497,310,1524,333,1542,330,1546,306,1528,287,1499,274,1471,267,1443,265,1416,270,1362,282,1309,295,1256,299,1204,297,1177,290,1150,277,1123,258,1096,243,1084"/>
+<area shape="poly" title=" " alt="" coords="429,1568,481,1586,548,1601,584,1604,620,1602,655,1595,688,1581,708,1567,725,1550,754,1510,774,1468,786,1431,791,1433,779,1470,758,1512,729,1554,711,1571,691,1586,657,1600,621,1608,584,1609,547,1606,479,1592,427,1573"/>
+<area shape="rect" href="labyrinthe_8cpp.html#aae43378629f35194f489b13c8584dd9e" title=" " alt="" coords="535,1545,689,1571"/>
+<area shape="poly" title=" " alt="" coords="451,1555,521,1555,521,1561,451,1561"/>
+<area shape="poly" title=" " alt="" coords="196,958,262,1043,302,1105,332,1162,376,1265,401,1310,432,1352,476,1392,536,1429,578,1448,614,1456,650,1451,688,1429,707,1406,726,1369,742,1322,756,1269,777,1163,789,1081,795,1082,782,1164,761,1270,747,1323,730,1371,712,1409,691,1434,652,1456,614,1461,576,1453,533,1434,473,1396,428,1356,396,1313,371,1267,327,1164,298,1108,258,1046,192,961"/>
+<area shape="poly" title=" " alt="" coords="202,931,363,826,366,830,204,936"/>
+<area shape="poly" title=" " alt="" coords="204,957,367,1066,364,1071,201,961"/>
+<area shape="poly" title=" " alt="" coords="187,932,204,901,230,861,265,818,306,781,328,770,331,775,310,786,268,822,234,864,208,904,192,935"/>
+<area shape="poly" title=" " alt="" coords="200,957,232,994,249,1018,262,1044,282,1107,289,1163,287,1214,282,1263,277,1311,277,1360,287,1414,310,1474,336,1509,366,1536,363,1540,332,1512,306,1477,282,1416,272,1361,271,1310,276,1262,282,1214,283,1163,277,1108,258,1046,244,1021,228,997,196,961"/>
+</map>
+</div>
+<div class="dynheader">
+Voici le graphe des appelants de cette fonction :</div>
+<div class="dyncontent">
+<div class="center"><img src="menu_8cpp_aeb20a78f27f5e86fee264aab32ceaa15_icgraph.png" border="0" usemap="#amenu_8cpp_aeb20a78f27f5e86fee264aab32ceaa15_icgraph" alt=""/></div>
+<map name="amenu_8cpp_aeb20a78f27f5e86fee264aab32ceaa15_icgraph" id="amenu_8cpp_aeb20a78f27f5e86fee264aab32ceaa15_icgraph">
+<area shape="rect" title="Boucle principale : affiche le menu et lance l&#39;action choisie." alt="" coords="108,5,159,31"/>
+<area shape="rect" href="main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title="Initialise le hasard et la console, puis lance le menu." alt="" coords="5,5,60,31"/>
+<area shape="poly" title=" " alt="" coords="94,21,60,21,60,15,94,15"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="ab546fe5e5deb9e6db796fa5ea7a1dc36" name="ab546fe5e5deb9e6db796fa5ea7a1dc36"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab546fe5e5deb9e6db796fa5ea7a1dc36">&#9670;&#160;</a></span>trouverDossierProjet()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static string trouverDossierProjet </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+Voici le graphe des appelants de cette fonction :</div>
+<div class="dyncontent">
+<div class="center"><img src="menu_8cpp_ab546fe5e5deb9e6db796fa5ea7a1dc36_icgraph.png" border="0" usemap="#amenu_8cpp_ab546fe5e5deb9e6db796fa5ea7a1dc36_icgraph" alt=""/></div>
+<map name="amenu_8cpp_ab546fe5e5deb9e6db796fa5ea7a1dc36_icgraph" id="amenu_8cpp_ab546fe5e5deb9e6db796fa5ea7a1dc36_icgraph">
+<area shape="rect" title=" " alt="" coords="207,5,363,31"/>
+<area shape="rect" href="menu_8cpp.html#aeb20a78f27f5e86fee264aab32ceaa15" title="Boucle principale : affiche le menu et lance l&#39;action choisie." alt="" coords="108,5,159,31"/>
+<area shape="poly" title=" " alt="" coords="193,21,159,21,159,15,193,15"/>
+<area shape="rect" href="main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title="Initialise le hasard et la console, puis lance le menu." alt="" coords="5,5,60,31"/>
+<area shape="poly" title=" " alt="" coords="94,21,60,21,60,15,94,15"/>
+</map>
+</div>
+
+</div>
+</div>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Généré par&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+</small></address>
+</body>
+</html>

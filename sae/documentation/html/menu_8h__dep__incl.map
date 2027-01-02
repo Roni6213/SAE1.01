@@ -1,0 +1,7 @@
+<map id="menu.h" name="menu.h">
+<area shape="rect" id="Node000001" title="Menu principal et saisies." alt="" coords="66,5,137,31"/>
+<area shape="rect" id="Node000002" href="$main_8cpp.html" title="Point d&#39;entree du jeu." alt="" coords="5,79,88,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="86,43,58,80,53,77,82,40"/>
+<area shape="rect" id="Node000003" href="$menu_8cpp.html" title="Menu principal et saisies." alt="" coords="113,79,199,104"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="121,40,149,77,145,80,117,43"/>
+</map>

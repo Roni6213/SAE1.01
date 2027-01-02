@@ -1,0 +1,13 @@
+<map id="type.h" name="type.h">
+<area shape="rect" id="Node000001" title="Types et structures de donnees du jeu." alt="" coords="87,5,150,31"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,152,64,177"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="103,33,79,53,57,80,45,109,39,138,34,137,40,108,52,77,75,49,100,29"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="173,152,235,177"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="138,29,162,50,185,77,198,108,204,137,199,138,193,109,180,80,158,53,134,33"/>
+<area shape="rect" id="Node000004" href="$constantes_8h.html" title="Toutes les constantes du jeu Capture The Flag." alt="" coords="66,79,171,104"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="121,31,121,65,116,65,116,31"/>
+<area shape="poly" id="edge5_Node000004_Node000002" title=" " alt="" coords="107,106,61,145,57,141,103,102"/>
+<area shape="poly" id="edge6_Node000004_Node000003" title=" " alt="" coords="134,102,181,141,178,145,131,106"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="93,152,144,177"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="121,104,121,138,116,138,116,104"/>
+</map>

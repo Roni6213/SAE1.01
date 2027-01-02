@@ -1,0 +1,7 @@
+<map id="getch" name="getch">
+<area shape="rect" id="Node000001" title="Lit une touche sans attendre la touche Entree." alt="" coords="5,5,64,31"/>
+<area shape="rect" id="Node000002" href="$jeu_8cpp.html#a209d31bbbc1a88ed7783d0357b7e588b" title=" " alt="" coords="112,5,243,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="64,15,98,15,98,21,64,21"/>
+<area shape="rect" id="Node000003" href="$jeu_8cpp.html#a7a2a05e3501ba6c6d36703c743233b2c" title=" " alt="" coords="291,5,397,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="243,15,277,15,277,21,243,21"/>
+</map>

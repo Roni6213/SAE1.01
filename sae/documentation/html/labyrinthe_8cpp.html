@@ -1,0 +1,1023 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="fr">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Capture The Flag: Référence du fichier labyrinthe.cpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Capture The Flag
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Généré par Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Recherche');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Chargement...</div>
+<div class="SRStatus" id="Searching">Recherche...</div>
+<div class="SRStatus" id="NoMatches">Aucune correspondance</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#nested-classes">Classes</a> &#124;
+<a href="#func-members">Fonctions</a>  </div>
+  <div class="headertitle"><div class="title">Référence du fichier labyrinthe.cpp</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Generation et chargement des labyrinthes.  
+<a href="#details">Plus de détails...</a></p>
+<div class="textblock"><code>#include &lt;cstdlib&gt;</code><br />
+<code>#include &lt;fstream&gt;</code><br />
+<code>#include &lt;iostream&gt;</code><br />
+<code>#include &quot;<a class="el" href="chemin_8h_source.html">chemin.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="jeu_8h_source.html">jeu.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="labyrinthe_8h_source.html">labyrinthe.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="yaml_8h_source.html">yaml.h</a>&quot;</code><br />
+</div><div class="textblock"><div class="dynheader">
+Graphe des dépendances par inclusion de labyrinthe.cpp:</div>
+<div class="dyncontent">
+<div class="center"><img src="labyrinthe_8cpp__incl.png" border="0" usemap="#alabyrinthe_8cpp" alt=""/></div>
+<map name="alabyrinthe_8cpp" id="alabyrinthe_8cpp">
+<area shape="rect" title="Generation et chargement des labyrinthes." alt="" coords="281,5,395,31"/>
+<area shape="rect" title=" " alt="" coords="5,79,71,104"/>
+<area shape="poly" title=" " alt="" coords="288,33,85,81,83,76,287,28"/>
+<area shape="rect" title=" " alt="" coords="95,79,168,104"/>
+<area shape="poly" title=" " alt="" coords="306,33,179,77,177,72,304,28"/>
+<area shape="rect" title=" " alt="" coords="193,79,273,104"/>
+<area shape="poly" title=" " alt="" coords="323,33,262,73,260,69,320,28"/>
+<area shape="rect" href="chemin_8h.html" title="Distances dans le labyrinthe et deplacement des gardes." alt="" coords="297,79,379,104"/>
+<area shape="poly" title=" " alt="" coords="341,31,341,65,335,65,335,31"/>
+<area shape="rect" href="jeu_8h.html" title="Clavier, configuration et regles de deplacement." alt="" coords="404,79,459,104"/>
+<area shape="poly" title=" " alt="" coords="355,29,407,68,404,72,351,33"/>
+<area shape="rect" href="labyrinthe_8h.html" title="Generation et chargement des labyrinthes." alt="" coords="483,79,583,104"/>
+<area shape="poly" title=" " alt="" coords="370,28,489,71,487,76,368,33"/>
+<area shape="rect" href="yaml_8h.html" title="Petites fonctions communes a la lecture des fichiers YAML." alt="" coords="642,152,709,177"/>
+<area shape="poly" title=" " alt="" coords="396,21,493,37,545,53,595,76,633,106,661,139,657,142,629,110,593,81,544,58,491,43,395,26"/>
+<area shape="rect" title=" " alt="" coords="291,299,353,324"/>
+<area shape="poly" title=" " alt="" coords="310,106,279,125,266,138,255,153,244,179,241,201,245,223,255,249,271,272,291,289,287,293,267,275,250,252,240,225,236,201,239,177,250,151,262,135,276,121,308,102"/>
+<area shape="rect" href="type_8h.html" title="Types et structures de donnees du jeu." alt="" coords="391,152,453,177"/>
+<area shape="poly" title=" " alt="" coords="353,102,399,141,396,145,350,106"/>
+<area shape="poly" title=" " alt="" coords="403,180,375,200,350,227,335,256,328,286,323,285,330,255,345,224,371,196,400,175"/>
+<area shape="rect" title=" " alt="" coords="525,299,583,324"/>
+<area shape="poly" title=" " alt="" coords="434,176,479,224,536,287,532,290,475,227,431,179"/>
+<area shape="rect" href="constantes_8h.html" title="Toutes les constantes du jeu Capture The Flag." alt="" coords="360,225,465,251"/>
+<area shape="poly" title=" " alt="" coords="423,178,419,212,413,211,418,177"/>
+<area shape="poly" title=" " alt="" coords="400,253,349,292,346,288,396,249"/>
+<area shape="poly" title=" " alt="" coords="437,248,520,290,518,295,434,253"/>
+<area shape="rect" title=" " alt="" coords="383,299,434,324"/>
+<area shape="poly" title=" " alt="" coords="415,251,413,285,407,285,409,251"/>
+<area shape="poly" title=" " alt="" coords="432,105,428,139,423,138,427,104"/>
+<area shape="poly" title=" " alt="" coords="440,103,543,285,538,288,436,106"/>
+<area shape="poly" title=" " alt="" coords="420,106,400,127,380,153,361,188,350,226,348,238,350,250,363,271,381,288,377,292,359,274,345,252,342,238,345,225,356,186,376,151,396,124,417,103"/>
+<area shape="poly" title=" " alt="" coords="516,106,453,147,450,142,513,102"/>
+<area shape="poly" title=" " alt="" coords="546,103,562,124,575,151,582,179,583,201,575,251,566,286,561,285,570,250,577,201,576,179,570,153,557,127,541,106"/>
+<area shape="poly" title=" " alt="" coords="672,179,653,213,625,252,583,292,579,288,621,249,649,210,667,176"/>
+</map>
+</div>
+</div><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+Classes</h2></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structenTete.html">enTete</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
+Fonctions</h2></td></tr>
+<tr class="memitem:a869aab2d2b73528abe6dd4e9b53c0c32" id="r_a869aab2d2b73528abe6dd4e9b53c0c32"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="labyrinthe_8cpp.html#a869aab2d2b73528abe6dd4e9b53c0c32">estValide</a> (const <a class="el" href="type_8h.html#ae204457ea87f70dff02fa99855b711ed">matrice2D</a> &amp;mat, int lig, int col)</td></tr>
+<tr class="memdesc:a869aab2d2b73528abe6dd4e9b53c0c32"><td class="mdescLeft">&#160;</td><td class="mdescRight">Teste si une case peut etre creusee (interieur de la grille et encore un mur)  <br /></td></tr>
+<tr class="separator:a869aab2d2b73528abe6dd4e9b53c0c32"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad0164c6aa8a06e94637cdc9f6166e933" id="r_ad0164c6aa8a06e94637cdc9f6166e933"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="labyrinthe_8cpp.html#ad0164c6aa8a06e94637cdc9f6166e933">melanger</a> (vector&lt; unsigned &gt; &amp;directions)</td></tr>
+<tr class="separator:ad0164c6aa8a06e94637cdc9f6166e933"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a10e21cd2a6504beb31c251b1f5df1726" id="r_a10e21cd2a6504beb31c251b1f5df1726"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="labyrinthe_8cpp.html#a10e21cd2a6504beb31c251b1f5df1726">creuser</a> (<a class="el" href="type_8h.html#ae204457ea87f70dff02fa99855b711ed">matrice2D</a> &amp;mat, int lig, int col)</td></tr>
+<tr class="separator:a10e21cd2a6504beb31c251b1f5df1726"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8f8d3f7a88313a1d996deaa4df863cf8" id="r_a8f8d3f7a88313a1d996deaa4df863cf8"><td class="memItemLeft" align="right" valign="top">static unsigned&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="labyrinthe_8cpp.html#a8f8d3f7a88313a1d996deaa4df863cf8">corrigerTaille</a> (unsigned taille)</td></tr>
+<tr class="separator:a8f8d3f7a88313a1d996deaa4df863cf8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa8f191488f0f1d8208bced2d06b76eac" id="r_aa8f191488f0f1d8208bced2d06b76eac"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="structposition.html">position</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="labyrinthe_8cpp.html#aa8f191488f0f1d8208bced2d06b76eac">drapeauEquitable</a> (const <a class="el" href="structcarte.html">carte</a> &amp;laCarte)</td></tr>
+<tr class="separator:aa8f191488f0f1d8208bced2d06b76eac"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab00ba3ab5963dffefb6c4a60cc6167b0" id="r_ab00ba3ab5963dffefb6c4a60cc6167b0"><td class="memItemLeft" align="right" valign="top">static vector&lt; <a class="el" href="structposition.html">position</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="labyrinthe_8cpp.html#ab00ba3ab5963dffefb6c4a60cc6167b0">casesPourObjets</a> (const <a class="el" href="structcarte.html">carte</a> &amp;laCarte)</td></tr>
+<tr class="separator:ab00ba3ab5963dffefb6c4a60cc6167b0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9b69f5c4bbf0d31599ac6ce989540826" id="r_a9b69f5c4bbf0d31599ac6ce989540826"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="structposition.html">position</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="labyrinthe_8cpp.html#a9b69f5c4bbf0d31599ac6ce989540826">prendreAuHasard</a> (vector&lt; <a class="el" href="structposition.html">position</a> &gt; &amp;cases)</td></tr>
+<tr class="separator:a9b69f5c4bbf0d31599ac6ce989540826"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a23cf0ab2a67f308a017047c5da3566e6" id="r_a23cf0ab2a67f308a017047c5da3566e6"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="labyrinthe_8cpp.html#a23cf0ab2a67f308a017047c5da3566e6">genererLabyrinthe</a> (<a class="el" href="structcarte.html">carte</a> &amp;laCarte, unsigned nbLignes, unsigned nbColonnes, unsigned nbJoueurs, const <a class="el" href="structparametres.html">parametres</a> &amp;params)</td></tr>
+<tr class="memdesc:a23cf0ab2a67f308a017047c5da3566e6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Genere un labyrinthe aleatoire avec gardes, bonus et teleporteurs.  <br /></td></tr>
+<tr class="separator:a23cf0ab2a67f308a017047c5da3566e6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a922a78ede70e06aa143ac0f7eb48253e" id="r_a922a78ede70e06aa143ac0f7eb48253e"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="labyrinthe_8cpp.html#a922a78ede70e06aa143ac0f7eb48253e">drapeauAccessible</a> (<a class="el" href="type_8h.html#ae204457ea87f70dff02fa99855b711ed">matrice2D</a> grille, const <a class="el" href="structposition.html">position</a> &amp;depart, const <a class="el" href="structposition.html">position</a> &amp;drapeau)</td></tr>
+<tr class="separator:a922a78ede70e06aa143ac0f7eb48253e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a903a58f19438bd9b2b76999af9b550d8" id="r_a903a58f19438bd9b2b76999af9b550d8"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="labyrinthe_8cpp.html#a903a58f19438bd9b2b76999af9b550d8">lireEnTete</a> (ifstream &amp;ifs, <a class="el" href="structenTete.html">enTete</a> &amp;valeurs)</td></tr>
+<tr class="separator:a903a58f19438bd9b2b76999af9b550d8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad4433cbd7daf82fc9f3f521d1af93ec5" id="r_ad4433cbd7daf82fc9f3f521d1af93ec5"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="labyrinthe_8cpp.html#ad4433cbd7daf82fc9f3f521d1af93ec5">lireGrille</a> (ifstream &amp;ifs, unsigned nbLignes, unsigned nbColonnes, <a class="el" href="structcarte.html">carte</a> &amp;laCarte)</td></tr>
+<tr class="separator:ad4433cbd7daf82fc9f3f521d1af93ec5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aae43378629f35194f489b13c8584dd9e" id="r_aae43378629f35194f489b13c8584dd9e"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="labyrinthe_8cpp.html#aae43378629f35194f489b13c8584dd9e">caseDeDepartValide</a> (const <a class="el" href="type_8h.html#ae204457ea87f70dff02fa99855b711ed">matrice2D</a> &amp;grille, int lig, int col)</td></tr>
+<tr class="separator:aae43378629f35194f489b13c8584dd9e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7976c63df2d8de8e1c4369961190877d" id="r_a7976c63df2d8de8e1c4369961190877d"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="labyrinthe_8cpp.html#a7976c63df2d8de8e1c4369961190877d">initJeuFichier</a> (const string &amp;nomFichier, <a class="el" href="structcarte.html">carte</a> &amp;laCarte, const <a class="el" href="structparametres.html">parametres</a> &amp;params)</td></tr>
+<tr class="memdesc:a7976c63df2d8de8e1c4369961190877d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Charge un niveau depuis un fichier YAML.  <br /></td></tr>
+<tr class="separator:a7976c63df2d8de8e1c4369961190877d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">Description détaillée</h2>
+<div class="textblock"><p>Generation et chargement des labyrinthes. </p>
+<p>SOURCE : code de l'equipe, modifie par une IA (Claude, Anthropic). [IA] Version finale : fichier largement reecrit par l'IA. </p>
+</div><h2 class="groupheader">Documentation des fonctions</h2>
+<a id="aae43378629f35194f489b13c8584dd9e" name="aae43378629f35194f489b13c8584dd9e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aae43378629f35194f489b13c8584dd9e">&#9670;&#160;</a></span>caseDeDepartValide()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static bool caseDeDepartValide </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="type_8h.html#ae204457ea87f70dff02fa99855b711ed">matrice2D</a> &amp;&#160;</td>
+          <td class="paramname"><em>grille</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>lig</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>col</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+Voici le graphe des appelants de cette fonction :</div>
+<div class="dyncontent">
+<div class="center"><img src="labyrinthe_8cpp_aae43378629f35194f489b13c8584dd9e_icgraph.png" border="0" usemap="#alabyrinthe_8cpp_aae43378629f35194f489b13c8584dd9e_icgraph" alt=""/></div>
+<map name="alabyrinthe_8cpp_aae43378629f35194f489b13c8584dd9e_icgraph" id="alabyrinthe_8cpp_aae43378629f35194f489b13c8584dd9e_icgraph">
+<area shape="rect" title=" " alt="" coords="535,31,689,56"/>
+<area shape="rect" href="labyrinthe_8cpp.html#a7976c63df2d8de8e1c4369961190877d" title="Charge un niveau depuis un fichier YAML." alt="" coords="380,31,487,56"/>
+<area shape="poly" title=" " alt="" coords="521,46,487,46,487,41,521,41"/>
+<area shape="rect" href="menu_8cpp.html#aa9dba7c7ab23a78352690f1df0514368" title=" " alt="" coords="207,5,332,31"/>
+<area shape="poly" title=" " alt="" coords="366,36,332,30,333,25,367,30"/>
+<area shape="rect" href="menu_8cpp.html#a5586ac2d6009ffa967b40db713e44a75" title=" " alt="" coords="220,55,319,80"/>
+<area shape="poly" title=" " alt="" coords="366,56,319,63,319,58,366,51"/>
+<area shape="rect" href="menu_8cpp.html#aeb20a78f27f5e86fee264aab32ceaa15" title="Boucle principale : affiche le menu et lance l&#39;action choisie." alt="" coords="108,31,159,56"/>
+<area shape="poly" title=" " alt="" coords="194,35,159,41,158,36,193,30"/>
+<area shape="rect" href="main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title="Initialise le hasard et la console, puis lance le menu." alt="" coords="5,31,60,56"/>
+<area shape="poly" title=" " alt="" coords="94,46,60,46,60,41,94,41"/>
+<area shape="poly" title=" " alt="" coords="206,59,158,50,159,45,207,54"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="ab00ba3ab5963dffefb6c4a60cc6167b0" name="ab00ba3ab5963dffefb6c4a60cc6167b0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab00ba3ab5963dffefb6c4a60cc6167b0">&#9670;&#160;</a></span>casesPourObjets()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static vector&lt; <a class="el" href="structposition.html">position</a> &gt; casesPourObjets </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structcarte.html">carte</a> &amp;&#160;</td>
+          <td class="paramname"><em>laCarte</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+Voici le graphe d'appel pour cette fonction :</div>
+<div class="dyncontent">
+<div class="center"><img src="labyrinthe_8cpp_ab00ba3ab5963dffefb6c4a60cc6167b0_cgraph.png" border="0" usemap="#alabyrinthe_8cpp_ab00ba3ab5963dffefb6c4a60cc6167b0_cgraph" alt=""/></div>
+<map name="alabyrinthe_8cpp_ab00ba3ab5963dffefb6c4a60cc6167b0_cgraph" id="alabyrinthe_8cpp_ab00ba3ab5963dffefb6c4a60cc6167b0_cgraph">
+<area shape="rect" title=" " alt="" coords="5,5,136,31"/>
+<area shape="rect" href="chemin_8cpp.html#af368f01ed581fe305c4167ba02e0cd50" title="Calcule la distance a pied de chaque case (parcours en largeur)" alt="" coords="184,5,321,31"/>
+<area shape="poly" title=" " alt="" coords="136,15,171,15,171,21,136,21"/>
+<area shape="rect" href="chemin_8cpp.html#ae9e0c0cc387c9c2e2037b56a45ec0435" title="Teste si une case est dans la grille et n&#39;est ni un mur ni une porte." alt="" coords="369,5,444,31"/>
+<area shape="poly" title=" " alt="" coords="322,15,356,15,356,21,322,21"/>
+</map>
+</div>
+<div class="dynheader">
+Voici le graphe des appelants de cette fonction :</div>
+<div class="dyncontent">
+<div class="center"><img src="labyrinthe_8cpp_ab00ba3ab5963dffefb6c4a60cc6167b0_icgraph.png" border="0" usemap="#alabyrinthe_8cpp_ab00ba3ab5963dffefb6c4a60cc6167b0_icgraph" alt=""/></div>
+<map name="alabyrinthe_8cpp_ab00ba3ab5963dffefb6c4a60cc6167b0_icgraph" id="alabyrinthe_8cpp_ab00ba3ab5963dffefb6c4a60cc6167b0_icgraph">
+<area shape="rect" title=" " alt="" coords="559,5,689,31"/>
+<area shape="rect" href="labyrinthe_8cpp.html#a23cf0ab2a67f308a017047c5da3566e6" title="Genere un labyrinthe aleatoire avec gardes, bonus et teleporteurs." alt="" coords="369,5,511,31"/>
+<area shape="poly" title=" " alt="" coords="545,21,511,21,511,15,545,15"/>
+<area shape="rect" href="menu_8cpp.html#a993eb6808f1aad2a23a8da25276e2aef" title=" " alt="" coords="207,5,321,31"/>
+<area shape="poly" title=" " alt="" coords="356,21,322,21,322,15,356,15"/>
+<area shape="rect" href="menu_8cpp.html#aeb20a78f27f5e86fee264aab32ceaa15" title="Boucle principale : affiche le menu et lance l&#39;action choisie." alt="" coords="108,5,159,31"/>
+<area shape="poly" title=" " alt="" coords="193,21,159,21,159,15,193,15"/>
+<area shape="rect" href="main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title="Initialise le hasard et la console, puis lance le menu." alt="" coords="5,5,60,31"/>
+<area shape="poly" title=" " alt="" coords="94,21,60,21,60,15,94,15"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a8f8d3f7a88313a1d996deaa4df863cf8" name="a8f8d3f7a88313a1d996deaa4df863cf8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8f8d3f7a88313a1d996deaa4df863cf8">&#9670;&#160;</a></span>corrigerTaille()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static unsigned corrigerTaille </td>
+          <td>(</td>
+          <td class="paramtype">unsigned&#160;</td>
+          <td class="paramname"><em>taille</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+Voici le graphe des appelants de cette fonction :</div>
+<div class="dyncontent">
+<div class="center"><img src="labyrinthe_8cpp_a8f8d3f7a88313a1d996deaa4df863cf8_icgraph.png" border="0" usemap="#alabyrinthe_8cpp_a8f8d3f7a88313a1d996deaa4df863cf8_icgraph" alt=""/></div>
+<map name="alabyrinthe_8cpp_a8f8d3f7a88313a1d996deaa4df863cf8_icgraph" id="alabyrinthe_8cpp_a8f8d3f7a88313a1d996deaa4df863cf8_icgraph">
+<area shape="rect" title=" " alt="" coords="559,5,665,31"/>
+<area shape="rect" href="labyrinthe_8cpp.html#a23cf0ab2a67f308a017047c5da3566e6" title="Genere un labyrinthe aleatoire avec gardes, bonus et teleporteurs." alt="" coords="369,5,511,31"/>
+<area shape="poly" title=" " alt="" coords="545,21,511,21,511,15,545,15"/>
+<area shape="rect" href="menu_8cpp.html#a993eb6808f1aad2a23a8da25276e2aef" title=" " alt="" coords="207,5,321,31"/>
+<area shape="poly" title=" " alt="" coords="356,21,322,21,322,15,356,15"/>
+<area shape="rect" href="menu_8cpp.html#aeb20a78f27f5e86fee264aab32ceaa15" title="Boucle principale : affiche le menu et lance l&#39;action choisie." alt="" coords="108,5,159,31"/>
+<area shape="poly" title=" " alt="" coords="193,21,159,21,159,15,193,15"/>
+<area shape="rect" href="main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title="Initialise le hasard et la console, puis lance le menu." alt="" coords="5,5,60,31"/>
+<area shape="poly" title=" " alt="" coords="94,21,60,21,60,15,94,15"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a10e21cd2a6504beb31c251b1f5df1726" name="a10e21cd2a6504beb31c251b1f5df1726"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a10e21cd2a6504beb31c251b1f5df1726">&#9670;&#160;</a></span>creuser()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void creuser </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="type_8h.html#ae204457ea87f70dff02fa99855b711ed">matrice2D</a> &amp;&#160;</td>
+          <td class="paramname"><em>mat</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>lig</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>col</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+Voici le graphe d'appel pour cette fonction :</div>
+<div class="dyncontent">
+<div class="center"><img src="labyrinthe_8cpp_a10e21cd2a6504beb31c251b1f5df1726_cgraph.png" border="0" usemap="#alabyrinthe_8cpp_a10e21cd2a6504beb31c251b1f5df1726_cgraph" alt=""/></div>
+<map name="alabyrinthe_8cpp_a10e21cd2a6504beb31c251b1f5df1726_cgraph" id="alabyrinthe_8cpp_a10e21cd2a6504beb31c251b1f5df1726_cgraph">
+<area shape="rect" title=" " alt="" coords="5,31,76,56"/>
+<area shape="poly" title=" " alt="" coords="19,32,15,22,17,13,26,6,41,4,58,7,66,16,62,19,55,12,41,9,28,11,21,16,20,22,24,29"/>
+<area shape="rect" href="labyrinthe_8cpp.html#a869aab2d2b73528abe6dd4e9b53c0c32" title="Teste si une case peut etre creusee (interieur de la grille et encore un mur)" alt="" coords="125,5,207,31"/>
+<area shape="poly" title=" " alt="" coords="76,34,111,26,112,32,77,39"/>
+<area shape="rect" href="labyrinthe_8cpp.html#ad0164c6aa8a06e94637cdc9f6166e933" title=" " alt="" coords="124,55,208,80"/>
+<area shape="poly" title=" " alt="" coords="77,47,111,54,110,59,76,53"/>
+</map>
+</div>
+<div class="dynheader">
+Voici le graphe des appelants de cette fonction :</div>
+<div class="dyncontent">
+<div class="center"><img src="labyrinthe_8cpp_a10e21cd2a6504beb31c251b1f5df1726_icgraph.png" border="0" usemap="#alabyrinthe_8cpp_a10e21cd2a6504beb31c251b1f5df1726_icgraph" alt=""/></div>
+<map name="alabyrinthe_8cpp_a10e21cd2a6504beb31c251b1f5df1726_icgraph" id="alabyrinthe_8cpp_a10e21cd2a6504beb31c251b1f5df1726_icgraph">
+<area shape="rect" title=" " alt="" coords="559,29,629,55"/>
+<area shape="poly" title=" " alt="" coords="620,19,613,11,594,8,578,10,570,15,568,20,573,28,568,31,563,21,566,11,576,5,594,3,615,6,624,15"/>
+<area shape="rect" href="labyrinthe_8cpp.html#a23cf0ab2a67f308a017047c5da3566e6" title="Genere un labyrinthe aleatoire avec gardes, bonus et teleporteurs." alt="" coords="369,29,511,55"/>
+<area shape="poly" title=" " alt="" coords="545,45,511,45,511,39,545,39"/>
+<area shape="rect" href="menu_8cpp.html#a993eb6808f1aad2a23a8da25276e2aef" title=" " alt="" coords="207,29,321,55"/>
+<area shape="poly" title=" " alt="" coords="356,45,322,45,322,39,356,39"/>
+<area shape="rect" href="menu_8cpp.html#aeb20a78f27f5e86fee264aab32ceaa15" title="Boucle principale : affiche le menu et lance l&#39;action choisie." alt="" coords="108,29,159,55"/>
+<area shape="poly" title=" " alt="" coords="193,45,159,45,159,39,193,39"/>
+<area shape="rect" href="main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title="Initialise le hasard et la console, puis lance le menu." alt="" coords="5,29,60,55"/>
+<area shape="poly" title=" " alt="" coords="94,45,60,45,60,39,94,39"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a922a78ede70e06aa143ac0f7eb48253e" name="a922a78ede70e06aa143ac0f7eb48253e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a922a78ede70e06aa143ac0f7eb48253e">&#9670;&#160;</a></span>drapeauAccessible()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static bool drapeauAccessible </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="type_8h.html#ae204457ea87f70dff02fa99855b711ed">matrice2D</a>&#160;</td>
+          <td class="paramname"><em>grille</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structposition.html">position</a> &amp;&#160;</td>
+          <td class="paramname"><em>depart</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structposition.html">position</a> &amp;&#160;</td>
+          <td class="paramname"><em>drapeau</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+Voici le graphe d'appel pour cette fonction :</div>
+<div class="dyncontent">
+<div class="center"><img src="labyrinthe_8cpp_a922a78ede70e06aa143ac0f7eb48253e_cgraph.png" border="0" usemap="#alabyrinthe_8cpp_a922a78ede70e06aa143ac0f7eb48253e_cgraph" alt=""/></div>
+<map name="alabyrinthe_8cpp_a922a78ede70e06aa143ac0f7eb48253e_cgraph" id="alabyrinthe_8cpp_a922a78ede70e06aa143ac0f7eb48253e_cgraph">
+<area shape="rect" title=" " alt="" coords="5,31,149,56"/>
+<area shape="rect" href="chemin_8cpp.html#af368f01ed581fe305c4167ba02e0cd50" title="Calcule la distance a pied de chaque case (parcours en largeur)" alt="" coords="197,5,335,31"/>
+<area shape="poly" title=" " alt="" coords="149,31,183,26,184,32,150,36"/>
+<area shape="rect" href="chemin_8cpp.html#ae9e0c0cc387c9c2e2037b56a45ec0435" title="Teste si une case est dans la grille et n&#39;est ni un mur ni une porte." alt="" coords="383,31,457,56"/>
+<area shape="poly" title=" " alt="" coords="150,41,369,41,369,46,150,46"/>
+<area shape="poly" title=" " alt="" coords="335,27,370,32,369,38,335,32"/>
+</map>
+</div>
+<div class="dynheader">
+Voici le graphe des appelants de cette fonction :</div>
+<div class="dyncontent">
+<div class="center"><img src="labyrinthe_8cpp_a922a78ede70e06aa143ac0f7eb48253e_icgraph.png" border="0" usemap="#alabyrinthe_8cpp_a922a78ede70e06aa143ac0f7eb48253e_icgraph" alt=""/></div>
+<map name="alabyrinthe_8cpp_a922a78ede70e06aa143ac0f7eb48253e_icgraph" id="alabyrinthe_8cpp_a922a78ede70e06aa143ac0f7eb48253e_icgraph">
+<area shape="rect" title=" " alt="" coords="535,31,679,56"/>
+<area shape="rect" href="labyrinthe_8cpp.html#a7976c63df2d8de8e1c4369961190877d" title="Charge un niveau depuis un fichier YAML." alt="" coords="380,31,487,56"/>
+<area shape="poly" title=" " alt="" coords="521,46,487,46,487,41,521,41"/>
+<area shape="rect" href="menu_8cpp.html#aa9dba7c7ab23a78352690f1df0514368" title=" " alt="" coords="207,5,332,31"/>
+<area shape="poly" title=" " alt="" coords="366,36,332,30,333,25,367,30"/>
+<area shape="rect" href="menu_8cpp.html#a5586ac2d6009ffa967b40db713e44a75" title=" " alt="" coords="220,55,319,80"/>
+<area shape="poly" title=" " alt="" coords="366,56,319,63,319,58,366,51"/>
+<area shape="rect" href="menu_8cpp.html#aeb20a78f27f5e86fee264aab32ceaa15" title="Boucle principale : affiche le menu et lance l&#39;action choisie." alt="" coords="108,31,159,56"/>
+<area shape="poly" title=" " alt="" coords="194,35,159,41,158,36,193,30"/>
+<area shape="rect" href="main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title="Initialise le hasard et la console, puis lance le menu." alt="" coords="5,31,60,56"/>
+<area shape="poly" title=" " alt="" coords="94,46,60,46,60,41,94,41"/>
+<area shape="poly" title=" " alt="" coords="206,59,158,50,159,45,207,54"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="aa8f191488f0f1d8208bced2d06b76eac" name="aa8f191488f0f1d8208bced2d06b76eac"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa8f191488f0f1d8208bced2d06b76eac">&#9670;&#160;</a></span>drapeauEquitable()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static <a class="el" href="structposition.html">position</a> drapeauEquitable </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structcarte.html">carte</a> &amp;&#160;</td>
+          <td class="paramname"><em>laCarte</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+Voici le graphe d'appel pour cette fonction :</div>
+<div class="dyncontent">
+<div class="center"><img src="labyrinthe_8cpp_aa8f191488f0f1d8208bced2d06b76eac_cgraph.png" border="0" usemap="#alabyrinthe_8cpp_aa8f191488f0f1d8208bced2d06b76eac_cgraph" alt=""/></div>
+<map name="alabyrinthe_8cpp_aa8f191488f0f1d8208bced2d06b76eac_cgraph" id="alabyrinthe_8cpp_aa8f191488f0f1d8208bced2d06b76eac_cgraph">
+<area shape="rect" title=" " alt="" coords="5,5,141,31"/>
+<area shape="rect" href="chemin_8cpp.html#af368f01ed581fe305c4167ba02e0cd50" title="Calcule la distance a pied de chaque case (parcours en largeur)" alt="" coords="189,5,327,31"/>
+<area shape="poly" title=" " alt="" coords="141,15,176,15,176,21,141,21"/>
+<area shape="rect" href="chemin_8cpp.html#ae9e0c0cc387c9c2e2037b56a45ec0435" title="Teste si une case est dans la grille et n&#39;est ni un mur ni une porte." alt="" coords="375,5,449,31"/>
+<area shape="poly" title=" " alt="" coords="327,15,361,15,361,21,327,21"/>
+</map>
+</div>
+<div class="dynheader">
+Voici le graphe des appelants de cette fonction :</div>
+<div class="dyncontent">
+<div class="center"><img src="labyrinthe_8cpp_aa8f191488f0f1d8208bced2d06b76eac_icgraph.png" border="0" usemap="#alabyrinthe_8cpp_aa8f191488f0f1d8208bced2d06b76eac_icgraph" alt=""/></div>
+<map name="alabyrinthe_8cpp_aa8f191488f0f1d8208bced2d06b76eac_icgraph" id="alabyrinthe_8cpp_aa8f191488f0f1d8208bced2d06b76eac_icgraph">
+<area shape="rect" title=" " alt="" coords="559,5,695,31"/>
+<area shape="rect" href="labyrinthe_8cpp.html#a23cf0ab2a67f308a017047c5da3566e6" title="Genere un labyrinthe aleatoire avec gardes, bonus et teleporteurs." alt="" coords="369,5,511,31"/>
+<area shape="poly" title=" " alt="" coords="545,21,511,21,511,15,545,15"/>
+<area shape="rect" href="menu_8cpp.html#a993eb6808f1aad2a23a8da25276e2aef" title=" " alt="" coords="207,5,321,31"/>
+<area shape="poly" title=" " alt="" coords="356,21,322,21,322,15,356,15"/>
+<area shape="rect" href="menu_8cpp.html#aeb20a78f27f5e86fee264aab32ceaa15" title="Boucle principale : affiche le menu et lance l&#39;action choisie." alt="" coords="108,5,159,31"/>
+<area shape="poly" title=" " alt="" coords="193,21,159,21,159,15,193,15"/>
+<area shape="rect" href="main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title="Initialise le hasard et la console, puis lance le menu." alt="" coords="5,5,60,31"/>
+<area shape="poly" title=" " alt="" coords="94,21,60,21,60,15,94,15"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a869aab2d2b73528abe6dd4e9b53c0c32" name="a869aab2d2b73528abe6dd4e9b53c0c32"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a869aab2d2b73528abe6dd4e9b53c0c32">&#9670;&#160;</a></span>estValide()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool estValide </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="type_8h.html#ae204457ea87f70dff02fa99855b711ed">matrice2D</a> &amp;&#160;</td>
+          <td class="paramname"><em>mat</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>lig</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>col</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Teste si une case peut etre creusee (interieur de la grille et encore un mur) </p>
+<dl class="params"><dt>Paramètres</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">mat</td><td>: la grille </td></tr>
+    <tr><td class="paramname">lig</td><td>: numero de ligne </td></tr>
+    <tr><td class="paramname">col</td><td>: numero de colonne </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Renvoie</dt><dd>true si la case peut etre creusee </dd></dl>
+<div class="dynheader">
+Voici le graphe des appelants de cette fonction :</div>
+<div class="dyncontent">
+<div class="center"><img src="labyrinthe_8cpp_a869aab2d2b73528abe6dd4e9b53c0c32_icgraph.png" border="0" usemap="#alabyrinthe_8cpp_a869aab2d2b73528abe6dd4e9b53c0c32_icgraph" alt=""/></div>
+<map name="alabyrinthe_8cpp_a869aab2d2b73528abe6dd4e9b53c0c32_icgraph" id="alabyrinthe_8cpp_a869aab2d2b73528abe6dd4e9b53c0c32_icgraph">
+<area shape="rect" title="Teste si une case peut etre creusee (interieur de la grille et encore un mur)" alt="" coords="575,29,657,55"/>
+<area shape="rect" href="labyrinthe_8cpp.html#a10e21cd2a6504beb31c251b1f5df1726" title=" " alt="" coords="456,29,527,55"/>
+<area shape="poly" title=" " alt="" coords="561,45,527,45,527,39,561,39"/>
+<area shape="poly" title=" " alt="" coords="512,18,506,11,491,8,479,10,472,14,471,20,475,28,470,30,466,21,468,11,477,5,491,3,508,6,516,14"/>
+<area shape="rect" href="labyrinthe_8cpp.html#a23cf0ab2a67f308a017047c5da3566e6" title="Genere un labyrinthe aleatoire avec gardes, bonus et teleporteurs." alt="" coords="267,29,408,55"/>
+<area shape="poly" title=" " alt="" coords="442,45,408,45,408,39,442,39"/>
+<area shape="rect" href="menu_8cpp.html#a993eb6808f1aad2a23a8da25276e2aef" title=" " alt="" coords="104,29,219,55"/>
+<area shape="poly" title=" " alt="" coords="253,45,219,45,219,39,253,39"/>
+<area shape="rect" href="menu_8cpp.html#aeb20a78f27f5e86fee264aab32ceaa15" title="Boucle principale : affiche le menu et lance l&#39;action choisie." alt="" coords="5,29,56,55"/>
+<area shape="poly" title=" " alt="" coords="91,45,56,45,56,39,91,39"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a23cf0ab2a67f308a017047c5da3566e6" name="a23cf0ab2a67f308a017047c5da3566e6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a23cf0ab2a67f308a017047c5da3566e6">&#9670;&#160;</a></span>genererLabyrinthe()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void genererLabyrinthe </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structcarte.html">carte</a> &amp;&#160;</td>
+          <td class="paramname"><em>laCarte</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">unsigned&#160;</td>
+          <td class="paramname"><em>nbLignes</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">unsigned&#160;</td>
+          <td class="paramname"><em>nbColonnes</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">unsigned&#160;</td>
+          <td class="paramname"><em>nbJoueurs</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structparametres.html">parametres</a> &amp;&#160;</td>
+          <td class="paramname"><em>params</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Genere un labyrinthe aleatoire avec gardes, bonus et teleporteurs. </p>
+<dl class="params"><dt>Paramètres</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">laCarte</td><td>: la carte a remplir </td></tr>
+    <tr><td class="paramname">nbLignes</td><td>: nombre de lignes demande (corrige : impair, entre kTailleMin et kTailleMax) </td></tr>
+    <tr><td class="paramname">nbColonnes</td><td>: nombre de colonnes demande (meme correction) </td></tr>
+    <tr><td class="paramname">nbJoueurs</td><td>: avec 2 joueurs, le drapeau est place a distance a peu pres egale </td></tr>
+    <tr><td class="paramname">params</td><td>: le symbole du drapeau </td></tr>
+  </table>
+  </dd>
+</dl>
+<div class="dynheader">
+Voici le graphe d'appel pour cette fonction :</div>
+<div class="dyncontent">
+<div class="center"><img src="labyrinthe_8cpp_a23cf0ab2a67f308a017047c5da3566e6_cgraph.png" border="0" usemap="#alabyrinthe_8cpp_a23cf0ab2a67f308a017047c5da3566e6_cgraph" alt=""/></div>
+<map name="alabyrinthe_8cpp_a23cf0ab2a67f308a017047c5da3566e6_cgraph" id="alabyrinthe_8cpp_a23cf0ab2a67f308a017047c5da3566e6_cgraph">
+<area shape="rect" title="Genere un labyrinthe aleatoire avec gardes, bonus et teleporteurs." alt="" coords="5,104,147,129"/>
+<area shape="rect" href="labyrinthe_8cpp.html#ab00ba3ab5963dffefb6c4a60cc6167b0" title=" " alt="" coords="197,5,328,31"/>
+<area shape="poly" title=" " alt="" coords="93,102,138,71,193,40,208,33,210,38,196,44,141,76,96,106"/>
+<area shape="rect" href="labyrinthe_8cpp.html#a8f8d3f7a88313a1d996deaa4df863cf8" title=" " alt="" coords="209,55,316,80"/>
+<area shape="poly" title=" " alt="" coords="124,101,200,81,201,86,125,107"/>
+<area shape="rect" href="labyrinthe_8cpp.html#a10e21cd2a6504beb31c251b1f5df1726" title=" " alt="" coords="227,177,298,203"/>
+<area shape="poly" title=" " alt="" coords="110,127,217,170,215,175,108,132"/>
+<area shape="rect" href="labyrinthe_8cpp.html#aa8f191488f0f1d8208bced2d06b76eac" title=" " alt="" coords="195,104,331,129"/>
+<area shape="poly" title=" " alt="" coords="147,114,181,114,181,119,147,119"/>
+<area shape="rect" href="labyrinthe_8cpp.html#a9b69f5c4bbf0d31599ac6ce989540826" title=" " alt="" coords="195,227,330,252"/>
+<area shape="poly" title=" " alt="" coords="92,128,136,169,196,213,208,219,205,224,193,218,132,173,88,132"/>
+<area shape="rect" href="chemin_8cpp.html#af368f01ed581fe305c4167ba02e0cd50" title="Calcule la distance a pied de chaque case (parcours en largeur)" alt="" coords="379,85,516,111"/>
+<area shape="poly" title=" " alt="" coords="303,28,332,40,410,77,408,81,330,44,301,33"/>
+<area shape="rect" href="chemin_8cpp.html#ae9e0c0cc387c9c2e2037b56a45ec0435" title="Teste si une case est dans la grille et n&#39;est ni un mur ni une porte." alt="" coords="564,85,639,111"/>
+<area shape="poly" title=" " alt="" coords="516,95,550,95,550,101,516,101"/>
+<area shape="poly" title=" " alt="" coords="232,179,226,169,229,159,242,153,263,151,288,154,299,163,295,167,286,159,263,156,243,158,233,163,231,168,236,176"/>
+<area shape="rect" href="labyrinthe_8cpp.html#a869aab2d2b73528abe6dd4e9b53c0c32" title="Teste si une case peut etre creusee (interieur de la grille et encore un mur)" alt="" coords="406,147,489,172"/>
+<area shape="poly" title=" " alt="" coords="298,182,392,166,393,171,299,187"/>
+<area shape="rect" href="labyrinthe_8cpp.html#ad0164c6aa8a06e94637cdc9f6166e933" title=" " alt="" coords="405,196,489,221"/>
+<area shape="poly" title=" " alt="" coords="299,191,392,200,391,206,298,196"/>
+<area shape="poly" title=" " alt="" coords="330,107,365,104,366,109,331,112"/>
+</map>
+</div>
+<div class="dynheader">
+Voici le graphe des appelants de cette fonction :</div>
+<div class="dyncontent">
+<div class="center"><img src="labyrinthe_8cpp_a23cf0ab2a67f308a017047c5da3566e6_icgraph.png" border="0" usemap="#alabyrinthe_8cpp_a23cf0ab2a67f308a017047c5da3566e6_icgraph" alt=""/></div>
+<map name="alabyrinthe_8cpp_a23cf0ab2a67f308a017047c5da3566e6_icgraph" id="alabyrinthe_8cpp_a23cf0ab2a67f308a017047c5da3566e6_icgraph">
+<area shape="rect" title="Genere un labyrinthe aleatoire avec gardes, bonus et teleporteurs." alt="" coords="369,5,511,31"/>
+<area shape="rect" href="menu_8cpp.html#a993eb6808f1aad2a23a8da25276e2aef" title=" " alt="" coords="207,5,321,31"/>
+<area shape="poly" title=" " alt="" coords="356,21,322,21,322,15,356,15"/>
+<area shape="rect" href="menu_8cpp.html#aeb20a78f27f5e86fee264aab32ceaa15" title="Boucle principale : affiche le menu et lance l&#39;action choisie." alt="" coords="108,5,159,31"/>
+<area shape="poly" title=" " alt="" coords="193,21,159,21,159,15,193,15"/>
+<area shape="rect" href="main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title="Initialise le hasard et la console, puis lance le menu." alt="" coords="5,5,60,31"/>
+<area shape="poly" title=" " alt="" coords="94,21,60,21,60,15,94,15"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a7976c63df2d8de8e1c4369961190877d" name="a7976c63df2d8de8e1c4369961190877d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7976c63df2d8de8e1c4369961190877d">&#9670;&#160;</a></span>initJeuFichier()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool initJeuFichier </td>
+          <td>(</td>
+          <td class="paramtype">const string &amp;&#160;</td>
+          <td class="paramname"><em>nomFichier</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="structcarte.html">carte</a> &amp;&#160;</td>
+          <td class="paramname"><em>laCarte</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structparametres.html">parametres</a> &amp;&#160;</td>
+          <td class="paramname"><em>params</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Charge un niveau depuis un fichier YAML. </p>
+<dl class="params"><dt>Paramètres</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">nomFichier</td><td>: le fichier du niveau </td></tr>
+    <tr><td class="paramname">laCarte</td><td>: la carte a remplir </td></tr>
+    <tr><td class="paramname">params</td><td>: le symbole du drapeau </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Renvoie</dt><dd>true si le fichier est valide (sinon un message est affiche) </dd></dl>
+<div class="dynheader">
+Voici le graphe d'appel pour cette fonction :</div>
+<div class="dyncontent">
+<div class="center"><img src="labyrinthe_8cpp_a7976c63df2d8de8e1c4369961190877d_cgraph.png" border="0" usemap="#alabyrinthe_8cpp_a7976c63df2d8de8e1c4369961190877d_cgraph" alt=""/></div>
+<map name="alabyrinthe_8cpp_a7976c63df2d8de8e1c4369961190877d_cgraph" id="alabyrinthe_8cpp_a7976c63df2d8de8e1c4369961190877d_cgraph">
+<area shape="rect" title="Charge un niveau depuis un fichier YAML." alt="" coords="5,156,112,181"/>
+<area shape="rect" href="labyrinthe_8cpp.html#aae43378629f35194f489b13c8584dd9e" title=" " alt="" coords="160,32,315,57"/>
+<area shape="poly" title=" " alt="" coords="67,154,104,111,130,87,159,66,170,60,172,65,161,71,133,91,108,115,71,158"/>
+<area shape="rect" href="labyrinthe_8cpp.html#a922a78ede70e06aa143ac0f7eb48253e" title=" " alt="" coords="165,81,309,107"/>
+<area shape="poly" title=" " alt="" coords="89,153,193,110,195,114,91,158"/>
+<area shape="rect" href="labyrinthe_8cpp.html#a903a58f19438bd9b2b76999af9b550d8" title=" " alt="" coords="194,156,281,181"/>
+<area shape="poly" title=" " alt="" coords="112,166,180,166,180,171,112,171"/>
+<area shape="rect" href="labyrinthe_8cpp.html#ad4433cbd7daf82fc9f3f521d1af93ec5" title=" " alt="" coords="198,205,277,231"/>
+<area shape="poly" title=" " alt="" coords="106,179,186,201,184,206,105,184"/>
+<area shape="rect" href="jeu_8cpp.html#a92d651087e88823543c2ea8644c48d3e" title="Teste si deux positions sont identiques." alt="" coords="179,255,295,280"/>
+<area shape="poly" title=" " alt="" coords="76,180,114,209,161,240,178,247,176,252,159,244,110,214,73,184"/>
+<area shape="rect" href="chemin_8cpp.html#af368f01ed581fe305c4167ba02e0cd50" title="Calcule la distance a pied de chaque case (parcours en largeur)" alt="" coords="383,5,521,31"/>
+<area shape="poly" title=" " alt="" coords="277,79,314,66,362,48,402,33,403,38,364,52,316,71,279,84"/>
+<area shape="rect" href="chemin_8cpp.html#ae9e0c0cc387c9c2e2037b56a45ec0435" title="Teste si une case est dans la grille et n&#39;est ni un mur ni une porte." alt="" coords="589,31,664,56"/>
+<area shape="poly" title=" " alt="" coords="309,82,575,47,576,52,310,87"/>
+<area shape="poly" title=" " alt="" coords="521,25,576,33,576,39,520,31"/>
+<area shape="rect" href="yaml_8cpp.html#a9a62bf4c581b360eec0c62a70a8d5f53" title="Teste si un texte est un nombre entier positif." alt="" coords="405,107,499,132"/>
+<area shape="poly" title=" " alt="" coords="280,156,390,131,391,136,282,161"/>
+<area shape="rect" href="yaml_8cpp.html#a132f399b87b483094510c1e0f988836d" title="Enleve les espaces au debut et a la fin d&#39;un texte." alt="" coords="413,205,491,231"/>
+<area shape="poly" title=" " alt="" coords="282,176,401,204,399,209,280,181"/>
+<area shape="rect" href="yaml_8cpp.html#aaa992fe972e94656e986a49ab4beb341" title="[IA] Enleve la marque UTF&#45;8 (BOM) au debut d&#39;une ligne" alt="" coords="393,156,511,181"/>
+<area shape="poly" title=" " alt="" coords="281,166,379,166,379,171,281,171"/>
+<area shape="poly" title=" " alt="" coords="277,215,400,215,400,221,277,221"/>
+<area shape="rect" href="yaml_8cpp.html#aed07c97d6c875cb4ae57167486e9c552" title="Enleve le retour chariot final d&#39;une ligne (fichiers crees sous Windows)" alt="" coords="363,255,541,280"/>
+<area shape="poly" title=" " alt="" coords="278,224,384,249,383,254,276,230"/>
+</map>
+</div>
+<div class="dynheader">
+Voici le graphe des appelants de cette fonction :</div>
+<div class="dyncontent">
+<div class="center"><img src="labyrinthe_8cpp_a7976c63df2d8de8e1c4369961190877d_icgraph.png" border="0" usemap="#alabyrinthe_8cpp_a7976c63df2d8de8e1c4369961190877d_icgraph" alt=""/></div>
+<map name="alabyrinthe_8cpp_a7976c63df2d8de8e1c4369961190877d_icgraph" id="alabyrinthe_8cpp_a7976c63df2d8de8e1c4369961190877d_icgraph">
+<area shape="rect" title="Charge un niveau depuis un fichier YAML." alt="" coords="380,31,487,56"/>
+<area shape="rect" href="menu_8cpp.html#aa9dba7c7ab23a78352690f1df0514368" title=" " alt="" coords="207,5,332,31"/>
+<area shape="poly" title=" " alt="" coords="366,36,332,30,333,25,367,30"/>
+<area shape="rect" href="menu_8cpp.html#a5586ac2d6009ffa967b40db713e44a75" title=" " alt="" coords="220,55,319,80"/>
+<area shape="poly" title=" " alt="" coords="366,56,319,63,319,58,366,51"/>
+<area shape="rect" href="menu_8cpp.html#aeb20a78f27f5e86fee264aab32ceaa15" title="Boucle principale : affiche le menu et lance l&#39;action choisie." alt="" coords="108,31,159,56"/>
+<area shape="poly" title=" " alt="" coords="194,35,159,41,158,36,193,30"/>
+<area shape="rect" href="main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title="Initialise le hasard et la console, puis lance le menu." alt="" coords="5,31,60,56"/>
+<area shape="poly" title=" " alt="" coords="94,46,60,46,60,41,94,41"/>
+<area shape="poly" title=" " alt="" coords="206,59,158,50,159,45,207,54"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a903a58f19438bd9b2b76999af9b550d8" name="a903a58f19438bd9b2b76999af9b550d8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a903a58f19438bd9b2b76999af9b550d8">&#9670;&#160;</a></span>lireEnTete()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static bool lireEnTete </td>
+          <td>(</td>
+          <td class="paramtype">ifstream &amp;&#160;</td>
+          <td class="paramname"><em>ifs</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="structenTete.html">enTete</a> &amp;&#160;</td>
+          <td class="paramname"><em>valeurs</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+Voici le graphe d'appel pour cette fonction :</div>
+<div class="dyncontent">
+<div class="center"><img src="labyrinthe_8cpp_a903a58f19438bd9b2b76999af9b550d8_cgraph.png" border="0" usemap="#alabyrinthe_8cpp_a903a58f19438bd9b2b76999af9b550d8_cgraph" alt=""/></div>
+<map name="alabyrinthe_8cpp_a903a58f19438bd9b2b76999af9b550d8_cgraph" id="alabyrinthe_8cpp_a903a58f19438bd9b2b76999af9b550d8_cgraph">
+<area shape="rect" title=" " alt="" coords="5,55,92,80"/>
+<area shape="rect" href="yaml_8cpp.html#a9a62bf4c581b360eec0c62a70a8d5f53" title="Teste si un texte est un nombre entier positif." alt="" coords="152,5,247,31"/>
+<area shape="poly" title=" " alt="" coords="87,52,146,33,147,38,89,57"/>
+<area shape="rect" href="yaml_8cpp.html#a132f399b87b483094510c1e0f988836d" title="Enleve les espaces au debut et a la fin d&#39;un texte." alt="" coords="161,55,238,80"/>
+<area shape="poly" title=" " alt="" coords="92,65,147,65,147,70,92,70"/>
+<area shape="rect" href="yaml_8cpp.html#aaa992fe972e94656e986a49ab4beb341" title="[IA] Enleve la marque UTF&#45;8 (BOM) au debut d&#39;une ligne" alt="" coords="140,104,259,129"/>
+<area shape="poly" title=" " alt="" coords="89,78,147,97,146,102,87,83"/>
+</map>
+</div>
+<div class="dynheader">
+Voici le graphe des appelants de cette fonction :</div>
+<div class="dyncontent">
+<div class="center"><img src="labyrinthe_8cpp_a903a58f19438bd9b2b76999af9b550d8_icgraph.png" border="0" usemap="#alabyrinthe_8cpp_a903a58f19438bd9b2b76999af9b550d8_icgraph" alt=""/></div>
+<map name="alabyrinthe_8cpp_a903a58f19438bd9b2b76999af9b550d8_icgraph" id="alabyrinthe_8cpp_a903a58f19438bd9b2b76999af9b550d8_icgraph">
+<area shape="rect" title=" " alt="" coords="535,31,621,56"/>
+<area shape="rect" href="labyrinthe_8cpp.html#a7976c63df2d8de8e1c4369961190877d" title="Charge un niveau depuis un fichier YAML." alt="" coords="380,31,487,56"/>
+<area shape="poly" title=" " alt="" coords="521,46,487,46,487,41,521,41"/>
+<area shape="rect" href="menu_8cpp.html#aa9dba7c7ab23a78352690f1df0514368" title=" " alt="" coords="207,5,332,31"/>
+<area shape="poly" title=" " alt="" coords="366,36,332,30,333,25,367,30"/>
+<area shape="rect" href="menu_8cpp.html#a5586ac2d6009ffa967b40db713e44a75" title=" " alt="" coords="220,55,319,80"/>
+<area shape="poly" title=" " alt="" coords="366,56,319,63,319,58,366,51"/>
+<area shape="rect" href="menu_8cpp.html#aeb20a78f27f5e86fee264aab32ceaa15" title="Boucle principale : affiche le menu et lance l&#39;action choisie." alt="" coords="108,31,159,56"/>
+<area shape="poly" title=" " alt="" coords="194,35,159,41,158,36,193,30"/>
+<area shape="rect" href="main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title="Initialise le hasard et la console, puis lance le menu." alt="" coords="5,31,60,56"/>
+<area shape="poly" title=" " alt="" coords="94,46,60,46,60,41,94,41"/>
+<area shape="poly" title=" " alt="" coords="206,59,158,50,159,45,207,54"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="ad4433cbd7daf82fc9f3f521d1af93ec5" name="ad4433cbd7daf82fc9f3f521d1af93ec5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad4433cbd7daf82fc9f3f521d1af93ec5">&#9670;&#160;</a></span>lireGrille()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static bool lireGrille </td>
+          <td>(</td>
+          <td class="paramtype">ifstream &amp;&#160;</td>
+          <td class="paramname"><em>ifs</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">unsigned&#160;</td>
+          <td class="paramname"><em>nbLignes</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">unsigned&#160;</td>
+          <td class="paramname"><em>nbColonnes</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="structcarte.html">carte</a> &amp;&#160;</td>
+          <td class="paramname"><em>laCarte</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+Voici le graphe d'appel pour cette fonction :</div>
+<div class="dyncontent">
+<div class="center"><img src="labyrinthe_8cpp_ad4433cbd7daf82fc9f3f521d1af93ec5_cgraph.png" border="0" usemap="#alabyrinthe_8cpp_ad4433cbd7daf82fc9f3f521d1af93ec5_cgraph" alt=""/></div>
+<map name="alabyrinthe_8cpp_ad4433cbd7daf82fc9f3f521d1af93ec5_cgraph" id="alabyrinthe_8cpp_ad4433cbd7daf82fc9f3f521d1af93ec5_cgraph">
+<area shape="rect" title=" " alt="" coords="5,31,84,56"/>
+<area shape="rect" href="yaml_8cpp.html#a132f399b87b483094510c1e0f988836d" title="Enleve les espaces au debut et a la fin d&#39;un texte." alt="" coords="183,5,260,31"/>
+<area shape="poly" title=" " alt="" coords="84,35,169,23,170,28,85,40"/>
+<area shape="rect" href="yaml_8cpp.html#aed07c97d6c875cb4ae57167486e9c552" title="Enleve le retour chariot final d&#39;une ligne (fichiers crees sous Windows)" alt="" coords="132,55,311,80"/>
+<area shape="poly" title=" " alt="" coords="85,46,119,51,118,56,84,51"/>
+</map>
+</div>
+<div class="dynheader">
+Voici le graphe des appelants de cette fonction :</div>
+<div class="dyncontent">
+<div class="center"><img src="labyrinthe_8cpp_ad4433cbd7daf82fc9f3f521d1af93ec5_icgraph.png" border="0" usemap="#alabyrinthe_8cpp_ad4433cbd7daf82fc9f3f521d1af93ec5_icgraph" alt=""/></div>
+<map name="alabyrinthe_8cpp_ad4433cbd7daf82fc9f3f521d1af93ec5_icgraph" id="alabyrinthe_8cpp_ad4433cbd7daf82fc9f3f521d1af93ec5_icgraph">
+<area shape="rect" title=" " alt="" coords="535,31,613,56"/>
+<area shape="rect" href="labyrinthe_8cpp.html#a7976c63df2d8de8e1c4369961190877d" title="Charge un niveau depuis un fichier YAML." alt="" coords="380,31,487,56"/>
+<area shape="poly" title=" " alt="" coords="521,46,487,46,487,41,521,41"/>
+<area shape="rect" href="menu_8cpp.html#aa9dba7c7ab23a78352690f1df0514368" title=" " alt="" coords="207,5,332,31"/>
+<area shape="poly" title=" " alt="" coords="366,36,332,30,333,25,367,30"/>
+<area shape="rect" href="menu_8cpp.html#a5586ac2d6009ffa967b40db713e44a75" title=" " alt="" coords="220,55,319,80"/>
+<area shape="poly" title=" " alt="" coords="366,56,319,63,319,58,366,51"/>
+<area shape="rect" href="menu_8cpp.html#aeb20a78f27f5e86fee264aab32ceaa15" title="Boucle principale : affiche le menu et lance l&#39;action choisie." alt="" coords="108,31,159,56"/>
+<area shape="poly" title=" " alt="" coords="194,35,159,41,158,36,193,30"/>
+<area shape="rect" href="main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title="Initialise le hasard et la console, puis lance le menu." alt="" coords="5,31,60,56"/>
+<area shape="poly" title=" " alt="" coords="94,46,60,46,60,41,94,41"/>
+<area shape="poly" title=" " alt="" coords="206,59,158,50,159,45,207,54"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="ad0164c6aa8a06e94637cdc9f6166e933" name="ad0164c6aa8a06e94637cdc9f6166e933"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad0164c6aa8a06e94637cdc9f6166e933">&#9670;&#160;</a></span>melanger()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void melanger </td>
+          <td>(</td>
+          <td class="paramtype">vector&lt; unsigned &gt; &amp;&#160;</td>
+          <td class="paramname"><em>directions</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+Voici le graphe des appelants de cette fonction :</div>
+<div class="dyncontent">
+<div class="center"><img src="labyrinthe_8cpp_ad0164c6aa8a06e94637cdc9f6166e933_icgraph.png" border="0" usemap="#alabyrinthe_8cpp_ad0164c6aa8a06e94637cdc9f6166e933_icgraph" alt=""/></div>
+<map name="alabyrinthe_8cpp_ad0164c6aa8a06e94637cdc9f6166e933_icgraph" id="alabyrinthe_8cpp_ad0164c6aa8a06e94637cdc9f6166e933_icgraph">
+<area shape="rect" title=" " alt="" coords="575,29,659,55"/>
+<area shape="rect" href="labyrinthe_8cpp.html#a10e21cd2a6504beb31c251b1f5df1726" title=" " alt="" coords="456,29,527,55"/>
+<area shape="poly" title=" " alt="" coords="561,45,527,45,527,39,561,39"/>
+<area shape="poly" title=" " alt="" coords="512,18,506,11,491,8,479,10,472,14,471,20,474,28,470,30,465,21,468,11,477,5,491,3,509,6,516,14"/>
+<area shape="rect" href="labyrinthe_8cpp.html#a23cf0ab2a67f308a017047c5da3566e6" title="Genere un labyrinthe aleatoire avec gardes, bonus et teleporteurs." alt="" coords="267,29,408,55"/>
+<area shape="poly" title=" " alt="" coords="442,45,408,45,408,39,442,39"/>
+<area shape="rect" href="menu_8cpp.html#a993eb6808f1aad2a23a8da25276e2aef" title=" " alt="" coords="104,29,219,55"/>
+<area shape="poly" title=" " alt="" coords="253,45,219,45,219,39,253,39"/>
+<area shape="rect" href="menu_8cpp.html#aeb20a78f27f5e86fee264aab32ceaa15" title="Boucle principale : affiche le menu et lance l&#39;action choisie." alt="" coords="5,29,56,55"/>
+<area shape="poly" title=" " alt="" coords="91,45,56,45,56,39,91,39"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a9b69f5c4bbf0d31599ac6ce989540826" name="a9b69f5c4bbf0d31599ac6ce989540826"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9b69f5c4bbf0d31599ac6ce989540826">&#9670;&#160;</a></span>prendreAuHasard()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static <a class="el" href="structposition.html">position</a> prendreAuHasard </td>
+          <td>(</td>
+          <td class="paramtype">vector&lt; <a class="el" href="structposition.html">position</a> &gt; &amp;&#160;</td>
+          <td class="paramname"><em>cases</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+Voici le graphe des appelants de cette fonction :</div>
+<div class="dyncontent">
+<div class="center"><img src="labyrinthe_8cpp_a9b69f5c4bbf0d31599ac6ce989540826_icgraph.png" border="0" usemap="#alabyrinthe_8cpp_a9b69f5c4bbf0d31599ac6ce989540826_icgraph" alt=""/></div>
+<map name="alabyrinthe_8cpp_a9b69f5c4bbf0d31599ac6ce989540826_icgraph" id="alabyrinthe_8cpp_a9b69f5c4bbf0d31599ac6ce989540826_icgraph">
+<area shape="rect" title=" " alt="" coords="559,5,693,31"/>
+<area shape="rect" href="labyrinthe_8cpp.html#a23cf0ab2a67f308a017047c5da3566e6" title="Genere un labyrinthe aleatoire avec gardes, bonus et teleporteurs." alt="" coords="369,5,511,31"/>
+<area shape="poly" title=" " alt="" coords="545,21,511,21,511,15,545,15"/>
+<area shape="rect" href="menu_8cpp.html#a993eb6808f1aad2a23a8da25276e2aef" title=" " alt="" coords="207,5,321,31"/>
+<area shape="poly" title=" " alt="" coords="356,21,322,21,322,15,356,15"/>
+<area shape="rect" href="menu_8cpp.html#aeb20a78f27f5e86fee264aab32ceaa15" title="Boucle principale : affiche le menu et lance l&#39;action choisie." alt="" coords="108,5,159,31"/>
+<area shape="poly" title=" " alt="" coords="193,21,159,21,159,15,193,15"/>
+<area shape="rect" href="main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title="Initialise le hasard et la console, puis lance le menu." alt="" coords="5,5,60,31"/>
+<area shape="poly" title=" " alt="" coords="94,21,60,21,60,15,94,15"/>
+</map>
+</div>
+
+</div>
+</div>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Généré par&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+</small></address>
+</body>
+</html>

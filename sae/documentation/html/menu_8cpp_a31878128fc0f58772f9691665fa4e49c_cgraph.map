@@ -1,0 +1,29 @@
+<map id="enregistrerScore" name="enregistrerScore">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,203,135,228"/>
+<area shape="rect" id="Node000002" href="$affichage_8cpp.html#a22652578a517e77aa4a632d02788137b" title="Affiche le classement." alt="" coords="201,80,311,105"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="89,200,181,138,222,111,225,116,184,143,92,205"/>
+<area shape="rect" id="Node000006" href="$scores_8cpp.html#a8a3f69f7d6deecd20b12011ecded24cd" title="Ajoute un score, trie par nombre de coups croissant et garde les kNbMaxScores meilleurs." alt="" coords="204,153,308,179"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="118,200,193,180,194,185,119,205"/>
+<area shape="rect" id="Node000008" href="$scores_8cpp.html#a0490ac0797b841ff30a29f9259702cb1" title="Charge les scores depuis un fichier YAML." alt="" coords="199,203,313,228"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="135,213,185,213,185,218,135,218"/>
+<area shape="rect" id="Node000012" href="$menu_8cpp.html#a651f733b5fe64b9eb4c87efe5d35bc81" title=" " alt="" coords="207,252,305,277"/>
+<area shape="poly" id="edge12_Node000001_Node000012" title=" " alt="" coords="119,225,194,246,193,251,118,231"/>
+<area shape="rect" id="Node000013" href="$scores_8cpp.html#a489e73da3a02d8d4fa0a08ddf805bbc3" title="Écrit le classement dans un fichier YAML." alt="" coords="183,301,329,327"/>
+<area shape="poly" id="edge14_Node000001_Node000013" title=" " alt="" coords="89,226,131,255,184,286,201,294,199,299,181,291,128,260,86,230"/>
+<area shape="rect" id="Node000003" href="$affichage_8cpp.html#ae241cf89d39423f89bb8e65688e4c031" title="Change la couleur d&#39;ecriture." alt="" coords="401,5,472,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="286,77,376,40,390,34,393,39,378,44,288,82"/>
+<area shape="rect" id="Node000004" href="$constantes_8h.html#a1b010b9694f3acc35b02b0a667d99094" title=" " alt="" coords="403,55,470,80"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="310,82,389,71,390,76,311,88"/>
+<area shape="rect" id="Node000005" href="$constantes_8h.html#a63a18a31ab7815ab0d4eb5c133e5d1a5" title=" " alt="" coords="403,104,471,129"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="311,97,390,108,389,113,310,103"/>
+<area shape="rect" id="Node000007" href="$scores_8cpp.html#a3cd6f6ff58348b440f7ec2f8325c972b" title=" " alt="" coords="383,153,491,179"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="308,163,369,163,369,169,308,169"/>
+<area shape="poly" id="edge11_Node000008_Node000007" title=" " alt="" coords="302,200,375,180,376,185,304,205"/>
+<area shape="rect" id="Node000009" href="$yaml_8cpp.html#a9a62bf4c581b360eec0c62a70a8d5f53" title="Teste si un texte est un nombre entier positif." alt="" coords="389,203,484,228"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="314,213,375,213,375,218,314,218"/>
+<area shape="rect" id="Node000010" href="$yaml_8cpp.html#a132f399b87b483094510c1e0f988836d" title="Enleve les espaces au debut et a la fin d&#39;un texte." alt="" coords="398,301,475,327"/>
+<area shape="poly" id="edge9_Node000008_Node000010" title=" " alt="" coords="307,226,331,237,346,250,356,262,365,274,379,287,389,293,386,297,376,291,361,278,351,265,342,253,328,242,305,230"/>
+<area shape="rect" id="Node000011" href="$yaml_8cpp.html#aaa992fe972e94656e986a49ab4beb341" title="[IA] Enleve la marque UTF&#45;8 (BOM) au debut d&#39;une ligne" alt="" coords="377,252,496,277"/>
+<area shape="poly" id="edge10_Node000008_Node000011" title=" " alt="" coords="304,225,376,246,375,251,302,231"/>
+<area shape="poly" id="edge13_Node000012_Node000010" title=" " alt="" coords="304,275,385,297,384,303,302,280"/>
+</map>

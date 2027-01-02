@@ -1,0 +1,5 @@
+<map id="carte" name="carte">
+<area shape="rect" id="Node000001" title="Une carte : la grille et les positions de depart." alt="" coords="15,123,70,148"/>
+<area shape="rect" id="Node000002" href="$structposition.html" title="Une coordonnee dans la grille." alt="" coords="5,5,80,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="45,44,45,123,40,123,40,44"/>
+</map>

@@ -1,0 +1,5 @@
+<map id="voitJoueur" name="voitJoueur">
+<area shape="rect" id="Node000001" title="Teste si un garde voit un joueur : meme ligne ou colonne, assez pres, sans obstacle." alt="" coords="5,5,93,31"/>
+<area shape="rect" id="Node000002" href="$chemin_8cpp.html#ae9e0c0cc387c9c2e2037b56a45ec0435" title="Teste si une case est dans la grille et n&#39;est ni un mur ni une porte." alt="" coords="141,5,216,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="94,15,128,15,128,21,94,21"/>
+</map>

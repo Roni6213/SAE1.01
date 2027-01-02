@@ -1,0 +1,15 @@
+<map id="lireCaractere" name="lireCaractere">
+<area shape="rect" id="Node000001" title=" " alt="" coords="604,55,711,80"/>
+<area shape="rect" id="Node000002" href="$jeu_8cpp.html#a209d31bbbc1a88ed7783d0357b7e588b" title=" " alt="" coords="425,55,556,80"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="590,70,556,70,556,65,590,65"/>
+<area shape="rect" id="Node000003" href="$jeu_8cpp.html#af3facad10e05defa48d45b46eb9ebe7e" title="Lit une touche sans attendre la touche Entree." alt="" coords="319,55,377,80"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="411,70,378,70,378,65,411,65"/>
+<area shape="rect" id="Node000004" href="$partie_8cpp.html#aadb333617ca8e7d952f58e9e5ae1ccdc" title="Joue une carte jusqu&#39;a la victoire ou l&#39;abandon, a tour de role." alt="" coords="179,55,271,80"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="304,70,271,70,271,65,304,65"/>
+<area shape="rect" id="Node000005" href="$menu_8cpp.html#a993eb6808f1aad2a23a8da25276e2aef" title=" " alt="" coords="11,5,125,31"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="170,53,109,33,110,28,172,48"/>
+<area shape="rect" id="Node000008" href="$menu_8cpp.html#aa9dba7c7ab23a78352690f1df0514368" title=" " alt="" coords="5,55,131,80"/>
+<area shape="poly" id="edge5_Node000004_Node000008" title=" " alt="" coords="165,70,131,70,131,65,165,65"/>
+<area shape="rect" id="Node000009" href="$menu_8cpp.html#a5586ac2d6009ffa967b40db713e44a75" title=" " alt="" coords="19,104,117,129"/>
+<area shape="poly" id="edge6_Node000004_Node000009" title=" " alt="" coords="172,87,110,106,109,101,170,82"/>
+</map>

@@ -1,0 +1,125 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="fr">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Capture The Flag:  Fichier source de affichage.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Capture The Flag
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Généré par Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Recherche');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function() { init_codefold(0); });
+/* @license-end */
+</script>
+</div><!-- top -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Chargement...</div>
+<div class="SRStatus" id="Searching">Recherche...</div>
+<div class="SRStatus" id="NoMatches">Aucune correspondance</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">affichage.h</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="affichage_8h.html">Aller à la documentation de ce fichier.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span> </div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#ifndef AFFICHAGE_H</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#define AFFICHAGE_H</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span> </div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="preprocessor">#include &lt;string&gt;</span></div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="preprocessor">#include &lt;vector&gt;</span></div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="preprocessor">#include &quot;<a class="code" href="type_8h.html">type.h</a>&quot;</span></div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="keyword">using namespace </span>std;</div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span> </div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span><span class="keywordtype">void</span> <a class="code hl_function" href="affichage_8h.html#a9d7e8af417b6d543da691e9c0e2f6f9f">clearScreen</a> ();</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span> </div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span><span class="keywordtype">void</span> <a class="code hl_function" href="affichage_8h.html#ae241cf89d39423f89bb8e65688e4c031">couleur</a> (<span class="keyword">const</span> <span class="keywordtype">unsigned</span> &amp; coul);</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span> </div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span><span class="keywordtype">void</span> <a class="code hl_function" href="affichage_8h.html#a17c4b9ffc324f9512c57f587803604c8">showmatrice2D</a> (<span class="keyword">const</span> <a class="code hl_struct" href="structcarte.html">carte</a> &amp; laCarte, <span class="keyword">const</span> vector&lt;joueur&gt; &amp; joueurs,</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>                    <span class="keywordtype">bool</span> nuit, <span class="keywordtype">bool</span> brouillard, <span class="keyword">const</span> <a class="code hl_struct" href="structparametres.html">parametres</a> &amp; params);</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span> </div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span><span class="keywordtype">void</span> <a class="code hl_function" href="affichage_8h.html#a77590881c160e52a46e7fc838793e58f">afficherHUD</a> (<span class="keyword">const</span> vector&lt;joueur&gt; &amp; joueurs, <span class="keywordtype">unsigned</span> actif,</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>                  <span class="keywordtype">unsigned</span> nbTours, <span class="keyword">const</span> <a class="code hl_struct" href="structparametres.html">parametres</a> &amp; params);</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span> </div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span><span class="keywordtype">void</span> <a class="code hl_function" href="affichage_8h.html#ab4ce73efb37dd498fc93d1b6f709fe00">afficherMenu</a> ();</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span> </div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span><span class="keywordtype">void</span> <a class="code hl_function" href="affichage_8h.html#a22652578a517e77aa4a632d02788137b">afficherTop10</a> (<span class="keyword">const</span> vector&lt;score&gt; &amp; listeScores);</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span> </div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span><span class="keywordtype">void</span> <a class="code hl_function" href="affichage_8h.html#a694299c3de7554d79a3b179757520fb6">afficherRegles</a> (<span class="keyword">const</span> <span class="keywordtype">string</span> &amp; nomFichier);</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span> </div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span><span class="keywordtype">void</span> <a class="code hl_function" href="affichage_8h.html#a8e77c0b960136ca85c198f178d0e9d38">afficherFinPartie</a> (<span class="keyword">const</span> vector&lt;joueur&gt; &amp; joueurs, <span class="keywordtype">unsigned</span> gagnant, <span class="keywordtype">unsigned</span> nbTours);</div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span> </div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span><span class="preprocessor">#endif </span><span class="comment">// AFFICHAGE_H</span></div>
+<div class="ttc" id="aaffichage_8h_html_a17c4b9ffc324f9512c57f587803604c8"><div class="ttname"><a href="affichage_8h.html#a17c4b9ffc324f9512c57f587803604c8">showmatrice2D</a></div><div class="ttdeci">void showmatrice2D(const carte &amp;laCarte, const vector&lt; joueur &gt; &amp;joueurs, bool nuit, bool brouillard, const parametres &amp;params)</div><div class="ttdoc">Affiche la grille, les joueurs et les gardes.</div><div class="ttdef"><b>Definition</b> affichage.cpp:68</div></div>
+<div class="ttc" id="aaffichage_8h_html_a22652578a517e77aa4a632d02788137b"><div class="ttname"><a href="affichage_8h.html#a22652578a517e77aa4a632d02788137b">afficherTop10</a></div><div class="ttdeci">void afficherTop10(const vector&lt; score &gt; &amp;listeScores)</div><div class="ttdoc">Affiche le classement.</div><div class="ttdef"><b>Definition</b> affichage.cpp:120</div></div>
+<div class="ttc" id="aaffichage_8h_html_a694299c3de7554d79a3b179757520fb6"><div class="ttname"><a href="affichage_8h.html#a694299c3de7554d79a3b179757520fb6">afficherRegles</a></div><div class="ttdeci">void afficherRegles(const string &amp;nomFichier)</div><div class="ttdoc">Affiche le fichier des regles.</div><div class="ttdef"><b>Definition</b> affichage.cpp:136</div></div>
+<div class="ttc" id="aaffichage_8h_html_a77590881c160e52a46e7fc838793e58f"><div class="ttname"><a href="affichage_8h.html#a77590881c160e52a46e7fc838793e58f">afficherHUD</a></div><div class="ttdeci">void afficherHUD(const vector&lt; joueur &gt; &amp;joueurs, unsigned actif, unsigned nbTours, const parametres &amp;params)</div><div class="ttdoc">Affiche le tour, le jour ou la nuit, les compteurs et les touches.</div><div class="ttdef"><b>Definition</b> affichage.cpp:94</div></div>
+<div class="ttc" id="aaffichage_8h_html_a8e77c0b960136ca85c198f178d0e9d38"><div class="ttname"><a href="affichage_8h.html#a8e77c0b960136ca85c198f178d0e9d38">afficherFinPartie</a></div><div class="ttdeci">void afficherFinPartie(const vector&lt; joueur &gt; &amp;joueurs, unsigned gagnant, unsigned nbTours)</div><div class="ttdoc">Affiche le bilan d'une partie gagnee.</div><div class="ttdef"><b>Definition</b> affichage.cpp:150</div></div>
+<div class="ttc" id="aaffichage_8h_html_a9d7e8af417b6d543da691e9c0e2f6f9f"><div class="ttname"><a href="affichage_8h.html#a9d7e8af417b6d543da691e9c0e2f6f9f">clearScreen</a></div><div class="ttdeci">void clearScreen()</div><div class="ttdoc">Efface le terminal.</div><div class="ttdef"><b>Definition</b> affichage.cpp:16</div></div>
+<div class="ttc" id="aaffichage_8h_html_ab4ce73efb37dd498fc93d1b6f709fe00"><div class="ttname"><a href="affichage_8h.html#ab4ce73efb37dd498fc93d1b6f709fe00">afficherMenu</a></div><div class="ttdeci">void afficherMenu()</div><div class="ttdoc">Affiche le menu principal.</div><div class="ttdef"><b>Definition</b> affichage.cpp:109</div></div>
+<div class="ttc" id="aaffichage_8h_html_ae241cf89d39423f89bb8e65688e4c031"><div class="ttname"><a href="affichage_8h.html#ae241cf89d39423f89bb8e65688e4c031">couleur</a></div><div class="ttdeci">void couleur(const unsigned &amp;coul)</div><div class="ttdoc">Change la couleur d'ecriture.</div><div class="ttdef"><b>Definition</b> affichage.cpp:20</div></div>
+<div class="ttc" id="astructcarte_html"><div class="ttname"><a href="structcarte.html">carte</a></div><div class="ttdoc">Une carte : la grille et les positions de depart.</div><div class="ttdef"><b>Definition</b> type.h:45</div></div>
+<div class="ttc" id="astructparametres_html"><div class="ttname"><a href="structparametres.html">parametres</a></div><div class="ttdoc">Les parametres de configuration du jeu.</div><div class="ttdef"><b>Definition</b> type.h:34</div></div>
+<div class="ttc" id="atype_8h_html"><div class="ttname"><a href="type_8h.html">type.h</a></div><div class="ttdoc">Types et structures de donnees du jeu.</div></div>
+</div><!-- fragment --></div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Généré par&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+</small></address>
+</body>
+</html>

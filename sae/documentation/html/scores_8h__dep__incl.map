@@ -1,0 +1,7 @@
+<map id="scores.h" name="scores.h">
+<area shape="rect" id="Node000001" title="Sauvegarde et chargement du classement Top 10 (YAML)" alt="" coords="67,5,143,31"/>
+<area shape="rect" id="Node000002" href="$menu_8cpp.html" title="Menu principal et saisies." alt="" coords="5,79,92,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="89,43,60,80,56,77,85,40"/>
+<area shape="rect" id="Node000003" href="$scores_8cpp.html" title="Sauvegarde et chargement du classement Top 10 (YAML)" alt="" coords="117,79,207,104"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="125,40,155,77,151,80,120,43"/>
+</map>

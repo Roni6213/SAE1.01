@@ -1,0 +1,12 @@
+<map id="estValide" name="estValide">
+<area shape="rect" id="Node000001" title="Teste si une case peut etre creusee (interieur de la grille et encore un mur)" alt="" coords="575,29,657,55"/>
+<area shape="rect" id="Node000002" href="$labyrinthe_8cpp.html#a10e21cd2a6504beb31c251b1f5df1726" title=" " alt="" coords="456,29,527,55"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="561,45,527,45,527,39,561,39"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="512,18,506,11,491,8,479,10,472,14,471,20,475,28,470,30,466,21,468,11,477,5,491,3,508,6,516,14"/>
+<area shape="rect" id="Node000003" href="$labyrinthe_8cpp.html#a23cf0ab2a67f308a017047c5da3566e6" title="Genere un labyrinthe aleatoire avec gardes, bonus et teleporteurs." alt="" coords="267,29,408,55"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="442,45,408,45,408,39,442,39"/>
+<area shape="rect" id="Node000004" href="$menu_8cpp.html#a993eb6808f1aad2a23a8da25276e2aef" title=" " alt="" coords="104,29,219,55"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="253,45,219,45,219,39,253,39"/>
+<area shape="rect" id="Node000005" href="$menu_8cpp.html#aeb20a78f27f5e86fee264aab32ceaa15" title="Boucle principale : affiche le menu et lance l&#39;action choisie." alt="" coords="5,29,56,55"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="91,45,56,45,56,39,91,39"/>
+</map>

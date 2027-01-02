@@ -1,0 +1,14 @@
+<map id="deplacerGardes" name="deplacerGardes">
+<area shape="rect" id="Node000001" title="Deplace chaque garde : vers un joueur qu&#39;il voit, sinon au hasard." alt="" coords="5,55,129,80"/>
+<area shape="rect" id="Node000002" href="$chemin_8cpp.html#a4e0cb104f616603391bf53a488a73abe" title=" " alt="" coords="177,5,285,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="109,52,174,32,176,37,111,57"/>
+<area shape="rect" id="Node000005" href="$chemin_8cpp.html#aefe35f0ba2402f226ee5d9b9bae6be84" title=" " alt="" coords="195,55,268,80"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="130,65,181,65,181,70,130,70"/>
+<area shape="rect" id="Node000006" href="$chemin_8cpp.html#a74cc0fec2fb15f0e981569fa403a3231" title="Teste si un garde voit un joueur : meme ligne ou colonne, assez pres, sans obstacle." alt="" coords="187,104,275,129"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="111,77,176,97,174,102,109,83"/>
+<area shape="rect" id="Node000003" href="$chemin_8cpp.html#ae9e0c0cc387c9c2e2037b56a45ec0435" title="Teste si une case est dans la grille et n&#39;est ni un mur ni une porte." alt="" coords="354,79,429,104"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="262,28,286,40,352,70,350,75,284,44,260,33"/>
+<area shape="rect" id="Node000004" href="$jeu_8cpp.html#a92d651087e88823543c2ea8644c48d3e" title="Teste si deux positions sont identiques." alt="" coords="333,5,449,31"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="285,15,320,15,320,21,285,21"/>
+<area shape="poly" id="edge6_Node000006_Node000003" title=" " alt="" coords="275,107,340,97,341,102,276,112"/>
+</map>

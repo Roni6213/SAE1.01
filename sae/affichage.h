@@ -1,13 +1,14 @@
 /**
  * @file affichage.h
- * @brief Fonctions d'affichage dans le terminal (VT100)
+ * @brief Affichage dans le terminal (VT100)
  *
  * SOURCE : code de l'equipe, modifie par une IA (Claude, Anthropic).
- * Ajout de l'IA : afficherHUD.
+ * [IA] Version finale : fichier largement reecrit par l'IA.
  */
 #ifndef AFFICHAGE_H
 #define AFFICHAGE_H
 
+#include <string>
 #include <vector>
 #include "type.h"
 using namespace std;
@@ -16,32 +17,53 @@ using namespace std;
 void clearScreen ();
 
 /**
- * @brief Change la couleur d'écriture
- * @param coul : le code couleur VT100 (KRouge, KBleu...)
+ * @brief Change la couleur d'ecriture
+ * @param coul : le code couleur VT100
  */
 void couleur (const unsigned & coul);
 
 /**
- * @brief Affiche la grille avec ses bordures et ses couleurs
- * @param mat : la grille
- * @param params : les symboles et les couleurs à utiliser
+ * @brief Affiche la grille, les joueurs et les gardes
+ * @param laCarte : la carte
+ * @param joueurs : les joueurs
+ * @param nuit : true s'il fait nuit
+ * @param brouillard : false pour tout montrer
+ * @param params : symboles et couleurs
  */
-void showmatrice2D (const matrice2D & mat, const parametres & params);
+void showmatrice2D (const carte & laCarte, const vector<joueur> & joueurs,
+                    bool nuit, bool brouillard, const parametres & params);
 
 /**
- * @brief [IA] Affiche le nombre de coups et les touches de deplacement
- * @param nbCoup : le compteur de coups
- * @param params : les touches a afficher
+ * @brief Affiche le tour, le jour ou la nuit, les compteurs et les touches
+ * @param joueurs : les joueurs
+ * @param actif : indice du joueur qui doit jouer
+ * @param nbTours : nombre de tours joues
+ * @param params : les touches
  */
-void afficherHUD (ushort nbCoup, const parametres & params);
+void afficherHUD (const vector<joueur> & joueurs, unsigned actif,
+                  unsigned nbTours, const parametres & params);
 
 /** @brief Affiche le menu principal */
 void afficherMenu ();
 
 /**
- * @brief Affiche le classement des meilleurs scores
- * @param listeScores : les scores, déjà triés
+ * @brief Affiche le classement
+ * @param listeScores : les scores deja tries
  */
 void afficherTop10 (const vector<score> & listeScores);
+
+/**
+ * @brief Affiche le fichier des regles
+ * @param nomFichier : le fichier texte
+ */
+void afficherRegles (const string & nomFichier);
+
+/**
+ * @brief Affiche le bilan d'une partie gagnee
+ * @param joueurs : les joueurs
+ * @param gagnant : indice du vainqueur
+ * @param nbTours : nombre de tours joues
+ */
+void afficherFinPartie (const vector<joueur> & joueurs, unsigned gagnant, unsigned nbTours);
 
 #endif // AFFICHAGE_H

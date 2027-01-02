@@ -1,0 +1,14 @@
+<map id="caseDeDepartValide" name="caseDeDepartValide">
+<area shape="rect" id="Node000001" title=" " alt="" coords="535,31,689,56"/>
+<area shape="rect" id="Node000002" href="$labyrinthe_8cpp.html#a7976c63df2d8de8e1c4369961190877d" title="Charge un niveau depuis un fichier YAML." alt="" coords="380,31,487,56"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="521,46,487,46,487,41,521,41"/>
+<area shape="rect" id="Node000003" href="$menu_8cpp.html#aa9dba7c7ab23a78352690f1df0514368" title=" " alt="" coords="207,5,332,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="366,36,332,30,333,25,367,30"/>
+<area shape="rect" id="Node000006" href="$menu_8cpp.html#a5586ac2d6009ffa967b40db713e44a75" title=" " alt="" coords="220,55,319,80"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="366,56,319,63,319,58,366,51"/>
+<area shape="rect" id="Node000004" href="$menu_8cpp.html#aeb20a78f27f5e86fee264aab32ceaa15" title="Boucle principale : affiche le menu et lance l&#39;action choisie." alt="" coords="108,31,159,56"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="194,35,159,41,158,36,193,30"/>
+<area shape="rect" id="Node000005" href="$main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title="Initialise le hasard et la console, puis lance le menu." alt="" coords="5,31,60,56"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="94,46,60,46,60,41,94,41"/>
+<area shape="poly" id="edge6_Node000006_Node000004" title=" " alt="" coords="206,59,158,50,159,45,207,54"/>
+</map>

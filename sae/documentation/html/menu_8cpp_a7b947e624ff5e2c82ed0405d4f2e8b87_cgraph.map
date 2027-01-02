@@ -1,0 +1,11 @@
+<map id="lireNbJoueurs" name="lireNbJoueurs">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,31,115,56"/>
+<area shape="rect" id="Node000002" href="$menu_8cpp.html#a6d0943a47ccba84f86762105f0bbc1e4" title=" " alt="" coords="163,31,257,56"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="115,41,149,41,149,46,115,46"/>
+<area shape="rect" id="Node000003" href="$yaml_8cpp.html#a9a62bf4c581b360eec0c62a70a8d5f53" title="Teste si un texte est un nombre entier positif." alt="" coords="307,5,402,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="257,32,293,26,294,31,258,38"/>
+<area shape="rect" id="Node000004" href="$menu_8cpp.html#a651f733b5fe64b9eb4c87efe5d35bc81" title=" " alt="" coords="305,55,404,80"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="258,48,292,54,291,60,257,54"/>
+<area shape="rect" id="Node000005" href="$yaml_8cpp.html#a132f399b87b483094510c1e0f988836d" title="Enleve les espaces au debut et a la fin d&#39;un texte." alt="" coords="452,55,529,80"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="404,65,438,65,438,70,404,70"/>
+</map>

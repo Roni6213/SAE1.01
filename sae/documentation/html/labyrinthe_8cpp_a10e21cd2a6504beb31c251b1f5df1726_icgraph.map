@@ -1,0 +1,12 @@
+<map id="creuser" name="creuser">
+<area shape="rect" id="Node000001" title=" " alt="" coords="559,29,629,55"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="620,19,613,11,594,8,578,10,570,15,568,20,573,28,568,31,563,21,566,11,576,5,594,3,615,6,624,15"/>
+<area shape="rect" id="Node000002" href="$labyrinthe_8cpp.html#a23cf0ab2a67f308a017047c5da3566e6" title="Genere un labyrinthe aleatoire avec gardes, bonus et teleporteurs." alt="" coords="369,29,511,55"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="545,45,511,45,511,39,545,39"/>
+<area shape="rect" id="Node000003" href="$menu_8cpp.html#a993eb6808f1aad2a23a8da25276e2aef" title=" " alt="" coords="207,29,321,55"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="356,45,322,45,322,39,356,39"/>
+<area shape="rect" id="Node000004" href="$menu_8cpp.html#aeb20a78f27f5e86fee264aab32ceaa15" title="Boucle principale : affiche le menu et lance l&#39;action choisie." alt="" coords="108,29,159,55"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="193,45,159,45,159,39,193,39"/>
+<area shape="rect" id="Node000005" href="$main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title="Initialise le hasard et la console, puis lance le menu." alt="" coords="5,29,60,55"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="94,45,60,45,60,39,94,39"/>
+</map>

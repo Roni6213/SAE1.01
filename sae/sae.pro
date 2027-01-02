@@ -6,23 +6,12 @@ CONFIG -= qt
 
 QMAKE_CXXFLAGS += -Wall -Wextra -pedantic
 
-SOURCES += \
-        affichage.cpp \
-        jeu.cpp \
-        labyrinthe.cpp \
-        main.cpp \
-        scores.cpp \
-        yaml.cpp
+SOURCES += affichage.cpp chemin.cpp jeu.cpp labyrinthe.cpp main.cpp \
+           menu.cpp partie.cpp scores.cpp yaml.cpp
 
-HEADERS += \
-        affichage.h \
-        constantes.h \
-        jeu.h \
-        labyrinthe.h \
-        scores.h \
-        type.h \
-        yaml.h
+HEADERS += affichage.h chemin.h constantes.h jeu.h labyrinthe.h menu.h \
+           partie.h scores.h type.h yaml.h
 
-DISTFILES += \
-        config.yaml \
-        niveaux/niveau1.yaml
+DISTFILES += config.yaml regles.txt Doxyfile niveaux/niveau1.yaml \
+             niveaux/niveau2.yaml niveaux/niveau3.yaml \
+             niveaux/niveau4.yaml niveaux/niveau5.yaml

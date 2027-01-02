@@ -1,0 +1,30 @@
+<map id="lireReponse" name="lireReponse">
+<area shape="rect" id="Node000001" title=" " alt="" coords="700,205,799,231"/>
+<area shape="rect" id="Node000002" href="$menu_8cpp.html#a31878128fc0f58772f9691665fa4e49c" title=" " alt="" coords="380,231,509,256"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="686,226,510,241,510,235,686,221"/>
+<area shape="rect" id="Node000006" href="$menu_8cpp.html#aa9dba7c7ab23a78352690f1df0514368" title=" " alt="" coords="207,231,332,256"/>
+<area shape="poly" id="edge9_Node000001_Node000006" title=" " alt="" coords="690,237,605,256,510,271,445,276,380,271,314,259,315,253,380,266,445,271,509,266,604,251,689,231"/>
+<area shape="rect" id="Node000007" href="$menu_8cpp.html#a5586ac2d6009ffa967b40db713e44a75" title=" " alt="" coords="220,180,319,205"/>
+<area shape="poly" id="edge10_Node000001_Node000007" title=" " alt="" coords="686,216,652,214,319,197,319,192,652,209,686,211"/>
+<area shape="rect" id="Node000008" href="$menu_8cpp.html#a6d0943a47ccba84f86762105f0bbc1e4" title=" " alt="" coords="557,79,652,104"/>
+<area shape="poly" id="edge11_Node000001_Node000008" title=" " alt="" coords="722,198,619,106,622,102,725,194"/>
+<area shape="rect" id="Node000003" href="$menu_8cpp.html#a993eb6808f1aad2a23a8da25276e2aef" title=" " alt="" coords="212,129,327,155"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="414,225,331,171,302,157,304,152,333,166,417,220"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="366,246,332,246,332,241,366,241"/>
+<area shape="poly" id="edge7_Node000002_Node000007" title=" " alt="" coords="386,229,313,208,315,203,387,224"/>
+<area shape="rect" id="Node000004" href="$menu_8cpp.html#aeb20a78f27f5e86fee264aab32ceaa15" title="Boucle principale : affiche le menu et lance l&#39;action choisie." alt="" coords="108,129,159,155"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="198,145,159,145,159,139,198,139"/>
+<area shape="rect" id="Node000005" href="$main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title="Initialise le hasard et la console, puis lance le menu." alt="" coords="5,129,60,155"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="94,145,60,145,60,139,94,139"/>
+<area shape="poly" id="edge6_Node000006_Node000004" title=" " alt="" coords="216,227,205,220,168,188,142,157,146,153,172,184,208,216,219,222"/>
+<area shape="poly" id="edge8_Node000007_Node000004" title=" " alt="" coords="221,178,158,154,160,149,223,173"/>
+<area shape="poly" id="edge14_Node000008_Node000003" title=" " alt="" coords="544,100,380,121,324,132,323,127,380,115,543,94"/>
+<area shape="poly" id="edge18_Node000008_Node000004" title=" " alt="" coords="581,70,549,42,508,19,474,10,446,9,380,19,329,29,290,39,253,55,208,80,174,106,148,131,144,127,171,101,205,76,251,50,289,34,328,24,380,14,445,3,475,5,510,14,552,37,585,66"/>
+<area shape="rect" id="Node000009" href="$menu_8cpp.html#a43df76888ee2912d2257797d2f1c4493" title=" " alt="" coords="387,28,502,53"/>
+<area shape="poly" id="edge12_Node000008_Node000009" title=" " alt="" coords="550,77,485,56,487,51,552,72"/>
+<area shape="rect" id="Node000010" href="$menu_8cpp.html#a7b947e624ff5e2c82ed0405d4f2e8b87" title=" " alt="" coords="390,129,499,155"/>
+<area shape="poly" id="edge15_Node000008_Node000010" title=" " alt="" coords="552,111,487,132,485,127,550,106"/>
+<area shape="poly" id="edge13_Node000009_Node000004" title=" " alt="" coords="392,60,208,121,160,136,158,131,206,115,390,55"/>
+<area shape="poly" id="edge16_Node000010_Node000003" title=" " alt="" coords="376,145,327,145,327,139,376,139"/>
+<area shape="poly" id="edge17_Node000010_Node000007" title=" " alt="" coords="387,161,315,182,313,177,386,156"/>
+</map>

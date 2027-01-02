@@ -1,0 +1,9 @@
+<map id="affichage.h" name="affichage.h">
+<area shape="rect" id="Node000001" title="Affichage dans le terminal (VT100)" alt="" coords="135,5,230,31"/>
+<area shape="rect" id="Node000002" href="$affichage_8cpp.html" title="Affichage dans le terminal (VT100)" alt="" coords="5,79,115,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="153,40,81,81,79,76,150,35"/>
+<area shape="rect" id="Node000003" href="$menu_8cpp.html" title="Menu principal et saisies." alt="" coords="139,79,226,104"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="185,44,185,79,180,79,180,44"/>
+<area shape="rect" id="Node000004" href="$partie_8cpp.html" title="Deroulement d&#39;une partie." alt="" coords="250,79,337,104"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="213,36,277,76,274,81,211,40"/>
+</map>

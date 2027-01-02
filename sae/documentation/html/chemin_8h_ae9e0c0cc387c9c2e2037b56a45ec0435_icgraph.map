@@ -1,0 +1,35 @@
+<map id="estLibre" name="estLibre">
+<area shape="rect" id="Node000001" title="Teste si une case est dans la grille et n&#39;est ni un mur ni une porte." alt="" coords="745,129,820,155"/>
+<area shape="rect" id="Node000002" href="$chemin_8cpp.html#af368f01ed581fe305c4167ba02e0cd50" title="Calcule la distance a pied de chaque case (parcours en largeur)" alt="" coords="560,53,697,79"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="745,125,696,100,656,81,659,76,699,96,747,121"/>
+<area shape="rect" id="Node000008" href="$labyrinthe_8cpp.html#a922a78ede70e06aa143ac0f7eb48253e" title=" " alt="" coords="368,104,512,129"/>
+<area shape="poly" id="edge11_Node000001_Node000008" title=" " alt="" coords="731,141,512,125,512,119,732,136"/>
+<area shape="rect" id="Node000013" href="$chemin_8cpp.html#a4e0cb104f616603391bf53a488a73abe" title=" " alt="" coords="575,155,683,180"/>
+<area shape="poly" id="edge12_Node000001_Node000013" title=" " alt="" coords="732,153,684,161,683,156,731,148"/>
+<area shape="rect" id="Node000016" href="$chemin_8cpp.html#a74cc0fec2fb15f0e981569fa403a3231" title="Teste si un garde voit un joueur : meme ligne ou colonne, assez pres, sans obstacle." alt="" coords="585,204,673,229"/>
+<area shape="poly" id="edge18_Node000001_Node000016" title=" " alt="" coords="752,165,698,195,671,206,669,201,696,190,750,160"/>
+<area shape="rect" id="Node000003" href="$labyrinthe_8cpp.html#ab00ba3ab5963dffefb6c4a60cc6167b0" title=" " alt="" coords="375,5,505,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="564,52,490,33,492,28,566,47"/>
+<area shape="poly" id="edge5_Node000002_Node000008" title=" " alt="" coords="568,85,489,106,488,101,567,80"/>
+<area shape="rect" id="Node000012" href="$labyrinthe_8cpp.html#aa8f191488f0f1d8208bced2d06b76eac" title=" " alt="" coords="372,55,508,80"/>
+<area shape="poly" id="edge9_Node000002_Node000012" title=" " alt="" coords="546,69,508,70,508,64,546,64"/>
+<area shape="rect" id="Node000004" href="$labyrinthe_8cpp.html#a23cf0ab2a67f308a017047c5da3566e6" title="Genere un labyrinthe aleatoire avec gardes, bonus et teleporteurs." alt="" coords="179,31,320,56"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="362,31,321,37,320,31,361,26"/>
+<area shape="rect" id="Node000005" href="$menu_8cpp.html#a993eb6808f1aad2a23a8da25276e2aef" title=" " alt="" coords="11,31,125,56"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="165,46,126,46,126,41,165,41"/>
+<area shape="rect" id="Node000009" href="$labyrinthe_8cpp.html#a7976c63df2d8de8e1c4369961190877d" title="Charge un niveau depuis un fichier YAML." alt="" coords="196,129,303,155"/>
+<area shape="poly" id="edge6_Node000008_Node000009" title=" " alt="" coords="355,131,303,138,303,132,354,125"/>
+<area shape="rect" id="Node000010" href="$menu_8cpp.html#aa9dba7c7ab23a78352690f1df0514368" title=" " alt="" coords="5,80,131,105"/>
+<area shape="poly" id="edge7_Node000009_Node000010" title=" " alt="" coords="188,128,115,108,117,103,189,123"/>
+<area shape="rect" id="Node000011" href="$menu_8cpp.html#a5586ac2d6009ffa967b40db713e44a75" title=" " alt="" coords="19,129,117,155"/>
+<area shape="poly" id="edge8_Node000009_Node000011" title=" " alt="" coords="182,145,118,145,118,139,182,139"/>
+<area shape="poly" id="edge10_Node000012_Node000004" title=" " alt="" coords="358,60,320,55,321,50,359,54"/>
+<area shape="rect" id="Node000014" href="$chemin_8cpp.html#ad6e46ae7ed6d80b3472ec2365e99ebf8" title="Deplace chaque garde : vers un joueur qu&#39;il voit, sinon au hasard." alt="" coords="378,155,502,180"/>
+<area shape="poly" id="edge13_Node000013_Node000014" title=" " alt="" coords="561,170,502,170,502,165,561,165"/>
+<area shape="rect" id="Node000015" href="$partie_8cpp.html#aadb333617ca8e7d952f58e9e5ae1ccdc" title="Joue une carte jusqu&#39;a la victoire ou l&#39;abandon, a tour de role." alt="" coords="203,80,295,105"/>
+<area shape="poly" id="edge14_Node000014_Node000015" title=" " alt="" coords="387,152,367,144,319,119,290,108,292,103,321,114,369,140,389,148"/>
+<area shape="poly" id="edge15_Node000015_Node000005" title=" " alt="" coords="189,79,115,59,116,54,191,74"/>
+<area shape="poly" id="edge16_Node000015_Node000010" title=" " alt="" coords="189,95,131,95,131,90,189,90"/>
+<area shape="poly" id="edge17_Node000015_Node000011" title=" " alt="" coords="191,111,116,132,115,127,189,106"/>
+<area shape="poly" id="edge19_Node000016_Node000014" title=" " alt="" coords="571,204,489,183,490,178,572,199"/>
+</map>

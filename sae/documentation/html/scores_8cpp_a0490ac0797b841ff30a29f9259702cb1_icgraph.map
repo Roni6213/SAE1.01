@@ -1,0 +1,18 @@
+<map id="chargerScores" name="chargerScores">
+<area shape="rect" id="Node000001" title="Charge les scores depuis un fichier YAML." alt="" coords="557,129,672,155"/>
+<area shape="rect" id="Node000002" href="$menu_8cpp.html#a31878128fc0f58772f9691665fa4e49c" title=" " alt="" coords="380,80,509,105"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="556,128,489,108,490,103,558,123"/>
+<area shape="rect" id="Node000004" href="$menu_8cpp.html#aeb20a78f27f5e86fee264aab32ceaa15" title="Boucle principale : affiche le menu et lance l&#39;action choisie." alt="" coords="108,80,159,105"/>
+<area shape="poly" id="edge9_Node000001_Node000004" title=" " alt="" coords="544,157,473,165,387,168,296,163,250,156,206,145,173,128,147,108,150,104,175,123,208,139,251,151,296,158,387,163,472,160,544,152"/>
+<area shape="rect" id="Node000003" href="$menu_8cpp.html#a993eb6808f1aad2a23a8da25276e2aef" title=" " alt="" coords="212,5,327,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="403,77,331,44,304,33,306,28,333,40,405,72"/>
+<area shape="rect" id="Node000006" href="$menu_8cpp.html#aa9dba7c7ab23a78352690f1df0514368" title=" " alt="" coords="207,55,332,80"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="366,84,332,79,333,74,366,79"/>
+<area shape="rect" id="Node000007" href="$menu_8cpp.html#a5586ac2d6009ffa967b40db713e44a75" title=" " alt="" coords="220,104,319,129"/>
+<area shape="poly" id="edge7_Node000002_Node000007" title=" " alt="" coords="367,106,319,113,319,107,366,101"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="220,38,208,44,152,82,149,78,205,40,217,34"/>
+<area shape="rect" id="Node000005" href="$main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title="Initialise le hasard et la console, puis lance le menu." alt="" coords="5,80,60,105"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="94,95,60,95,60,90,94,90"/>
+<area shape="poly" id="edge6_Node000006_Node000004" title=" " alt="" coords="194,84,159,91,158,85,193,79"/>
+<area shape="poly" id="edge8_Node000007_Node000004" title=" " alt="" coords="206,108,158,100,159,94,207,103"/>
+</map>

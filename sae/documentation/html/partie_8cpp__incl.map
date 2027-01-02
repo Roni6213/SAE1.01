@@ -1,0 +1,34 @@
+<map id="partie.cpp" name="partie.cpp">
+<area shape="rect" id="Node000001" title="Deroulement d&#39;une partie." alt="" coords="203,5,290,31"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,79,85,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="215,33,92,77,90,71,213,28"/>
+<area shape="rect" id="Node000003" href="$affichage_8h.html" title="Affichage dans le terminal (VT100)" alt="" coords="313,79,407,104"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="266,28,332,69,329,74,263,33"/>
+<area shape="rect" id="Node000009" href="$chemin_8h.html" title="Distances dans le labyrinthe et deplacement des gardes." alt="" coords="205,79,288,104"/>
+<area shape="poly" id="edge12_Node000001_Node000009" title=" " alt="" coords="249,31,249,65,244,65,244,31"/>
+<area shape="rect" id="Node000010" href="$jeu_8h.html" title="Clavier, configuration et regles de deplacement." alt="" coords="467,79,522,104"/>
+<area shape="poly" id="edge15_Node000001_Node000010" title=" " alt="" coords="287,28,455,76,453,81,286,33"/>
+<area shape="rect" id="Node000011" href="$partie_8h.html" title="Deroulement d&#39;une partie." alt="" coords="109,79,181,104"/>
+<area shape="poly" id="edge19_Node000001_Node000011" title=" " alt="" coords="232,33,175,73,172,68,229,28"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="387,299,445,324"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="374,102,417,152,439,186,456,225,458,242,454,259,438,289,433,286,449,257,453,242,451,226,434,189,412,155,370,106"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="165,299,227,324"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="329,106,291,125,257,154,235,186,220,221,202,286,197,284,215,220,231,183,253,150,288,121,326,102"/>
+<area shape="rect" id="Node000006" href="$type_8h.html" title="Types et structures de donnees du jeu." alt="" coords="266,152,329,177"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="352,106,319,143,315,140,348,103"/>
+<area shape="poly" id="edge6_Node000006_Node000004" title=" " alt="" coords="301,177,308,212,316,231,326,249,350,272,378,290,375,295,347,277,322,252,311,233,303,213,296,178"/>
+<area shape="poly" id="edge7_Node000006_Node000005" title=" " alt="" coords="291,179,214,289,210,286,287,176"/>
+<area shape="rect" id="Node000007" href="$constantes_8h.html" title="Toutes les constantes du jeu Capture The Flag." alt="" coords="335,225,441,251"/>
+<area shape="poly" id="edge8_Node000006_Node000007" title=" " alt="" coords="314,175,364,214,361,219,310,179"/>
+<area shape="poly" id="edge10_Node000007_Node000004" title=" " alt="" coords="395,250,409,285,404,287,390,252"/>
+<area shape="poly" id="edge11_Node000007_Node000005" title=" " alt="" coords="358,253,241,296,239,291,356,248"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="525,299,576,324"/>
+<area shape="poly" id="edge9_Node000007_Node000008" title=" " alt="" coords="415,248,514,291,511,296,413,253"/>
+<area shape="poly" id="edge13_Node000009_Node000005" title=" " alt="" coords="227,106,201,126,180,153,171,187,172,223,179,257,188,285,183,287,174,259,167,224,166,187,175,151,197,122,224,102"/>
+<area shape="poly" id="edge14_Node000009_Node000006" title=" " alt="" coords="257,103,283,139,279,142,253,106"/>
+<area shape="poly" id="edge17_Node000010_Node000004" title=" " alt="" coords="498,104,496,169,489,211,474,252,460,273,443,291,439,288,456,270,470,249,483,210,491,168,493,104"/>
+<area shape="poly" id="edge18_Node000010_Node000006" title=" " alt="" coords="468,105,343,150,341,145,466,100"/>
+<area shape="poly" id="edge16_Node000010_Node000008" title=" " alt="" coords="512,102,533,123,550,151,560,187,563,223,558,285,553,285,557,223,555,187,546,153,529,127,508,106"/>
+<area shape="poly" id="edge20_Node000011_Node000005" title=" " alt="" coords="148,104,151,167,157,209,167,250,183,286,178,288,161,252,151,210,146,168,143,104"/>
+<area shape="poly" id="edge21_Node000011_Node000006" title=" " alt="" coords="171,102,261,144,259,149,169,106"/>
+</map>

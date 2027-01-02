@@ -30,3 +30,10 @@ void supprimerRetourChariot (string & texte) {
         texte.pop_back();
     }
 }
+
+// [IA]
+void supprimerBOM (string & texte) {
+    if (texte.compare(0, kBOM.size(), kBOM) == 0) {
+        texte.erase(0, kBOM.size());
+    }
+}
