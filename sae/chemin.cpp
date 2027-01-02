@@ -54,6 +54,12 @@ bool voitJoueur (const matrice2D & grille, const position & garde, const positio
     return false;
 }
 
+// [IA] les departs et le drapeau sont interdits aux gardes
+static bool estInterditAuxGardes (const carte & laCarte, const position & place) {
+    return memePosition(place, laCarte.depart1) || memePosition(place, laCarte.depart2)
+           || memePosition(place, laCarte.drapeau);
+}
+
 // avance d'une case sur la meme ligne ou colonne que la cible
 static position pasVers (const position & depuis, const position & cible) {
     position suivante = depuis;
@@ -71,10 +77,8 @@ static position pasAuHasard (const carte & laCarte, const position & depuis) {
         int lig = static_cast<int>(depuis.ordonnee) + kDecalageLigne[sens];
         int col = static_cast<int>(depuis.abscisse) + kDecalageColonne[sens];
         position voisine = {static_cast<unsigned>(col), static_cast<unsigned>(lig)};
-        // un garde ne va ni sur le drapeau ni sur un depart
-        if (estLibre(laCarte.grille, lig, col) && !memePosition(voisine, laCarte.drapeau)
-            && !memePosition(voisine, laCarte.depart1)
-            && !memePosition(voisine, laCarte.depart2)) {
+        // [IA] un garde ne va ni sur le drapeau ni sur un depart
+        if (estLibre(laCarte.grille, lig, col) && !estInterditAuxGardes(laCarte, voisine)) {
             possibles.push_back(voisine);
         }
     }
@@ -90,7 +94,10 @@ void deplacerGardes (carte & laCarte, const vector<joueur> & joueurs) {
         bool poursuit = false;
         for (unsigned j = 0; j < joueurs.size() && !poursuit; j = j + 1) {
             if (voitJoueur(laCarte.grille, garde, joueurs[j].pos)) {
-                garde = pasVers(garde, joueurs[j].pos);
+                position suivante = pasVers(garde, joueurs[j].pos);
+                if (!estInterditAuxGardes(laCarte, suivante)) { // [IA] sinon il reste sur place
+                    garde = suivante;
+                }
                 poursuit = true;
             }
         }

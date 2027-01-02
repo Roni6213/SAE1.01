@@ -3,6 +3,9 @@ nbColonnes: 11
 joueur:
   ordonnee: 1
   abscisse: 1
+joueur2: # [IA]
+  ordonnee: 5
+  abscisse: 7
 drapeau:
   ordonnee: 5
   abscisse: 9
